@@ -147,3 +147,33 @@
    Description: Container image definitions for reproducible browser testing.
    Assessment: GitRanks reports a small 12-month active contributor base and 113 merged pull requests. Confirm maintainer interest and current counts before listing.
    Source: https://gitranks.com/repo/cypress-io/cypress-docker-images/contributors ; https://github.com/cypress-io/cypress-docker-images
+
+16. kind
+   GitHub: https://github.com/kubernetes-sigs/kind
+   Stars: 15,708 | Contributors: 397 (GitHub lifetime count)
+   Category: Cloud & DevOps
+   Tech: Go
+   License: Apache-2.0
+   Description: Kubernetes IN Docker - local clusters for testing Kubernetes.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/kubernetes-sigs/kind
+
+17. helm
+   GitHub: https://github.com/helm/helm
+   Stars: 30,823 | Contributors: 1,052 (GitHub lifetime count)
+   Category: Cloud & DevOps
+   Tech: Go
+   License: Apache-2.0
+   Description: The Kubernetes Package Manager.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/helm/helm
+
+18. prometheus
+   GitHub: https://github.com/prometheus/prometheus
+   Stars: 68,538 | Contributors: 1,585 (GitHub lifetime count)
+   Category: Cloud & DevOps
+   Tech: Go
+   License: Apache-2.0
+   Description: The Prometheus monitoring system and time series database.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/prometheus/prometheus

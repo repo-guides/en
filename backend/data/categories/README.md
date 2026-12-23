@@ -16,4 +16,4 @@ Run `npm run generate` and `npm test` from the project root before publishing. T
 | systems.txt | Systems, Languages & Embedded |
 | web3.txt | Web3 & Blockchain |
 
-All research data is a snapshot; confirm current metrics and maintainer interest.
+The catalog includes both small-team opportunities and established larger projects. All research data is a snapshot; confirm current metrics, contribution guidance, and maintainer interest.

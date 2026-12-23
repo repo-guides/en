@@ -147,3 +147,63 @@
    Description: Self-hosted cryptocurrency payment processing software.
    Assessment: GitRanks reports 3 new contributor(s) in the 12-month snapshot and 13 merged pull requests. Confirm maintainer interest and current counts before listing.
    Source: https://gitranks.com/repo/bitcart/bitcart/contributors ; https://github.com/bitcart/bitcart
+
+16. go-ethereum
+   GitHub: https://github.com/ethereum/go-ethereum
+   Stars: 51,511 | Contributors: 1,324 (GitHub lifetime count)
+   Category: Web3 & Blockchain
+   Tech: Go
+   License: LGPL-3.0
+   Description: Go implementation of the Ethereum protocol.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/ethereum/go-ethereum
+
+17. bitcoin
+   GitHub: https://github.com/bitcoin/bitcoin
+   Stars: 92,522 | Contributors: 1,384 (GitHub lifetime count)
+   Category: Web3 & Blockchain
+   Tech: C++
+   License: MIT
+   Description: Bitcoin Core integration/staging tree.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/bitcoin/bitcoin
+
+18. foundry
+   GitHub: https://github.com/foundry-rs/foundry
+   Stars: 10,813 | Contributors: 807 (GitHub lifetime count)
+   Category: Web3 & Blockchain
+   Tech: Rust
+   License: Apache-2.0
+   Description: Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/foundry-rs/foundry
+
+19. openzeppelin-contracts
+   GitHub: https://github.com/OpenZeppelin/openzeppelin-contracts
+   Stars: 27,397 | Contributors: 510 (GitHub lifetime count)
+   Category: Web3 & Blockchain
+   Tech: Solidity
+   License: MIT
+   Description: OpenZeppelin Contracts is a library for secure smart contract development.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/OpenZeppelin/openzeppelin-contracts
+
+20. reth
+   GitHub: https://github.com/paradigmxyz/reth
+   Stars: 5,887 | Contributors: 858 (GitHub lifetime count)
+   Category: Web3 & Blockchain
+   Tech: Rust
+   License: Apache-2.0
+   Description: Modular, contributor-friendly and blazing-fast implementation of the Ethereum protocol, in Rust.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/paradigmxyz/reth
+
+21. besu
+   GitHub: https://github.com/besu-eth/besu
+   Stars: 1,881 | Contributors: 354 (GitHub lifetime count)
+   Category: Web3 & Blockchain
+   Tech: Java
+   License: Apache-2.0
+   Description: An enterprise-grade Java-based, Apache 2.0 licensed Ethereum client https://github.com/besu-eth/besu/wiki.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/besu-eth/besu

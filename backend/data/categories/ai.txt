@@ -147,3 +147,43 @@
    Description: Packaging and serving toolkit for deploying machine learning models.
    Assessment: GitRanks reports 3 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
    Source: https://gitranks.com/repo/basetenlabs/truss/contributors ; https://github.com/basetenlabs/truss
+
+16. ollama
+   GitHub: https://github.com/ollama/ollama
+   Stars: 191,124 | Contributors: 645 (GitHub lifetime count)
+   Category: AI & Machine Learning
+   Tech: Go
+   License: MIT
+   Description: Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/ollama/ollama
+
+17. langchain
+   GitHub: https://github.com/langchain-ai/langchain
+   Stars: 151,122 | Contributors: 3,758 (GitHub lifetime count)
+   Category: AI & Machine Learning
+   Tech: Python
+   License: MIT
+   Description: The agent engineering platform.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/langchain-ai/langchain
+
+18. transformers
+   GitHub: https://github.com/huggingface/transformers
+   Stars: 170,175 | Contributors: 4,367 (GitHub lifetime count)
+   Category: AI & Machine Learning
+   Tech: Python
+   License: Apache-2.0
+   Description: 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/huggingface/transformers
+
+19. pydantic-ai
+   GitHub: https://github.com/pydantic/pydantic-ai
+   Stars: 21,884 | Contributors: 669 (GitHub lifetime count)
+   Category: AI & Machine Learning
+   Tech: Python
+   License: MIT
+   Description: How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/pydantic/pydantic-ai

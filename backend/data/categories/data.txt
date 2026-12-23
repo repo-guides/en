@@ -147,3 +147,93 @@
    Description: Efficient approximate string matching for data processing.
    Assessment: GitRanks reports 5 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
    Source: https://gitranks.com/repo/rapidfuzz/RapidFuzz/contributors ; https://github.com/rapidfuzz/RapidFuzz
+
+16. duckdb
+   GitHub: https://github.com/duckdb/duckdb
+   Stars: 44,310 | Contributors: 1,040 (GitHub lifetime count)
+   Category: Databases & Data Engineering
+   Tech: C++
+   License: MIT
+   Description: DuckDB is a high-performance analytical database system.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/duckdb/duckdb
+
+17. qdrant
+   GitHub: https://github.com/qdrant/qdrant
+   Stars: 36,151 | Contributors: 245 (GitHub lifetime count)
+   Category: Databases & Data Engineering
+   Tech: Rust
+   License: Apache-2.0
+   Description: Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/qdrant/qdrant
+
+18. pgweb
+   GitHub: https://github.com/sosedoff/pgweb
+   Stars: 9,571 | Contributors: 67 (GitHub lifetime count)
+   Category: Databases & Data Engineering
+   Tech: Go
+   License: MIT
+   Description: Cross-platform client for PostgreSQL databases.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/sosedoff/pgweb
+
+19. ClickHouse
+   GitHub: https://github.com/ClickHouse/ClickHouse
+   Stars: 51,716 | Contributors: 3,632 (GitHub lifetime count)
+   Category: Databases & Data Engineering
+   Tech: C++
+   License: Apache-2.0
+   Description: ClickHouse® is a real-time analytics database management system.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/ClickHouse/ClickHouse
+
+20. questdb
+   GitHub: https://github.com/questdb/questdb
+   Stars: 17,610 | Contributors: 187 (GitHub lifetime count)
+   Category: Databases & Data Engineering
+   Tech: Java
+   License: Apache-2.0
+   Description: QuestDB is a high performance, open-source, time-series database.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/questdb/questdb
+
+21. surrealdb
+   GitHub: https://github.com/surrealdb/surrealdb
+   Stars: 33,482 | Contributors: 187 (GitHub lifetime count)
+   Category: Databases & Data Engineering
+   Tech: Rust
+   License: BSL-1.1
+   Description: A scalable, distributed, collaborative, document-graph database, for the realtime web.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/surrealdb/surrealdb
+
+22. arrow
+   GitHub: https://github.com/apache/arrow
+   Stars: 17,470 | Contributors: 1,649 (GitHub lifetime count)
+   Category: Databases & Data Engineering
+   Tech: C++
+   License: Apache-2.0
+   Description: Apache Arrow is the universal columnar format and multi-language toolbox for fast data interchange and in-memory analytics.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/apache/arrow
+
+23. dbt
+   GitHub: https://github.com/dbt-labs/dbt
+   Stars: 14,340 | Contributors: 467 (GitHub lifetime count)
+   Category: Databases & Data Engineering
+   Tech: Rust
+   License: Apache-2.0
+   Description: dbt enables data analysts and engineers to transform their data using the same practices that software engineers use to build applications.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/dbt-labs/dbt
+
+24. superset
+   GitHub: https://github.com/apache/superset
+   Stars: 76,092 | Contributors: 1,972 (GitHub lifetime count)
+   Category: Databases & Data Engineering
+   Tech: Python
+   License: Apache-2.0
+   Description: Apache Superset is a Data Visualization and Data Exploration Platform.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/apache/superset

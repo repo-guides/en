@@ -147,3 +147,13 @@
    Description: TOML formatting, validation and editor language tooling.
    Assessment: GitRanks reports 7 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
    Source: https://gitranks.com/repo/tamasfe/taplo/contributors ; https://github.com/tamasfe/taplo
+
+16. ruff
+   GitHub: https://github.com/astral-sh/ruff
+   Stars: 52,149 | Contributors: 1,058 (GitHub lifetime count)
+   Category: Developer Tools
+   Tech: Rust
+   License: MIT
+   Description: An extremely fast Python linter and code formatter, written in Rust.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/astral-sh/ruff

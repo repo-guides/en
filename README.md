@@ -1,6 +1,6 @@
 # Repo Guides
 
-An independent open-source discovery directory. Static GitHub Pages frontend with 15 real route pages, a Node.js 24 API, SQLite persistence and GitHub OAuth. Includes the 135-project research catalog split by category, nine categories, search, contributor and technology filters, saved repositories, and detailed project guides.
+An open-source discovery directory in the GitHub ecosystem. Static GitHub Pages frontend with 15 real route pages, a Node.js 24 API, SQLite persistence and GitHub OAuth. Includes a researched catalog of projects of varied sizes split across nine categories, with search, contributor and technology filters, saved repositories, and detailed project guides.
 
 ## Start here
 

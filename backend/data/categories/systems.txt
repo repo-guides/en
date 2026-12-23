@@ -147,3 +147,83 @@
    Description: FPGA-based framework for building and analyzing USB devices.
    Assessment: GitRanks reports a small 12-month active contributor base and 3 merged pull requests. Confirm maintainer interest and current counts before listing.
    Source: https://gitranks.com/repo/greatscottgadgets/luna/contributors ; https://github.com/greatscottgadgets/luna
+
+16. rust
+   GitHub: https://github.com/rust-lang/rust
+   Stars: 122,056 | Contributors: 9,148 (GitHub lifetime count)
+   Category: Systems, Languages & Embedded
+   Tech: Rust
+   License: Apache-2.0
+   Description: Empowering everyone to build reliable and efficient software.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/rust-lang/rust
+
+17. zig
+   GitHub: https://github.com/ziglang/zig
+   Stars: 43,487 | Contributors: 1,627 (GitHub lifetime count)
+   Category: Systems, Languages & Embedded
+   Tech: Zig
+   License: MIT
+   Description: Moved to Codeberg.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/ziglang/zig
+
+18. go
+   GitHub: https://github.com/golang/go
+   Stars: 138,449 | Contributors: 3,089 (GitHub lifetime count)
+   Category: Systems, Languages & Embedded
+   Tech: Go
+   License: BSD-3-Clause
+   Description: The Go programming language.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/golang/go
+
+19. llvm-project
+   GitHub: https://github.com/llvm/llvm-project
+   Stars: 41,936 | Contributors: 10,518 (GitHub lifetime count)
+   Category: Systems, Languages & Embedded
+   Tech: LLVM
+   License: Apache-2.0 WITH LLVM-exception
+   Description: The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/llvm/llvm-project
+
+20. tokio
+   GitHub: https://github.com/tokio-rs/tokio
+   Stars: 34,186 | Contributors: 1,174 (GitHub lifetime count)
+   Category: Systems, Languages & Embedded
+   Tech: Rust
+   License: MIT
+   Description: A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/tokio-rs/tokio
+
+21. cosmic-epoch
+   GitHub: https://github.com/pop-os/cosmic-epoch
+   Stars: 7,148 | Contributors: 49 (GitHub lifetime count)
+   Category: Systems, Languages & Embedded
+   Tech: Just
+   License: GPL-3.0
+   Description: Next generation Cosmic desktop environment.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/pop-os/cosmic-epoch
+
+22. coreutils
+   GitHub: https://github.com/uutils/coreutils
+   Stars: 24,536 | Contributors: 1,179 (GitHub lifetime count)
+   Category: Systems, Languages & Embedded
+   Tech: Rust
+   License: MIT
+   Description: Cross-platform Rust rewrite of the GNU coreutils.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/uutils/coreutils
+
+23. wasmtime
+   GitHub: https://github.com/bytecodealliance/wasmtime
+   Stars: 19,033 | Contributors: 898 (GitHub lifetime count)
+   Category: Systems, Languages & Embedded
+   Tech: Rust
+   License: Apache-2.0
+   Description: A lightweight WebAssembly runtime that is fast, secure, and standards-compliant.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/bytecodealliance/wasmtime

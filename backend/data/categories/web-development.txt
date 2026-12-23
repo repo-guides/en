@@ -147,3 +147,73 @@
    Description: Dependency injection toolkit for Kotlin applications.
    Assessment: GitRanks reports 2 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
    Source: https://gitranks.com/repo/InsertKoinIO/koin/contributors ; https://github.com/InsertKoinIO/koin
+
+16. svelte
+   GitHub: https://github.com/sveltejs/svelte
+   Stars: 90,342 | Contributors: 1,064 (GitHub lifetime count)
+   Category: Web & App Development
+   Tech: JavaScript
+   License: MIT
+   Description: web development for the rest of us.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/sveltejs/svelte
+
+17. core
+   GitHub: https://github.com/vuejs/core
+   Stars: 55,369 | Contributors: 692 (GitHub lifetime count)
+   Category: Web & App Development
+   Tech: TypeScript
+   License: MIT
+   Description: 🖖 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/vuejs/core
+
+18. astro
+   GitHub: https://github.com/withastro/astro
+   Stars: 64,825 | Contributors: 1,302 (GitHub lifetime count)
+   Category: Web & App Development
+   Tech: TypeScript
+   License: MIT
+   Description: The web framework for content-driven websites.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/withastro/astro
+
+19. htmx
+   GitHub: https://github.com/bigskysoftware/htmx
+   Stars: 49,703 | Contributors: 471 (GitHub lifetime count)
+   Category: Web & App Development
+   Tech: JavaScript
+   License: BSD-2-Clause
+   Description: </> htmx - high power tools for HTML.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/bigskysoftware/htmx
+
+20. fresh
+   GitHub: https://github.com/freshframework/fresh
+   Stars: 13,764 | Contributors: 327 (GitHub lifetime count)
+   Category: Web & App Development
+   Tech: TypeScript
+   License: MIT
+   Description: The framework so simple, you already know it.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/freshframework/fresh
+
+21. hono
+   GitHub: https://github.com/honojs/hono
+   Stars: 33,583 | Contributors: 391 (GitHub lifetime count)
+   Category: Web & App Development
+   Tech: TypeScript
+   License: MIT
+   Description: Web framework built on Web Standards.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/honojs/hono
+
+22. fastify
+   GitHub: https://github.com/fastify/fastify
+   Stars: 37,559 | Contributors: 968 (GitHub lifetime count)
+   Category: Web & App Development
+   Tech: JavaScript
+   License: MIT
+   Description: Fast and low overhead web framework, for Node.js.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/fastify/fastify

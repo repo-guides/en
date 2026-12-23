@@ -147,3 +147,53 @@
    Description: Framework for automated defensive security analysis and remediation.
    Assessment: GitRanks reports 5 new contributor(s) in the 12-month snapshot and 351 merged pull requests. Confirm maintainer interest and current counts before listing.
    Source: https://gitranks.com/repo/0sec-labs/0security/contributors ; https://github.com/0sec-labs/0security
+
+16. zaproxy
+   GitHub: https://github.com/zaproxy/zaproxy
+   Stars: 16,543 | Contributors: 288 (GitHub lifetime count)
+   Category: Security & Privacy
+   Tech: Java
+   License: Apache-2.0
+   Description: The ZAP by Checkmarx Core project.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/zaproxy/zaproxy
+
+17. trivy
+   GitHub: https://github.com/aquasecurity/trivy
+   Stars: 41,302 | Contributors: 588 (GitHub lifetime count)
+   Category: Security & Privacy
+   Tech: Go
+   License: Apache-2.0
+   Description: Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/aquasecurity/trivy
+
+18. gitleaks
+   GitHub: https://github.com/gitleaks/gitleaks
+   Stars: 32,041 | Contributors: 234 (GitHub lifetime count)
+   Category: Security & Privacy
+   Tech: Go
+   License: MIT
+   Description: Find secrets with Gitleaks 🔑.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/gitleaks/gitleaks
+
+19. sops
+   GitHub: https://github.com/getsops/sops
+   Stars: 24,129 | Contributors: 231 (GitHub lifetime count)
+   Category: Security & Privacy
+   Tech: Go
+   License: MPL-2.0
+   Description: Simple and flexible tool for managing secrets.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/getsops/sops
+
+20. DependencyCheck
+   GitHub: https://github.com/dependency-check/DependencyCheck
+   Stars: 7,832 | Contributors: 398 (GitHub lifetime count)
+   Category: Security & Privacy
+   Tech: Java
+   License: Apache-2.0
+   Description: OWASP dependency-check is a software composition analysis utility that detects publicly disclosed vulnerabilities in application dependencies.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/dependency-check/DependencyCheck

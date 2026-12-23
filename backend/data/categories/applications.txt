@@ -147,3 +147,23 @@
    Description: Builds in-app product tours and onboarding experiences.
    Assessment: GitRanks reports 1 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
    Source: https://gitranks.com/repo/usertour/usertour/contributors ; https://github.com/usertour/usertour
+
+16. immich
+   GitHub: https://github.com/immich-app/immich
+   Stars: 123,661 | Contributors: 1,080 (GitHub lifetime count)
+   Category: Open-source Applications
+   Tech: TypeScript
+   License: AGPL-3.0
+   Description: High performance self-hosted photo and video management solution.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/immich-app/immich
+
+17. localsend
+   GitHub: https://github.com/localsend/localsend
+   Stars: 105,699 | Contributors: 267 (GitHub lifetime count)
+   Category: Open-source Applications
+   Tech: Dart
+   License: Apache-2.0
+   Description: An open-source cross-platform alternative to AirDrop.
+   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
+   Source: https://github.com/localsend/localsend
