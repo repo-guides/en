@@ -1,0 +1,149 @@
+1. Min
+   GitHub: https://github.com/minbrowser/min
+   Stars: 9,257 | Active contributors (12 months): 5
+   Category: Security & Privacy
+   Tech: JavaScript
+   License: Apache-2.0
+   Description: Minimal privacy-oriented desktop browser.
+   Assessment: Established user interest and nine merged PRs in the 12-month snapshot; three first-time contributors.
+   Source: https://gitranks.com/repo/minbrowser/min/contributors ; https://github.com/minbrowser/min
+
+2. Reconmap
+   GitHub: https://github.com/reconmap/reconmap
+   Stars: 1,002 | Active contributors (12 months): 4
+   Category: Security & Privacy
+   Tech: TypeScript, C#
+   License: MIT
+   Description: Collaboration and reporting platform for authorized security testing.
+   Assessment: Published contributor guidance; three first-time contributors and active development. Focus on defensive and authorized work.
+   Source: https://gitranks.com/repo/reconmap/reconmap/contributors ; https://github.com/reconmap/reconmap
+
+3. LessPass
+   GitHub: https://github.com/lesspass/lesspass
+   Stars: 6,095 | Active contributors (12 months): 6
+   Category: Security & Privacy
+   Tech: JavaScript
+   License: GPL-3.0
+   Description: Deterministic password manager for generating site-specific passwords.
+   Assessment: GitRanks reports 4 new contributor(s) in the 12-month snapshot and 6 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/lesspass/lesspass/contributors ; https://github.com/lesspass/lesspass
+
+4. Guardian
+   GitHub: https://github.com/ueberauth/guardian
+   Stars: 3,515 | Active contributors (12 months): 5
+   Category: Security & Privacy
+   Tech: Elixir
+   License: MIT
+   Description: Token-based authentication toolkit for Elixir applications.
+   Assessment: GitRanks reports 3 new contributor(s) in the 12-month snapshot and 9 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/ueberauth/guardian/contributors ; https://github.com/ueberauth/guardian
+
+5. Kubesec
+   GitHub: https://github.com/controlplaneio/kubesec
+   Stars: 1,491 | Active contributors (12 months): 2
+   Category: Security & Privacy
+   Tech: Go
+   License: Apache-2.0
+   Description: Evaluates Kubernetes resource configurations for security risks.
+   Assessment: GitRanks reports 1 new contributor(s) in the 12-month snapshot and 8 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/controlplaneio/kubesec/contributors ; https://github.com/controlplaneio/kubesec
+
+6. Ghostery
+   GitHub: https://github.com/ghostery/ghostery-extension
+   Stars: 1,774 | Active contributors (12 months): 6
+   Category: Security & Privacy
+   Tech: JavaScript, TypeScript
+   License: GPL-3.0
+   Description: Browser extension for reducing tracking and unwanted online content.
+   Assessment: GitRanks reports a small 12-month active contributor base and 398 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/ghostery/ghostery-extension/contributors ; https://github.com/ghostery/ghostery-extension
+
+7. AdGuard Browser Extension
+   GitHub: https://github.com/AdguardTeam/AdguardBrowserExtension
+   Stars: 4,599 | Active contributors (12 months): 9
+   Category: Security & Privacy
+   Tech: TypeScript
+   License: GPL-3.0
+   Description: Browser-based filtering for unwanted advertisements and trackers.
+   Assessment: GitRanks reports 2 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/AdguardTeam/AdguardBrowserExtension/contributors ; https://github.com/AdguardTeam/AdguardBrowserExtension
+
+8. Glide
+   GitHub: https://github.com/glide-browser/glide
+   Stars: 1,514 | Active contributors (12 months): 9
+   Category: Security & Privacy
+   Tech: TypeScript
+   License: MPL-2.0
+   Description: Extensible browser with programmable keyboard-driven workflows.
+   Assessment: GitRanks reports 8 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/glide-browser/glide/contributors ; https://github.com/glide-browser/glide
+
+9. IVRE
+   GitHub: https://github.com/ivre/ivre
+   Stars: 4,235 | Active contributors (12 months): 2
+   Category: Security & Privacy
+   Tech: Python
+   License: GPL-3.0
+   Description: Organizes authorized network inventory and security monitoring data.
+   Assessment: GitRanks reports 1 new contributor(s) in the 12-month snapshot and 156 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/ivre/ivre/contributors ; https://github.com/ivre/ivre
+
+10. SamWaf
+   GitHub: https://github.com/samwafgo/SamWaf
+   Stars: 1,677 | Active contributors (12 months): 6
+   Category: Security & Privacy
+   Tech: Go
+   License: Apache-2.0
+   Description: Web application firewall for monitoring and filtering HTTP traffic.
+   Assessment: GitRanks reports 5 new contributor(s) in the 12-month snapshot and 232 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/samwafgo/SamWaf/contributors ; https://github.com/samwafgo/SamWaf
+
+11. DNSRecon
+   GitHub: https://github.com/darkoperator/dnsrecon
+   Stars: 3,098 | Active contributors (12 months): 7
+   Category: Security & Privacy
+   Tech: Python
+   License: GPL-2.0
+   Description: DNS record analysis utility for authorized network administration.
+   Assessment: GitRanks reports 6 new contributor(s) in the 12-month snapshot and 9 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/darkoperator/dnsrecon/contributors ; https://github.com/darkoperator/dnsrecon
+
+12. Personal Security Checklist
+   GitHub: https://github.com/lissy93/personal-security-checklist
+   Stars: 22,847 | Active contributors (12 months): 3
+   Category: Security & Privacy
+   Tech: TypeScript, Markdown
+   License: MIT
+   Description: Interactive guidance for improving personal digital security.
+   Assessment: GitRanks reports 2 new contributor(s) in the 12-month snapshot and 8 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/lissy93/personal-security-checklist/contributors ; https://github.com/lissy93/personal-security-checklist
+
+13. Security Audit Skill
+   GitHub: https://github.com/cloudflare/security-audit-skill
+   Stars: 75,347 | Active contributors (12 months): 3
+   Category: Security & Privacy
+   Tech: Markdown, JavaScript
+   License: MIT
+   Description: Defensive code review guidance for coding assistants.
+   Assessment: GitRanks reports 3 new contributor(s) in the 12-month snapshot and 5 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/cloudflare/security-audit-skill/contributors ; https://github.com/cloudflare/security-audit-skill
+
+14. DefGuard
+   GitHub: https://github.com/DefGuard/defguard
+   Stars: 2,934 | Active contributors (12 months): 8
+   Category: Security & Privacy
+   Tech: Rust, TypeScript
+   License: AGPL (open core; separate enterprise terms)
+   Description: Identity and access management with VPN integration.
+   Assessment: GitRanks reports a small 12-month active contributor base. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/DefGuard/defguard/contributors ; https://github.com/DefGuard/defguard
+
+15. 0security
+   GitHub: https://github.com/0sec-labs/0security
+   Stars: 1,505 | Active contributors (12 months): 5
+   Category: Security & Privacy
+   Tech: TypeScript, Python
+   License: Apache-2.0 (open core; enterprise directory excluded)
+   Description: Framework for automated defensive security analysis and remediation.
+   Assessment: GitRanks reports 5 new contributor(s) in the 12-month snapshot and 351 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/0sec-labs/0security/contributors ; https://github.com/0sec-labs/0security

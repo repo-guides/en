@@ -1,0 +1,149 @@
+1. RevoGrid
+   GitHub: https://github.com/revolist/revogrid
+   Stars: 3,472 | Active contributors (12 months): 5
+   Category: Web & App Development
+   Tech: TypeScript
+   License: MIT
+   Description: Virtualized spreadsheet-style data grid for web applications.
+   Assessment: GitHub explicitly welcomes code, test, documentation and bug-report contributions; active development.
+   Source: https://gitranks.com/repo/revolist/revogrid/contributors ; https://github.com/revolist/revogrid
+
+2. ng-mocks
+   GitHub: https://github.com/help-me-mom/ng-mocks
+   Stars: 1,165 | Active contributors (12 months): 5
+   Category: Web & App Development
+   Tech: TypeScript
+   License: MIT
+   Description: Angular testing utilities for mocking components and services.
+   Assessment: Four first-time contributors in the past year and a contribution guide; useful for frontend testing specialists.
+   Source: https://gitranks.com/repo/help-me-mom/ng-mocks/contributors ; https://github.com/help-me-mom/ng-mocks
+
+3. React Docgen
+   GitHub: https://github.com/reactjs/react-docgen
+   Stars: 3,819 | Active contributors (12 months): 4
+   Category: Web & App Development
+   Tech: TypeScript, JavaScript
+   License: MIT
+   Description: Extracts component metadata for React documentation.
+   Assessment: GitRanks reports 3 new contributor(s) in the 12-month snapshot and 6 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/reactjs/react-docgen/contributors ; https://github.com/reactjs/react-docgen
+
+4. Boring Avatars
+   GitHub: https://github.com/boringdesigners/boring-avatars
+   Stars: 6,506 | Active contributors (12 months): 2
+   Category: Web & App Development
+   Tech: JavaScript, TypeScript
+   License: MIT
+   Description: Generates deterministic illustrated avatars from identifiers.
+   Assessment: GitRanks reports a small 12-month active contributor base. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/boringdesigners/boring-avatars/contributors ; https://github.com/boringdesigners/boring-avatars
+
+5. next-forge
+   GitHub: https://github.com/vercel/next-forge
+   Stars: 7,792 | Active contributors (12 months): 9
+   Category: Web & App Development
+   Tech: TypeScript
+   License: MIT
+   Description: Monorepo starter for developing modern web applications.
+   Assessment: GitRanks reports 6 new contributor(s) in the 12-month snapshot and 11 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/vercel/next-forge/contributors ; https://github.com/vercel/next-forge
+
+6. AdonisJS
+   GitHub: https://github.com/adonisjs/core
+   Stars: 19,195 | Active contributors (12 months): 8
+   Category: Web & App Development
+   Tech: TypeScript
+   License: MIT
+   Description: Backend web application framework for Node.js.
+   Assessment: GitRanks reports 5 new contributor(s) in the 12-month snapshot and 12 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/adonisjs/core/contributors ; https://github.com/adonisjs/core
+
+7. Searchkit
+   GitHub: https://github.com/searchkit/searchkit
+   Stars: 4,859 | Active contributors (12 months): 2
+   Category: Web & App Development
+   Tech: TypeScript
+   License: Apache-2.0
+   Description: Tools for building search interfaces over search engine APIs.
+   Assessment: GitRanks reports 1 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/searchkit/searchkit/contributors ; https://github.com/searchkit/searchkit
+
+8. Saas UI
+   GitHub: https://github.com/saas-js/saas-ui
+   Stars: 1,659 | Active contributors (12 months): 2
+   Category: Web & App Development
+   Tech: TypeScript, React
+   License: MIT
+   Description: Reusable interface components for SaaS applications.
+   Assessment: GitRanks reports 1 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/saas-js/saas-ui/contributors ; https://github.com/saas-js/saas-ui
+
+9. Alova
+   GitHub: https://github.com/alovajs/alova
+   Stars: 4,031 | Active contributors (12 months): 2
+   Category: Web & App Development
+   Tech: TypeScript
+   License: MIT
+   Description: Client-side request orchestration and data-fetching library.
+   Assessment: GitRanks reports 1 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/alovajs/alova/contributors ; https://github.com/alovajs/alova
+
+10. Snabbdom
+   GitHub: https://github.com/snabbdom/snabbdom
+   Stars: 12,384 | Active contributors (12 months): 2
+   Category: Web & App Development
+   Tech: TypeScript
+   License: MIT
+   Description: Modular virtual DOM library for building user interfaces.
+   Assessment: GitRanks reports 1 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/snabbdom/snabbdom/contributors ; https://github.com/snabbdom/snabbdom
+
+11. IPX
+   GitHub: https://github.com/unjs/ipx
+   Stars: 2,462 | Active contributors (12 months): 9
+   Category: Web & App Development
+   Tech: TypeScript
+   License: MIT
+   Description: Image resizing and transformation service.
+   Assessment: GitRanks reports 7 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/unjs/ipx/contributors ; https://github.com/unjs/ipx
+
+12. APIFlask
+   GitHub: https://github.com/apiflask/apiflask
+   Stars: 1,139 | Active contributors (12 months): 7
+   Category: Web & App Development
+   Tech: Python
+   License: MIT
+   Description: Flask-based framework for typed and documented web APIs.
+   Assessment: GitRanks reports 4 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/apiflask/apiflask/contributors ; https://github.com/apiflask/apiflask
+
+13. React Suite
+   GitHub: https://github.com/rsuite/rsuite
+   Stars: 8,697 | Active contributors (12 months): 6
+   Category: Web & App Development
+   Tech: TypeScript, React
+   License: MIT
+   Description: Component library for implementing React application interfaces.
+   Assessment: GitRanks reports 4 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/rsuite/rsuite/contributors ; https://github.com/rsuite/rsuite
+
+14. Jooby
+   GitHub: https://github.com/jooby-project/jooby
+   Stars: 1,783 | Active contributors (12 months): 8
+   Category: Web & App Development
+   Tech: Java, Kotlin
+   License: Apache-2.0
+   Description: Web framework for JVM-based HTTP services.
+   Assessment: GitRanks reports 5 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/jooby-project/jooby/contributors ; https://github.com/jooby-project/jooby
+
+15. Koin
+   GitHub: https://github.com/InsertKoinIO/koin
+   Stars: 10,029 | Active contributors (12 months): 3
+   Category: Web & App Development
+   Tech: Kotlin
+   License: Apache-2.0
+   Description: Dependency injection toolkit for Kotlin applications.
+   Assessment: GitRanks reports 2 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/InsertKoinIO/koin/contributors ; https://github.com/InsertKoinIO/koin

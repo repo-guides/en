@@ -1,0 +1,149 @@
+1. EVMole
+   GitHub: https://github.com/cdump/evmole
+   Stars: 479 | Contributors: 9 (previous GitHub snapshot)
+   Category: Web3 & Blockchain
+   Tech: Rust, Python, JavaScript, Go
+   License: MIT
+   Description: Analyzes deployed Ethereum smart-contract bytecode.
+   Assessment: Prior Web3 selection; practical developer tooling with recent maintenance. Recheck lifetime contributor count before listing.
+   Source: https://github.com/cdump/evmole
+
+2. Vue DApp
+   GitHub: https://github.com/ethaccount/vue-dapp
+   Stars: 207 | Contributors: 8 (third-party snapshot)
+   Category: Web3 & Blockchain
+   Tech: Vue, TypeScript
+   License: MIT
+   Description: Integrates crypto wallets into Vue applications.
+   Assessment: Established but quiet; verify current maintenance.
+   Source: https://vueblocks.com/package/%40vue-dapp/walletconnect ; https://github.com/ethaccount/vue-dapp
+
+3. SEVM
+   GitHub: https://github.com/acuarica/evm
+   Stars: 119 | Contributors: 4 (GitHub verified)
+   Category: Web3 & Blockchain
+   Tech: TypeScript
+   License: MIT
+   Description: EVM bytecode analysis and decompilation.
+   Assessment: Technical interest; last observed commit March 16, 2025.
+   Source: https://github.com/acuarica/evm
+
+4. Vector
+   GitHub: https://github.com/blueshift-gg/vector
+   Stars: 70 | Contributors: 8 (GitHub verified)
+   Category: Web3 & Blockchain
+   Tech: Rust
+   License: MIT
+   Description: Offline Solana transaction signing without durable nonces.
+   Assessment: Promising niche, below 100 stars; last observed commit December 21, 2026.
+   Source: https://github.com/blueshift-gg/vector
+
+5. DexPaprika SDK
+   GitHub: https://github.com/coinpaprika/dexpaprika-sdk-ts
+   Stars: 36 | Contributors: 3 (third-party snapshot)
+   Category: Web3 & Blockchain
+   Tech: TypeScript, JavaScript
+   License: MIT
+   Description: SDK for accessing decentralized exchange data across chains.
+   Assessment: Active releases and practical developer utility.
+   Source: https://silentstars.dev/projects/coinpaprika--dexpaprika-sdk-ts/ ; https://www.npmjs.com/package/dexpaprika-sdk ; https://github.com/coinpaprika/dexpaprika-sdk-ts
+
+6. ETHDilithium
+   GitHub: https://github.com/ZKNoxHQ/ETHDILITHIUM
+   Stars: 29 | Contributors: 8 (third-party snapshot)
+   Category: Web3 & Blockchain
+   Tech: Solidity, Python
+   License: MIT
+   Description: Experimental Ethereum adaptations of ML-DSA signatures.
+   Assessment: Research-oriented; not audited or production-ready.
+   Source: https://silentstars.dev/projects/zknoxhq--ethdilithium/ ; https://github.com/ZKNoxHQ/ETHDILITHIUM
+
+7. Nethereum
+   GitHub: https://github.com/Nethereum/Nethereum
+   Stars: 2,259 | Active contributors (12 months): 2
+   Category: Web3 & Blockchain
+   Tech: C# / .NET
+   License: MIT
+   Description: Cross-platform Ethereum integration library.
+   Assessment: Established project with a small recent contributor base.
+   Source: https://gitranks.com/repo/Nethereum/Nethereum/contributors ; https://github.com/Nethereum/Nethereum
+
+8. WhatsABI
+   GitHub: https://github.com/shazow/whatsabi
+   Stars: 1,164 | Active contributors (12 months): 4
+   Category: Web3 & Blockchain
+   Tech: TypeScript
+   License: MIT
+   Description: Infers contract ABI information and resolves proxies from Ethereum bytecode.
+   Assessment: Prior Web3 selection; GitRanks reports downstream adoption and four recent contributors.
+   Source: https://gitranks.com/repo/shazow/whatsabi ; https://github.com/shazow/whatsabi
+
+9. btcwallet
+   GitHub: https://github.com/btcsuite/btcwallet
+   Stars: 1,261 | Active contributors (12 months): 9
+   Category: Web3 & Blockchain
+   Tech: Go
+   License: ISC
+   Description: Wallet software for the Bitcoin network.
+   Assessment: GitRanks reports 4 new contributor(s) in the 12-month snapshot and 22 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/btcsuite/btcwallet/contributors ; https://github.com/btcsuite/btcwallet
+
+10. Waves
+   GitHub: https://github.com/wavesplatform/Waves
+   Stars: 1,163 | Active contributors (12 months): 3
+   Category: Web3 & Blockchain
+   Tech: Scala
+   License: MIT
+   Description: Blockchain node implementation and smart-contract infrastructure.
+   Assessment: GitRanks reports a small 12-month active contributor base and 23 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/wavesplatform/Waves/contributors ; https://github.com/wavesplatform/Waves
+
+11. Mina
+   GitHub: https://github.com/MinaProtocol/mina
+   Stars: 2,128 | Active contributors (12 months): 7
+   Category: Web3 & Blockchain
+   Tech: OCaml
+   License: Apache-2.0
+   Description: Blockchain protocol built around succinct cryptographic proofs.
+   Assessment: GitRanks reports 4 new contributor(s) in the 12-month snapshot and 198 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/MinaProtocol/mina/contributors ; https://github.com/MinaProtocol/mina
+
+12. Arweave
+   GitHub: https://github.com/ArweaveTeam/arweave
+   Stars: 1,087 | Active contributors (12 months): 7
+   Category: Web3 & Blockchain
+   Tech: Erlang
+   License: GPL-2.0
+   Description: Node software for a decentralized data storage network.
+   Assessment: GitRanks reports 3 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/ArweaveTeam/arweave/contributors ; https://github.com/ArweaveTeam/arweave
+
+13. Starcoin
+   GitHub: https://github.com/starcoinorg/starcoin
+   Stars: 1,153 | Active contributors (12 months): 6
+   Category: Web3 & Blockchain
+   Tech: Rust
+   License: Apache-2.0
+   Description: Blockchain infrastructure for executing Move smart contracts.
+   Assessment: GitRanks reports 1 new contributor(s) in the 12-month snapshot and 35 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/starcoinorg/starcoin/contributors ; https://github.com/starcoinorg/starcoin
+
+14. Cryptofeed
+   GitHub: https://github.com/bmoscon/cryptofeed
+   Stars: 3,036 | Active contributors (12 months): 6
+   Category: Web3 & Blockchain
+   Tech: Python
+   License: AGPL-3.0-or-later
+   Description: Normalizes streaming market data from cryptocurrency exchanges.
+   Assessment: GitRanks reports 5 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/bmoscon/cryptofeed/contributors ; https://github.com/bmoscon/cryptofeed ; https://pypi.org/project/cryptofeed/
+
+15. Bitcart
+   GitHub: https://github.com/bitcart/bitcart
+   Stars: 1,013 | Active contributors (12 months): 5
+   Category: Web3 & Blockchain
+   Tech: Python
+   License: MIT
+   Description: Self-hosted cryptocurrency payment processing software.
+   Assessment: GitRanks reports 3 new contributor(s) in the 12-month snapshot and 13 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/bitcart/bitcart/contributors ; https://github.com/bitcart/bitcart

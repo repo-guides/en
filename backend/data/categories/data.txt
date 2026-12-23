@@ -1,0 +1,149 @@
+1. Tonbo
+   GitHub: https://github.com/tonbo-io/tonbo
+   Stars: 1,642 | Active contributors (12 months): 4
+   Category: Databases & Data Engineering
+   Tech: Rust
+   License: Apache-2.0
+   Description: Embedded database for serverless and edge applications.
+   Assessment: Recorded 117 commits and 106 merged PRs in the 12-month snapshot; strong technical opportunity.
+   Source: https://gitranks.com/repo/tonbo-io/tonbo/contributors ; https://github.com/tonbo-io/tonbo
+
+2. OpenDota
+   GitHub: https://github.com/odota/core
+   Stars: 1,640 | Active contributors (12 months): 5
+   Category: Databases & Data Engineering
+   Tech: TypeScript
+   License: MIT
+   Description: Data platform that processes Dota 2 replays and game statistics.
+   Assessment: A specialized analytics project with three first-time contributors and substantial recent code changes.
+   Source: https://gitranks.com/repo/odota/core/contributors ; https://github.com/odota/core
+
+3. Atlas
+   GitHub: https://github.com/alisinabh/atlas
+   Stars: 62 | Contributors: 7 (SilentStars snapshot)
+   Category: Databases & Data Engineering
+   Tech: Rust
+   License: Apache-2.0
+   Description: GeoIP HTTP service with automatic database refreshes.
+   Assessment: Emerging rather than popular; practical niche and small reported contributor base. Recheck maintenance before listing.
+   Source: https://silentstars.dev/projects/alisinabh--atlas/ ; https://github.com/alisinabh/atlas
+
+4. pgvector
+   GitHub: https://github.com/pgvector/pgvector
+   Stars: 23,906 | Active contributors (12 months): 8
+   Category: Databases & Data Engineering
+   Tech: C, SQL
+   License: PostgreSQL License
+   Description: Adds vector storage and similarity queries to PostgreSQL.
+   Assessment: GitRanks reports 7 new contributor(s) in the 12-month snapshot and 4 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/pgvector/pgvector/contributors ; https://github.com/pgvector/pgvector
+
+5. Datalevin
+   GitHub: https://github.com/datalevin/datalevin
+   Stars: 1,500 | Active contributors (12 months): 2
+   Category: Databases & Data Engineering
+   Tech: Clojure
+   License: EPL-2.0
+   Description: Embedded database offering Datalog queries and key-value storage.
+   Assessment: GitRanks reports a small 12-month active contributor base. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/datalevin/datalevin/contributors ; https://github.com/datalevin/datalevin
+
+6. pREST
+   GitHub: https://github.com/prest/prest
+   Stars: 4,639 | Active contributors (12 months): 5
+   Category: Databases & Data Engineering
+   Tech: Go
+   License: MIT
+   Description: Creates HTTP data APIs backed by PostgreSQL.
+   Assessment: GitRanks reports 3 new contributor(s) in the 12-month snapshot and 43 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/prest/prest/contributors ; https://github.com/prest/prest
+
+7. Rbatis
+   GitHub: https://github.com/rbatis/rbatis
+   Stars: 2,490 | Active contributors (12 months): 3
+   Category: Databases & Data Engineering
+   Tech: Rust
+   License: Apache-2.0
+   Description: Object-relational mapping and database access tools for Rust.
+   Assessment: GitRanks reports 2 new contributor(s) in the 12-month snapshot and 2 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/rbatis/rbatis/contributors ; https://github.com/rbatis/rbatis
+
+8. Liam ERD
+   GitHub: https://github.com/liam-hq/liam
+   Stars: 5,174 | Active contributors (12 months): 6
+   Category: Databases & Data Engineering
+   Tech: TypeScript
+   License: Apache-2.0
+   Description: Generates interactive entity-relationship diagrams from database schemas.
+   Assessment: GitRanks reports a small 12-month active contributor base and 23 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/liam-hq/liam/contributors ; https://github.com/liam-hq/liam
+
+9. Splink
+   GitHub: https://github.com/moj-analytical-services/splink
+   Stars: 2,590 | Active contributors (12 months): 5
+   Category: Databases & Data Engineering
+   Tech: Python
+   License: MIT
+   Description: Links records across datasets through probabilistic matching.
+   Assessment: GitRanks reports 1 new contributor(s) in the 12-month snapshot and 147 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/moj-analytical-services/splink/contributors ; https://github.com/moj-analytical-services/splink
+
+10. Streamz
+   GitHub: https://github.com/python-streamz/streamz
+   Stars: 1,304 | Active contributors (12 months): 6
+   Category: Databases & Data Engineering
+   Tech: Python
+   License: BSD-3-Clause
+   Description: Library for composing streaming data processing pipelines.
+   Assessment: GitRanks reports 4 new contributor(s) in the 12-month snapshot and 17 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/python-streamz/streamz/contributors ; https://github.com/python-streamz/streamz
+
+11. CnosDB
+   GitHub: https://github.com/cnosdb/cnosdb
+   Stars: 1,754 | Active contributors (12 months): 2
+   Category: Databases & Data Engineering
+   Tech: Rust
+   License: AGPL-3.0
+   Description: Database engine for time-series workloads.
+   Assessment: GitRanks reports 1 new contributor(s) in the 12-month snapshot and 2 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/cnosdb/cnosdb/contributors ; https://github.com/cnosdb/cnosdb
+
+12. PolarDB-X SQL
+   GitHub: https://github.com/polardb/polardbx-sql
+   Stars: 1,684 | Active contributors (12 months): 2
+   Category: Databases & Data Engineering
+   Tech: Java
+   License: Apache-2.0
+   Description: Distributed SQL database engine compatible with MySQL.
+   Assessment: GitRanks reports 1 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/polardb/polardbx-sql/contributors ; https://github.com/polardb/polardbx-sql
+
+13. chDB
+   GitHub: https://github.com/chdb-io/chdb
+   Stars: 2,931 | Active contributors (12 months): 7
+   Category: Databases & Data Engineering
+   Tech: C++, Python
+   License: Apache-2.0
+   Description: Embeddable analytical SQL engine based on ClickHouse.
+   Assessment: GitRanks reports 4 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/chdb-io/chdb/contributors ; https://github.com/chdb-io/chdb
+
+14. Dungbeetle
+   GitHub: https://github.com/zerodha/dungbeetle
+   Stars: 1,288 | Active contributors (12 months): 8
+   Category: Databases & Data Engineering
+   Tech: Go
+   License: MIT
+   Description: Processes asynchronous database query jobs.
+   Assessment: GitRanks reports 6 new contributor(s) in the 12-month snapshot and 8 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/zerodha/dungbeetle/contributors ; https://github.com/zerodha/dungbeetle
+
+15. RapidFuzz
+   GitHub: https://github.com/rapidfuzz/RapidFuzz
+   Stars: 4,230 | Active contributors (12 months): 7
+   Category: Databases & Data Engineering
+   Tech: C++, Python
+   License: MIT
+   Description: Efficient approximate string matching for data processing.
+   Assessment: GitRanks reports 5 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/rapidfuzz/RapidFuzz/contributors ; https://github.com/rapidfuzz/RapidFuzz

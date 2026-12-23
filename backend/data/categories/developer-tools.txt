@@ -1,0 +1,149 @@
+1. LiveCodes
+   GitHub: https://github.com/live-codes/livecodes
+   Stars: 1,534 | Active contributors (12 months): 5
+   Category: Developer Tools
+   Tech: TypeScript
+   License: MIT
+   Description: Browser-based playground for writing, running and sharing code.
+   Assessment: README explicitly invites contributions and provides a development guide; four first-time contributors in 12 months.
+   Source: https://gitranks.com/repo/live-codes/livecodes/contributors ; https://github.com/live-codes/livecodes
+
+2. NVM Desktop
+   GitHub: https://github.com/1111mp/nvm-desktop
+   Stars: 1,400 | Contributors: 9 (GitHub November snapshot)
+   Category: Developer Tools
+   Tech: TypeScript, Rust
+   License: MIT
+   Description: Desktop tool for installing and switching Node.js versions.
+   Assessment: GitHub displays approximately 1.4k stars and the README welcomes focused PRs. Recheck the November lifetime count before publication.
+   Source: https://github.com/1111mp/nvm-desktop
+
+3. iOS Simulator Skill
+   GitHub: https://github.com/conorluddy/ios-simulator-skill
+   Stars: 1,370 | Contributors: 3 (OSRepos November 20 snapshot)
+   Category: Developer Tools
+   Tech: Python
+   License: MIT
+   Description: Tooling for agent-assisted Xcode builds and iOS simulator interactions.
+   Assessment: Stars are the December history snapshot; November contributor metrics show a concentrated team. Verify current contributor count.
+   Source: https://osrepos.com/repo/conorluddy-ios-simulator-skill ; https://github.com/conorluddy/ios-simulator-skill
+
+4. cs
+   GitHub: https://github.com/boyter/cs
+   Stars: 1,080 | Active contributors (12 months): 3
+   Category: Developer Tools
+   Tech: Go
+   License: MIT
+   Description: Local source-code search utility.
+   Assessment: GitRanks reports 2 new contributor(s) in the 12-month snapshot and 19 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/boyter/cs/contributors ; https://github.com/boyter/cs
+
+5. sd
+   GitHub: https://github.com/chmln/sd
+   Stars: 7,515 | Active contributors (12 months): 4
+   Category: Developer Tools
+   Tech: Rust
+   License: MIT
+   Description: Command-line utility for finding and replacing text.
+   Assessment: GitRanks reports 3 new contributor(s) in the 12-month snapshot and 5 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/chmln/sd/contributors ; https://github.com/chmln/sd
+
+6. Marp CLI
+   GitHub: https://github.com/marp-team/marp-cli
+   Stars: 3,959 | Active contributors (12 months): 4
+   Category: Developer Tools
+   Tech: TypeScript
+   License: MIT
+   Description: Converts Markdown into slide presentations from the command line.
+   Assessment: GitRanks reports 3 new contributor(s) in the 12-month snapshot and 21 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/marp-team/marp-cli/contributors ; https://github.com/marp-team/marp-cli
+
+7. Verify
+   GitHub: https://github.com/VerifyTests/Verify
+   Stars: 3,476 | Active contributors (12 months): 4
+   Category: Developer Tools
+   Tech: C#
+   License: MIT
+   Description: Snapshot testing framework for checking generated outputs.
+   Assessment: GitRanks reports 2 new contributor(s) in the 12-month snapshot and 176 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/VerifyTests/Verify/contributors ; https://github.com/VerifyTests/Verify
+
+8. termscp
+   GitHub: https://github.com/veeso/termscp
+   Stars: 3,176 | Active contributors (12 months): 3
+   Category: Developer Tools
+   Tech: Rust
+   License: MIT
+   Description: Terminal file explorer with support for remote file transfers.
+   Assessment: GitRanks reports 2 new contributor(s) in the 12-month snapshot and 13 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/veeso/termscp/contributors ; https://github.com/veeso/termscp
+
+9. tview
+   GitHub: https://github.com/rivo/tview
+   Stars: 14,154 | Active contributors (12 months): 3
+   Category: Developer Tools
+   Tech: Go
+   License: MIT
+   Description: Widget library for interactive terminal applications.
+   Assessment: GitRanks reports 2 new contributor(s) in the 12-month snapshot and 5 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/rivo/tview/contributors ; https://github.com/rivo/tview
+
+10. Glow
+   GitHub: https://github.com/charmbracelet/glow
+   Stars: 28,296 | Active contributors (12 months): 5
+   Category: Developer Tools
+   Tech: Go
+   License: MIT
+   Description: Renders formatted Markdown in terminal environments.
+   Assessment: GitRanks reports 3 new contributor(s) in the 12-month snapshot and 11 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/charmbracelet/glow/contributors ; https://github.com/charmbracelet/glow
+
+11. Nightwatch
+   GitHub: https://github.com/nightwatchjs/nightwatch
+   Stars: 11,952 | Active contributors (12 months): 4
+   Category: Developer Tools
+   Tech: JavaScript
+   License: MIT
+   Description: Automated browser and end-to-end application testing framework.
+   Assessment: GitRanks reports 3 new contributor(s) in the 12-month snapshot and 13 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/nightwatchjs/nightwatch/contributors ; https://github.com/nightwatchjs/nightwatch
+
+12. Gauge
+   GitHub: https://github.com/getgauge/gauge
+   Stars: 3,202 | Active contributors (12 months): 7
+   Category: Developer Tools
+   Tech: Go
+   License: Apache-2.0
+   Description: Test automation framework based on readable executable specifications.
+   Assessment: GitRanks reports 3 new contributor(s) in the 12-month snapshot and 30 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/getgauge/gauge/contributors ; https://github.com/getgauge/gauge
+
+13. golangci-lint Action
+   GitHub: https://github.com/golangci/golangci-lint-action
+   Stars: 1,455 | Active contributors (12 months): 5
+   Category: Developer Tools
+   Tech: TypeScript
+   License: MIT
+   Description: Integrates Go lint checks with GitHub Actions workflows.
+   Assessment: GitRanks reports 3 new contributor(s) in the 12-month snapshot and 16 merged pull requests. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/golangci/golangci-lint-action/contributors ; https://github.com/golangci/golangci-lint-action
+
+14. Lite XL
+   GitHub: https://github.com/lite-xl/lite-xl
+   Stars: 6,555 | Active contributors (12 months): 7
+   Category: Developer Tools
+   Tech: Lua, C
+   License: MIT
+   Description: Lightweight extensible source-code editor.
+   Assessment: GitRanks reports 4 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/lite-xl/lite-xl/contributors ; https://github.com/lite-xl/lite-xl
+
+15. Taplo
+   GitHub: https://github.com/tamasfe/taplo
+   Stars: 2,438 | Active contributors (12 months): 8
+   Category: Developer Tools
+   Tech: Rust
+   License: MIT
+   Description: TOML formatting, validation and editor language tooling.
+   Assessment: GitRanks reports 7 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
+   Source: https://gitranks.com/repo/tamasfe/taplo/contributors ; https://github.com/tamasfe/taplo

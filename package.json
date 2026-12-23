@@ -1,0 +1,1 @@
+{"name":"repo-guides-platform","private":true,"version":"2.0.0","engines":{"node":">=24 <25"},"scripts":{"test":"npm --prefix backend test && npm --prefix frontend test","frontend":"npm --prefix frontend start","backend":"npm --prefix backend start","generate":"node scripts/generate-pages.mjs"}}
