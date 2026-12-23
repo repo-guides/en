@@ -10,6 +10,14 @@ export function safeUrl(value) {
   }
 }
 
+export function applyMetadata(projects, metadata = {}) {
+  return projects.map(project => {
+    const avatar = safeUrl(String(metadata[project.id]?.avatar || ''));
+    if (!avatar || new URL(avatar).hostname !== 'avatars.githubusercontent.com') return project;
+    return {...project, avatar};
+  });
+}
+
 export function parseProjects(text) {
   const entries = [];
   const errors = [];
