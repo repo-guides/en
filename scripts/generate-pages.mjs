@@ -13,7 +13,7 @@ for(const r of routeIds){const directory=new URL(r?r+'/':'',root);mkdirSync(dire
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self' https: http://localhost:8787 http://127.0.0.1:8787; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https://avatars.githubusercontent.com; connect-src 'self' https: http://localhost:8787 http://127.0.0.1:8787; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>${escape(titles[r])} · Repo Guides</title>
 <meta name="description" content="Explore promising open-source projects and find contribution opportunities.">
 <link rel="icon" href="${prefix}assets/logo.svg" type="image/svg+xml">
