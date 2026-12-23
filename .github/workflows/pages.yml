@@ -32,6 +32,7 @@ jobs:
         run: |
           mkdir -p .pages-output
           cp -R frontend/. .pages-output/
+          cp backend/data/repository-metadata.js .pages-output/assets/repository-metadata.js
           rm -rf .pages-output/tests .pages-output/package.json
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
