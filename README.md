@@ -1,6 +1,8 @@
 # Repo Guides
 
-An open-source reward directory in the GitHub ecosystem. Static GitHub Pages frontend with 15 real route pages, a Node.js 24 API, SQLite persistence and GitHub OAuth. Includes a researched catalog of projects with verified contributor-reward histories, split across nine categories, with search, contributor and technology filters, saved repositories, and detailed project guides.
+Repo Guides helps software engineers and technical professionals discover meaningful open-source contribution opportunities. Its curated catalog brings together technically relevant projects, practical contribution guidance and documented contributor rewards, helping experts assess where to invest their time and skills.
+
+The platform includes a static GitHub Pages frontend with 15 route pages, a Node.js 24 API, SQLite persistence and GitHub OAuth. Repositories span nine categories, with search, contributor and technology filters, saved repositories, and detailed project guides.
 
 ## Start here
 

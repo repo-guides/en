@@ -15,7 +15,7 @@ for(const r of routeIds){const directory=new URL(r?r+'/':'',root);mkdirSync(dire
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https://avatars.githubusercontent.com; connect-src 'self' https: http://localhost:8787 http://127.0.0.1:8787; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>${escape(titles[r])} · Repo Guides</title>
-<meta name="description" content="Explore promising open-source projects and find contribution opportunities.">
+<meta name="description" content="Discover open-source projects where your technical expertise can make a meaningful impact, with curated project guides and documented contributor rewards.">
 <link rel="icon" href="${prefix}assets/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${prefix}assets/styles.css">
 <script type="module" src="${prefix}assets/app.js"></script>
