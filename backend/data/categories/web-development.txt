@@ -1,219 +1,29 @@
-1. RevoGrid
-   GitHub: https://github.com/revolist/revogrid
-   Stars: 3,472 | Active contributors (12 months): 5
-   Category: Web & App Development
-   Tech: TypeScript
-   License: MIT
-   Description: Virtualized spreadsheet-style data grid for web applications.
-   Assessment: GitHub explicitly welcomes code, test, documentation and bug-report contributions; active development.
-   Source: https://gitranks.com/repo/revolist/revogrid/contributors ; https://github.com/revolist/revogrid
-
-2. ng-mocks
-   GitHub: https://github.com/help-me-mom/ng-mocks
-   Stars: 1,165 | Active contributors (12 months): 5
-   Category: Web & App Development
-   Tech: TypeScript
-   License: MIT
-   Description: Angular testing utilities for mocking components and services.
-   Assessment: Four first-time contributors in the past year and a contribution guide; useful for frontend testing specialists.
-   Source: https://gitranks.com/repo/help-me-mom/ng-mocks/contributors ; https://github.com/help-me-mom/ng-mocks
-
-3. React Docgen
-   GitHub: https://github.com/reactjs/react-docgen
-   Stars: 3,819 | Active contributors (12 months): 4
-   Category: Web & App Development
-   Tech: TypeScript, JavaScript
-   License: MIT
-   Description: Extracts component metadata for React documentation.
-   Assessment: GitRanks reports 3 new contributor(s) in the 12-month snapshot and 6 merged pull requests. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/reactjs/react-docgen/contributors ; https://github.com/reactjs/react-docgen
-
-4. Boring Avatars
-   GitHub: https://github.com/boringdesigners/boring-avatars
-   Stars: 6,506 | Active contributors (12 months): 2
-   Category: Web & App Development
-   Tech: JavaScript, TypeScript
-   License: MIT
-   Description: Generates deterministic illustrated avatars from identifiers.
-   Assessment: GitRanks reports a small 12-month active contributor base. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/boringdesigners/boring-avatars/contributors ; https://github.com/boringdesigners/boring-avatars
-
-5. next-forge
-   GitHub: https://github.com/vercel/next-forge
-   Stars: 7,792 | Active contributors (12 months): 9
-   Category: Web & App Development
-   Tech: TypeScript
-   License: MIT
-   Description: Monorepo starter for developing modern web applications.
-   Assessment: GitRanks reports 6 new contributor(s) in the 12-month snapshot and 11 merged pull requests. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/vercel/next-forge/contributors ; https://github.com/vercel/next-forge
-
-6. AdonisJS
-   GitHub: https://github.com/adonisjs/core
-   Stars: 19,195 | Active contributors (12 months): 8
-   Category: Web & App Development
-   Tech: TypeScript
-   License: MIT
-   Description: Backend web application framework for Node.js.
-   Assessment: GitRanks reports 5 new contributor(s) in the 12-month snapshot and 12 merged pull requests. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/adonisjs/core/contributors ; https://github.com/adonisjs/core
-
-7. Searchkit
-   GitHub: https://github.com/searchkit/searchkit
-   Stars: 4,859 | Active contributors (12 months): 2
-   Category: Web & App Development
-   Tech: TypeScript
-   License: Apache-2.0
-   Description: Tools for building search interfaces over search engine APIs.
-   Assessment: GitRanks reports 1 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/searchkit/searchkit/contributors ; https://github.com/searchkit/searchkit
-
-8. Saas UI
-   GitHub: https://github.com/saas-js/saas-ui
-   Stars: 1,659 | Active contributors (12 months): 2
+1. Plate
+   GitHub: https://github.com/udecode/plate
+   Stars: 16,748 | Contributors: 269 (GitHub snapshot)
    Category: Web & App Development
    Tech: TypeScript, React
    License: MIT
-   Description: Reusable interface components for SaaS applications.
-   Assessment: GitRanks reports 1 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/saas-js/saas-ui/contributors ; https://github.com/saas-js/saas-ui
+   Description: Rich-text editor framework built with React and modern component primitives.
+   Assessment: Verified Algora reward history includes seven completed bounties. Paid work is limited to designated and still-open bounty issues.
+   Source: https://github.com/udecode/plate/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json
 
-9. Alova
-   GitHub: https://github.com/alovajs/alova
-   Stars: 4,031 | Active contributors (12 months): 2
+2. Highlight
+   GitHub: https://github.com/highlight/highlight
+   Stars: 9,404 | Contributors: 86 (GitHub snapshot)
    Category: Web & App Development
-   Tech: TypeScript
-   License: MIT
-   Description: Client-side request orchestration and data-fetching library.
-   Assessment: GitRanks reports 1 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/alovajs/alova/contributors ; https://github.com/alovajs/alova
+   Tech: TypeScript, React, Go
+   License: Apache-2.0 (core), repository-specific exceptions
+   Description: Full-stack observability platform with session replay, tracing, logs and error monitoring.
+   Assessment: Verified Algora reward history includes three completed bounties, and the snapshot records a currently open funded issue. Confirm it remains unclaimed.
+   Source: https://github.com/highlight/highlight/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://github.com/highlight/highlight/issues?q=label%3A%22%F0%9F%92%8E+Bounty%22
 
-10. Snabbdom
-   GitHub: https://github.com/snabbdom/snabbdom
-   Stars: 12,384 | Active contributors (12 months): 2
+3. ZIO HTTP
+   GitHub: https://github.com/zio/zio-http
+   Stars: 882 | Contributors: 230 (GitHub snapshot)
    Category: Web & App Development
-   Tech: TypeScript
-   License: MIT
-   Description: Modular virtual DOM library for building user interfaces.
-   Assessment: GitRanks reports 1 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/snabbdom/snabbdom/contributors ; https://github.com/snabbdom/snabbdom
-
-11. IPX
-   GitHub: https://github.com/unjs/ipx
-   Stars: 2,462 | Active contributors (12 months): 9
-   Category: Web & App Development
-   Tech: TypeScript
-   License: MIT
-   Description: Image resizing and transformation service.
-   Assessment: GitRanks reports 7 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/unjs/ipx/contributors ; https://github.com/unjs/ipx
-
-12. APIFlask
-   GitHub: https://github.com/apiflask/apiflask
-   Stars: 1,139 | Active contributors (12 months): 7
-   Category: Web & App Development
-   Tech: Python
-   License: MIT
-   Description: Flask-based framework for typed and documented web APIs.
-   Assessment: GitRanks reports 4 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/apiflask/apiflask/contributors ; https://github.com/apiflask/apiflask
-
-13. React Suite
-   GitHub: https://github.com/rsuite/rsuite
-   Stars: 8,697 | Active contributors (12 months): 6
-   Category: Web & App Development
-   Tech: TypeScript, React
-   License: MIT
-   Description: Component library for implementing React application interfaces.
-   Assessment: GitRanks reports 4 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/rsuite/rsuite/contributors ; https://github.com/rsuite/rsuite
-
-14. Jooby
-   GitHub: https://github.com/jooby-project/jooby
-   Stars: 1,783 | Active contributors (12 months): 8
-   Category: Web & App Development
-   Tech: Java, Kotlin
+   Tech: Scala
    License: Apache-2.0
-   Description: Web framework for JVM-based HTTP services.
-   Assessment: GitRanks reports 5 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/jooby-project/jooby/contributors ; https://github.com/jooby-project/jooby
-
-15. Koin
-   GitHub: https://github.com/InsertKoinIO/koin
-   Stars: 10,029 | Active contributors (12 months): 3
-   Category: Web & App Development
-   Tech: Kotlin
-   License: Apache-2.0
-   Description: Dependency injection toolkit for Kotlin applications.
-   Assessment: GitRanks reports 2 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/InsertKoinIO/koin/contributors ; https://github.com/InsertKoinIO/koin
-
-16. svelte
-   GitHub: https://github.com/sveltejs/svelte
-   Stars: 90,342 | Contributors: 1,064 (GitHub lifetime count)
-   Category: Web & App Development
-   Tech: JavaScript
-   License: MIT
-   Description: web development for the rest of us.
-   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
-   Source: https://github.com/sveltejs/svelte
-
-17. core
-   GitHub: https://github.com/vuejs/core
-   Stars: 55,369 | Contributors: 692 (GitHub lifetime count)
-   Category: Web & App Development
-   Tech: TypeScript
-   License: MIT
-   Description: 🖖 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web.
-   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
-   Source: https://github.com/vuejs/core
-
-18. astro
-   GitHub: https://github.com/withastro/astro
-   Stars: 64,825 | Contributors: 1,302 (GitHub lifetime count)
-   Category: Web & App Development
-   Tech: TypeScript
-   License: MIT
-   Description: The web framework for content-driven websites.
-   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
-   Source: https://github.com/withastro/astro
-
-19. htmx
-   GitHub: https://github.com/bigskysoftware/htmx
-   Stars: 49,703 | Contributors: 471 (GitHub lifetime count)
-   Category: Web & App Development
-   Tech: JavaScript
-   License: BSD-2-Clause
-   Description: </> htmx - high power tools for HTML.
-   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
-   Source: https://github.com/bigskysoftware/htmx
-
-20. fresh
-   GitHub: https://github.com/freshframework/fresh
-   Stars: 13,764 | Contributors: 327 (GitHub lifetime count)
-   Category: Web & App Development
-   Tech: TypeScript
-   License: MIT
-   Description: The framework so simple, you already know it.
-   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
-   Source: https://github.com/freshframework/fresh
-
-21. hono
-   GitHub: https://github.com/honojs/hono
-   Stars: 33,583 | Contributors: 391 (GitHub lifetime count)
-   Category: Web & App Development
-   Tech: TypeScript
-   License: MIT
-   Description: Web framework built on Web Standards.
-   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
-   Source: https://github.com/honojs/hono
-
-22. fastify
-   GitHub: https://github.com/fastify/fastify
-   Stars: 37,559 | Contributors: 968 (GitHub lifetime count)
-   Category: Web & App Development
-   Tech: JavaScript
-   License: MIT
-   Description: Fast and low overhead web framework, for Node.js.
-   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
-   Source: https://github.com/fastify/fastify
+   Description: Type-safe Scala framework for building HTTP clients and servers.
+   Assessment: Verified Algora reward history includes 247 completed bounties, the largest confirmed payout count in this catalog snapshot.
+   Source: https://github.com/zio/zio-http/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json

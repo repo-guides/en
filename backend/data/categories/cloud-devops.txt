@@ -1,179 +1,19 @@
-1. Fission
-   GitHub: https://github.com/fission/fission
-   Stars: 8,955 | Active contributors (12 months): 7
+1. Coolify
+   GitHub: https://github.com/coollabsio/coolify
+   Stars: 68,615 | Contributors: 784 (GitHub snapshot)
    Category: Cloud & DevOps
-   Tech: Go
+   Tech: PHP, TypeScript, Vue
    License: Apache-2.0
-   Description: Serverless functions platform for Kubernetes.
-   Assessment: Established project with substantial recent code activity, five first-time contributors and contribution documentation.
-   Source: https://gitranks.com/repo/fission/fission/contributors ; https://github.com/fission/fission
+   Description: Self-hosted platform for deploying applications, databases and services.
+   Assessment: Verified Algora reward history includes six completed bounties. Payment is attached to designated bounty issues rather than every accepted contribution.
+   Source: https://github.com/coollabsio/coolify/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json
 
-2. KrakenD Community Edition
-   GitHub: https://github.com/krakend/krakend-ce
-   Stars: 2,710 | Active contributors (12 months): 7
+2. Gitea
+   GitHub: https://github.com/go-gitea/gitea
+   Stars: 59,808 | Contributors: 1,974 (GitHub snapshot)
    Category: Cloud & DevOps
-   Tech: Go
-   License: Apache-2.0
-   Description: Declarative API gateway for backend services.
-   Assessment: Established infrastructure software with a contribution guide and three first-time contributors in 12 months.
-   Source: https://gitranks.com/repo/krakend/krakend-ce/contributors ; https://github.com/krakend/krakend-ce
-
-3. Podman TUI
-   GitHub: https://github.com/containers/podman-tui
-   Stars: 1,272 | Active contributors (12 months): 6
-   Category: Cloud & DevOps
-   Tech: Go
-   License: Apache-2.0
-   Description: Terminal interface for managing Podman containers.
-   Assessment: GitRanks reports 4 new contributor(s) in the 12-month snapshot and 31 merged pull requests. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/containers/podman-tui/contributors ; https://github.com/containers/podman-tui
-
-4. DevSpace
-   GitHub: https://github.com/devspace-sh/devspace
-   Stars: 5,253 | Active contributors (12 months): 4
-   Category: Cloud & DevOps
-   Tech: Go
-   License: Apache-2.0
-   Description: Developer workflows for deploying and iterating on Kubernetes applications.
-   Assessment: GitRanks reports 2 new contributor(s) in the 12-month snapshot and 18 merged pull requests. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/devspace-sh/devspace/contributors ; https://github.com/devspace-sh/devspace
-
-5. KDash
-   GitHub: https://github.com/kdash-rs/kdash
-   Stars: 2,559 | Active contributors (12 months): 3
-   Category: Cloud & DevOps
-   Tech: Rust
+   Tech: Go, JavaScript
    License: MIT
-   Description: Terminal dashboard for inspecting Kubernetes clusters.
-   Assessment: GitRanks reports 2 new contributor(s) in the 12-month snapshot and 13 merged pull requests. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/kdash-rs/kdash/contributors ; https://github.com/kdash-rs/kdash
-
-6. Pixie
-   GitHub: https://github.com/pixie-io/pixie
-   Stars: 6,562 | Active contributors (12 months): 4
-   Category: Cloud & DevOps
-   Tech: C++, Go
-   License: Apache-2.0
-   Description: Observability tools for monitoring Kubernetes workloads.
-   Assessment: GitRanks reports 3 new contributor(s) in the 12-month snapshot and 40 merged pull requests. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/pixie-io/pixie/contributors ; https://github.com/pixie-io/pixie
-
-7. Hubble
-   GitHub: https://github.com/cilium/hubble
-   Stars: 4,391 | Active contributors (12 months): 3
-   Category: Cloud & DevOps
-   Tech: Go
-   License: Apache-2.0
-   Description: Network visibility and service observability for Cilium deployments.
-   Assessment: GitRanks reports 1 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/cilium/hubble/contributors ; https://github.com/cilium/hubble
-
-8. kubenav
-   GitHub: https://github.com/kubenav/kubenav
-   Stars: 2,295 | Active contributors (12 months): 4
-   Category: Cloud & DevOps
-   Tech: Dart, Go
-   License: MIT
-   Description: Graphical client for managing Kubernetes resources.
-   Assessment: GitRanks reports 3 new contributor(s) in the 12-month snapshot and 4 merged pull requests. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/kubenav/kubenav/contributors ; https://github.com/kubenav/kubenav
-
-9. Composerize
-   GitHub: https://github.com/composerize/composerize
-   Stars: 3,781 | Active contributors (12 months): 5
-   Category: Cloud & DevOps
-   Tech: JavaScript
-   License: MIT
-   Description: Transforms Docker run commands into Compose configurations.
-   Assessment: GitRanks reports 3 new contributor(s) in the 12-month snapshot and 4 merged pull requests. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/composerize/composerize/contributors ; https://github.com/composerize/composerize
-
-10. Kubero
-   GitHub: https://github.com/kubero-dev/kubero
-   Stars: 4,484 | Active contributors (12 months): 2
-   Category: Cloud & DevOps
-   Tech: TypeScript
-   License: GPL-3.0
-   Description: Self-hosted application deployment platform built on Kubernetes.
-   Assessment: GitRanks reports 2 new contributor(s) in the 12-month snapshot and 3 merged pull requests. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/kubero-dev/kubero/contributors ; https://github.com/kubero-dev/kubero
-
-11. OpenRun
-   GitHub: https://github.com/openrundev/openrun
-   Stars: 1,008 | Active contributors (12 months): 2
-   Category: Cloud & DevOps
-   Tech: Go
-   License: Apache-2.0 (core; separate provider licenses may apply)
-   Description: Infrastructure for deploying self-hosted applications.
-   Assessment: GitRanks reports 1 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/openrundev/openrun/contributors ; https://github.com/openrundev/openrun
-
-12. Artillery
-   GitHub: https://github.com/artilleryio/artillery
-   Stars: 9,121 | Active contributors (12 months): 5
-   Category: Cloud & DevOps
-   Tech: JavaScript, TypeScript
-   License: MPL-2.0
-   Description: Performance and load testing tools for applications and APIs.
-   Assessment: GitRanks reports 3 new contributor(s) in the 12-month snapshot and 63 merged pull requests. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/artilleryio/artillery/contributors ; https://github.com/artilleryio/artillery
-
-13. Upptime
-   GitHub: https://github.com/upptime/upptime
-   Stars: 17,225 | Active contributors (12 months): 2
-   Category: Cloud & DevOps
-   Tech: GitHub Actions, YAML
-   License: MIT
-   Description: Website availability monitoring and status pages using GitHub workflows.
-   Assessment: GitRanks reports a small 12-month active contributor base. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/upptime/upptime/contributors ; https://github.com/upptime/upptime
-
-14. Portabase
-   GitHub: https://github.com/Portabase/portabase
-   Stars: 1,954 | Active contributors (12 months): 9
-   Category: Cloud & DevOps
-   Tech: TypeScript, React
-   License: Apache-2.0
-   Description: Manages database backup and recovery workflows.
-   Assessment: GitRanks reports 5 new contributor(s) in the 12-month snapshot and 131 merged pull requests. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/Portabase/portabase/contributors ; https://github.com/Portabase/portabase
-
-15. Cypress Docker Images
-   GitHub: https://github.com/cypress-io/cypress-docker-images
-   Stars: 1,060 | Active contributors (12 months): 5
-   Category: Cloud & DevOps
-   Tech: Dockerfile, Shell
-   License: MIT
-   Description: Container image definitions for reproducible browser testing.
-   Assessment: GitRanks reports a small 12-month active contributor base and 113 merged pull requests. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/cypress-io/cypress-docker-images/contributors ; https://github.com/cypress-io/cypress-docker-images
-
-16. kind
-   GitHub: https://github.com/kubernetes-sigs/kind
-   Stars: 15,708 | Contributors: 397 (GitHub lifetime count)
-   Category: Cloud & DevOps
-   Tech: Go
-   License: Apache-2.0
-   Description: Kubernetes IN Docker - local clusters for testing Kubernetes.
-   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
-   Source: https://github.com/kubernetes-sigs/kind
-
-17. helm
-   GitHub: https://github.com/helm/helm
-   Stars: 30,823 | Contributors: 1,052 (GitHub lifetime count)
-   Category: Cloud & DevOps
-   Tech: Go
-   License: Apache-2.0
-   Description: The Kubernetes Package Manager.
-   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
-   Source: https://github.com/helm/helm
-
-18. prometheus
-   GitHub: https://github.com/prometheus/prometheus
-   Stars: 68,538 | Contributors: 1,585 (GitHub lifetime count)
-   Category: Cloud & DevOps
-   Tech: Go
-   License: Apache-2.0
-   Description: The Prometheus monitoring system and time series database.
-   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
-   Source: https://github.com/prometheus/prometheus
+   Description: Self-hosted Git service with code review, packages and continuous integration.
+   Assessment: Verified Algora reward history includes four completed bounties. Confirm that a bounty remains open and unclaimed before beginning.
+   Source: https://github.com/go-gitea/gitea/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json

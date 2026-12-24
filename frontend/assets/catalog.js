@@ -97,7 +97,7 @@ export function selectProjects(projects, { query = '', scope = 'all', category =
   const keywords = query.toLowerCase().trim().split(/\s+/).filter(Boolean);
   const visible = projects.filter(p => {
     const text = [p.name, p.slug, p.category, p.tech.join(' '), p.license, p.description].join(' ').toLowerCase();
-    return (scope === 'all' || (p.scope === scope && p.contributors < 10)) &&
+    return (scope === 'all' || p.scope === scope) &&
       (!category || p.category === category) &&
       (!language || p.tech.includes(language)) &&
       keywords.every(word => text.includes(word));

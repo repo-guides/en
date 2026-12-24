@@ -1,169 +1,19 @@
-1. Dittofeed
-   GitHub: https://github.com/dittofeed/dittofeed
-   Stars: 3,094 | Active contributors (12 months): 5
+1. Cap
+   GitHub: https://github.com/CapSoftware/Cap
+   Stars: 27,031 | Contributors: 193 (GitHub snapshot)
    Category: Open-source Applications
-   Tech: TypeScript, React
-   License: MIT
-   Description: Customer engagement and transactional messaging automation.
-   Assessment: Recent activity includes 51 merged PRs and four first-time contributors; contribution documentation is available.
-   Source: https://gitranks.com/repo/dittofeed/dittofeed/contributors ; https://github.com/dittofeed/dittofeed
+   Tech: Rust, TypeScript, React
+   License: AGPL-3.0 (most code), MIT (selected crates)
+   Description: Self-hostable screen recording and sharing application.
+   Assessment: Verified Algora reward history includes six completed bounties. Only issues carrying an active bounty are paid contribution opportunities.
+   Source: https://github.com/CapSoftware/Cap/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json
 
-2. Habo
-   GitHub: https://github.com/xpavle00/Habo
-   Stars: 1,576 | Active contributors (12 months): 3
+2. Mudlet
+   GitHub: https://github.com/Mudlet/Mudlet
+   Stars: 932 | Contributors: 211 (GitHub snapshot)
    Category: Open-source Applications
-   Tech: Dart, Flutter
+   Tech: C++, Lua
    License: GPL-3.0
-   Description: Privacy-focused habit tracker for mobile devices.
-   Assessment: Published contribution guide and five merged PRs over 12 months; two first-time contributors.
-   Source: https://gitranks.com/repo/xpavle00/Habo/contributors ; https://github.com/xpavle00/Habo
-
-3. Ulauncher
-   GitHub: https://github.com/Ulauncher/Ulauncher
-   Stars: 4,539 | Active contributors (12 months): 7
-   Category: Open-source Applications
-   Tech: Python
-   License: GPL-3.0
-   Description: Extensible desktop application launcher for Linux.
-   Assessment: GitRanks reports 5 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/Ulauncher/Ulauncher/contributors ; https://github.com/Ulauncher/Ulauncher
-
-4. Muse
-   GitHub: https://github.com/museofficial/muse
-   Stars: 1,324 | Active contributors (12 months): 3
-   Category: Open-source Applications
-   Tech: TypeScript
-   License: MIT
-   Description: Self-hosted Discord music playback bot.
-   Assessment: GitRanks reports 2 new contributor(s) in the 12-month snapshot and 21 merged pull requests. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/museofficial/muse/contributors ; https://github.com/museofficial/muse
-
-5. Slash
-   GitHub: https://github.com/yourselfhosted/slash
-   Stars: 3,194 | Active contributors (12 months): 2
-   Category: Open-source Applications
-   Tech: Go, TypeScript
-   License: AGPL-3.0
-   Description: Self-hosted bookmark and short-link manager.
-   Assessment: GitRanks reports a small 12-month active contributor base. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/yourselfhosted/slash/contributors ; https://github.com/yourselfhosted/slash
-
-6. Shlink
-   GitHub: https://github.com/getshlink/shlink
-   Stars: 5,459 | Active contributors (12 months): 2
-   Category: Open-source Applications
-   Tech: PHP
-   License: MIT
-   Description: Self-hosted URL shortening service with analytics.
-   Assessment: GitRanks reports 1 new contributor(s) in the 12-month snapshot and 67 merged pull requests. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/shlinkio/shlink/contributors ; https://github.com/getshlink/shlink
-
-7. Swing Music
-   GitHub: https://github.com/swingmx/swingmusic
-   Stars: 2,094 | Active contributors (12 months): 6
-   Category: Open-source Applications
-   Tech: Python, TypeScript
-   License: AGPL-3.0
-   Description: Self-hosted music library and playback application.
-   Assessment: GitRanks reports 5 new contributor(s) in the 12-month snapshot and 5 merged pull requests. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/swingmx/swingmusic/contributors ; https://github.com/swingmx/swingmusic
-
-8. AppFlowy
-   GitHub: https://github.com/AppFlowy-IO/AppFlowy
-   Stars: 79,130 | Active contributors (12 months): 7
-   Category: Open-source Applications
-   Tech: Rust, Dart
-   License: AGPL-3.0
-   Description: Workspace for organizing notes, documents and collaborative information.
-   Assessment: GitRanks reports 5 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/AppFlowy-IO/AppFlowy/contributors ; https://github.com/AppFlowy-IO/AppFlowy
-
-9. Dextop
-   GitHub: https://github.com/NarYuki/Dextop
-   Stars: 1,270 | Active contributors (12 months): 4
-   Category: Open-source Applications
-   Tech: Kotlin
-   License: GPL-3.0
-   Description: Desktop-like workspace for Android devices.
-   Assessment: GitRanks reports 4 new contributor(s) in the 12-month snapshot and 40 merged pull requests. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/NarYuki/Dextop/contributors ; https://github.com/NarYuki/Dextop
-
-10. Cerebro
-   GitHub: https://github.com/cerebroapp/cerebro
-   Stars: 8,574 | Active contributors (12 months): 2
-   Category: Open-source Applications
-   Tech: JavaScript
-   License: MIT
-   Description: Extensible desktop launcher and search interface.
-   Assessment: GitRanks reports a small 12-month active contributor base. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/cerebroapp/cerebro/contributors ; https://github.com/cerebroapp/cerebro
-
-11. WatchParty
-   GitHub: https://github.com/howardchung/watchparty
-   Stars: 1,278 | Active contributors (12 months): 5
-   Category: Open-source Applications
-   Tech: TypeScript
-   License: MIT
-   Description: Web application for synchronized video viewing.
-   Assessment: GitRanks reports a small 12-month active contributor base. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/howardchung/watchparty/contributors ; https://github.com/howardchung/watchparty
-
-12. PriceBuddy
-   GitHub: https://github.com/jez500/pricebuddy
-   Stars: 1,520 | Active contributors (12 months): 7
-   Category: Open-source Applications
-   Tech: PHP
-   License: GPL-3.0
-   Description: Self-hosted tool for monitoring product price changes.
-   Assessment: GitRanks reports 6 new contributor(s) in the 12-month snapshot and 35 merged pull requests. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/jez500/pricebuddy/contributors ; https://github.com/jez500/pricebuddy
-
-13. Aptabase
-   GitHub: https://github.com/aptabase/aptabase
-   Stars: 1,874 | Active contributors (12 months): 7
-   Category: Open-source Applications
-   Tech: C#, TypeScript
-   License: AGPL-3.0 (server); MIT (SDKs)
-   Description: Privacy-oriented application usage analytics.
-   Assessment: GitRanks reports 5 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/aptabase/aptabase/contributors ; https://github.com/aptabase/aptabase
-
-14. Jotty
-   GitHub: https://github.com/fccview/jotty
-   Stars: 2,043 | Active contributors (12 months): 9
-   Category: Open-source Applications
-   Tech: TypeScript
-   License: AGPL-3.0
-   Description: Self-hosted notes and checklist application.
-   Assessment: GitRanks reports 8 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/fccview/jotty/contributors ; https://github.com/fccview/jotty
-
-15. Usertour
-   GitHub: https://github.com/usertour/usertour
-   Stars: 2,342 | Active contributors (12 months): 2
-   Category: Open-source Applications
-   Tech: TypeScript
-   License: MIT
-   Description: Builds in-app product tours and onboarding experiences.
-   Assessment: GitRanks reports 1 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/usertour/usertour/contributors ; https://github.com/usertour/usertour
-
-16. immich
-   GitHub: https://github.com/immich-app/immich
-   Stars: 123,661 | Contributors: 1,080 (GitHub lifetime count)
-   Category: Open-source Applications
-   Tech: TypeScript
-   License: AGPL-3.0
-   Description: High performance self-hosted photo and video management solution.
-   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
-   Source: https://github.com/immich-app/immich
-
-17. localsend
-   GitHub: https://github.com/localsend/localsend
-   Stars: 105,699 | Contributors: 267 (GitHub lifetime count)
-   Category: Open-source Applications
-   Tech: Dart
-   License: Apache-2.0
-   Description: An open-source cross-platform alternative to AirDrop.
-   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
-   Source: https://github.com/localsend/localsend
+   Description: Cross-platform MUD client with Lua scripting and a graphical interface.
+   Assessment: Verified Algora reward history includes seven completed bounties. Review the funded issue and claimant activity before doing work.
+   Source: https://github.com/Mudlet/Mudlet/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json

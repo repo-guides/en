@@ -1,229 +1,29 @@
-1. Red
-   GitHub: https://github.com/red/red
-   Stars: 6,078 | Active contributors (12 months): 5
+1. ZIO
+   GitHub: https://github.com/zio/zio
+   Stars: 4,448 | Contributors: 766 (GitHub snapshot)
    Category: Systems, Languages & Embedded
-   Tech: Red, Red/System
-   License: BSD-3-Clause (language), BSL-1.0 (runtime)
-   Description: Programming language with a native compiler and GUI toolkit.
-   Assessment: Established interest and active compiler development; contribution guide available.
-   Source: https://gitranks.com/repo/red/red/contributors ; https://github.com/red/red
-
-2. Sming
-   GitHub: https://github.com/SmingHub/Sming
-   Stars: 1,572 | Active contributors (12 months): 5
-   Category: Systems, Languages & Embedded
-   Tech: C++
-   License: LGPL-3.0
-   Description: Framework for developing embedded C++ applications.
-   Assessment: Recorded 43 merged PRs in the 12-month snapshot and provides contribution instructions.
-   Source: https://gitranks.com/repo/SmingHub/Sming/contributors ; https://github.com/SmingHub/Sming
-
-3. Flume
-   GitHub: https://github.com/zesterer/flume
-   Stars: 3,089 | Active contributors (12 months): 8
-   Category: Systems, Languages & Embedded
-   Tech: Rust
-   License: MIT OR Apache-2.0
-   Description: Multi-producer multi-consumer channels for concurrent Rust programs.
-   Assessment: GitRanks reports 6 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/zesterer/flume/contributors ; https://github.com/zesterer/flume
-
-4. jni-rs
-   GitHub: https://github.com/jni-rs/jni-rs
-   Stars: 1,609 | Active contributors (12 months): 8
-   Category: Systems, Languages & Embedded
-   Tech: Rust
-   License: MIT OR Apache-2.0
-   Description: Rust bindings for the Java Native Interface.
-   Assessment: GitRanks reports 7 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/jni-rs/jni-rs/contributors ; https://github.com/jni-rs/jni-rs
-
-5. gperftools
-   GitHub: https://github.com/gperftools/gperftools
-   Stars: 8,988 | Active contributors (12 months): 7
-   Category: Systems, Languages & Embedded
-   Tech: C++
-   License: BSD
-   Description: Memory allocation and CPU profiling utilities.
-   Assessment: GitRanks reports 5 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/gperftools/gperftools/contributors ; https://github.com/gperftools/gperftools
-
-6. OpenTK
-   GitHub: https://github.com/opentk/opentk
-   Stars: 3,545 | Active contributors (12 months): 4
-   Category: Systems, Languages & Embedded
-   Tech: C#
-   License: MIT
-   Description: Low-level graphics and windowing bindings for .NET.
-   Assessment: GitRanks reports a small 12-month active contributor base. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/opentk/opentk/contributors ; https://github.com/opentk/opentk
-
-7. Adafruit GFX
-   GitHub: https://github.com/adafruit/Adafruit-GFX-Library
-   Stars: 2,876 | Active contributors (12 months): 7
-   Category: Systems, Languages & Embedded
-   Tech: C++
-   License: BSD
-   Description: Graphics primitives for embedded displays and microcontrollers.
-   Assessment: GitRanks reports 7 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/adafruit/Adafruit-GFX-Library/contributors ; https://github.com/adafruit/Adafruit-GFX-Library
-
-8. ClojureScript
-   GitHub: https://github.com/clojure/clojurescript
-   Stars: 9,392 | Active contributors (12 months): 3
-   Category: Systems, Languages & Embedded
-   Tech: Clojure, JavaScript
-   License: EPL-1.0
-   Description: Compiler that translates Clojure-style programs into JavaScript.
-   Assessment: GitRanks reports a small 12-month active contributor base. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/clojure/clojurescript/contributors ; https://github.com/clojure/clojurescript
-
-9. PeachPie
-   GitHub: https://github.com/peachpiecompiler/peachpie
-   Stars: 2,490 | Active contributors (12 months): 3
-   Category: Systems, Languages & Embedded
-   Tech: C#
+   Tech: Scala
    License: Apache-2.0
-   Description: Compiler and runtime for PHP on .NET.
-   Assessment: GitRanks reports 1 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/peachpiecompiler/peachpie/contributors ; https://github.com/peachpiecompiler/peachpie
+   Description: Type-safe library for asynchronous and concurrent Scala applications.
+   Assessment: Verified Algora reward history includes 90 completed bounties. Rewards are issue-specific; inspect the current amount and claim status first.
+   Source: https://github.com/zio/zio/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json
 
-10. Wuffs
-   GitHub: https://github.com/google/wuffs
-   Stars: 4,902 | Active contributors (12 months): 6
+2. Golem
+   GitHub: https://github.com/golemcloud/golem
+   Stars: 1,538 | Contributors: 30 (GitHub snapshot)
    Category: Systems, Languages & Embedded
-   Tech: Wuffs, Go, C
-   License: MIT OR Apache-2.0
-   Description: Language and libraries for safely parsing binary file formats.
-   Assessment: GitRanks reports 5 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/google/wuffs/contributors ; https://github.com/google/wuffs
-
-11. anylinuxfs
-   GitHub: https://github.com/nohajc/anylinuxfs
-   Stars: 1,689 | Active contributors (12 months): 8
-   Category: Systems, Languages & Embedded
-   Tech: Rust, Go
-   License: GPL-3.0
-   Description: Provides access to Linux filesystems on macOS.
-   Assessment: GitRanks reports 7 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/nohajc/anylinuxfs/contributors ; https://github.com/nohajc/anylinuxfs
-
-12. iPlug2
-   GitHub: https://github.com/iPlug2/iPlug2
-   Stars: 2,459 | Active contributors (12 months): 5
-   Category: Systems, Languages & Embedded
-   Tech: C++
-   License: zlib
-   Description: Cross-platform framework for audio plug-in development.
-   Assessment: GitRanks reports 2 new contributor(s) in the 12-month snapshot and 57 merged pull requests. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/iPlug2/iPlug2/contributors ; https://github.com/iPlug2/iPlug2
-
-13. ZLUDA
-   GitHub: https://github.com/vosen/ZLUDA
-   Stars: 15,218 | Active contributors (12 months): 8
-   Category: Systems, Languages & Embedded
-   Tech: Rust, C++
-   License: MIT OR Apache-2.0
-   Description: Compatibility layer for running CUDA applications on alternative GPUs.
-   Assessment: GitRanks reports 6 new contributor(s) in the 12-month snapshot. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/vosen/ZLUDA/contributors ; https://github.com/vosen/ZLUDA
-
-14. MapLibre Rust
-   GitHub: https://github.com/maplibre/maplibre-rs
-   Stars: 1,591 | Active contributors (12 months): 3
-   Category: Systems, Languages & Embedded
-   Tech: Rust
-   License: MIT OR Apache-2.0
-   Description: Native map rendering engine implemented in Rust.
-   Assessment: GitRanks reports 1 new contributor(s) in the 12-month snapshot and 10 merged pull requests. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/maplibre/maplibre-rs/contributors ; https://github.com/maplibre/maplibre-rs
-
-15. LUNA
-   GitHub: https://github.com/greatscottgadgets/luna
-   Stars: 1,150 | Active contributors (12 months): 2
-   Category: Systems, Languages & Embedded
-   Tech: Python
-   License: BSD-3-Clause
-   Description: FPGA-based framework for building and analyzing USB devices.
-   Assessment: GitRanks reports a small 12-month active contributor base and 3 merged pull requests. Confirm maintainer interest and current counts before listing.
-   Source: https://gitranks.com/repo/greatscottgadgets/luna/contributors ; https://github.com/greatscottgadgets/luna
-
-16. rust
-   GitHub: https://github.com/rust-lang/rust
-   Stars: 122,056 | Contributors: 9,148 (GitHub lifetime count)
-   Category: Systems, Languages & Embedded
-   Tech: Rust
+   Tech: Rust, WebAssembly
    License: Apache-2.0
-   Description: Empowering everyone to build reliable and efficient software.
-   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
-   Source: https://github.com/rust-lang/rust
+   Description: Durable WebAssembly runtime for reliable applications and agents.
+   Assessment: Verified Algora reward history includes five completed bounties. Check for a currently open funded issue rather than assuming all contributions are rewarded.
+   Source: https://github.com/golemcloud/golem/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json
 
-17. zig
-   GitHub: https://github.com/ziglang/zig
-   Stars: 43,487 | Contributors: 1,627 (GitHub lifetime count)
+3. tscircuit
+   GitHub: https://github.com/tscircuit/tscircuit
+   Stars: 3,232 | Contributors: 22 (GitHub snapshot)
    Category: Systems, Languages & Embedded
-   Tech: Zig
+   Tech: TypeScript, React
    License: MIT
-   Description: Moved to Codeberg.
-   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
-   Source: https://github.com/ziglang/zig
-
-18. go
-   GitHub: https://github.com/golang/go
-   Stars: 138,449 | Contributors: 3,089 (GitHub lifetime count)
-   Category: Systems, Languages & Embedded
-   Tech: Go
-   License: BSD-3-Clause
-   Description: The Go programming language.
-   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
-   Source: https://github.com/golang/go
-
-19. llvm-project
-   GitHub: https://github.com/llvm/llvm-project
-   Stars: 41,936 | Contributors: 10,518 (GitHub lifetime count)
-   Category: Systems, Languages & Embedded
-   Tech: LLVM
-   License: Apache-2.0 WITH LLVM-exception
-   Description: The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.
-   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
-   Source: https://github.com/llvm/llvm-project
-
-20. tokio
-   GitHub: https://github.com/tokio-rs/tokio
-   Stars: 34,186 | Contributors: 1,174 (GitHub lifetime count)
-   Category: Systems, Languages & Embedded
-   Tech: Rust
-   License: MIT
-   Description: A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...
-   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
-   Source: https://github.com/tokio-rs/tokio
-
-21. cosmic-epoch
-   GitHub: https://github.com/pop-os/cosmic-epoch
-   Stars: 7,148 | Contributors: 49 (GitHub lifetime count)
-   Category: Systems, Languages & Embedded
-   Tech: Just
-   License: GPL-3.0
-   Description: Next generation Cosmic desktop environment.
-   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
-   Source: https://github.com/pop-os/cosmic-epoch
-
-22. coreutils
-   GitHub: https://github.com/uutils/coreutils
-   Stars: 24,536 | Contributors: 1,179 (GitHub lifetime count)
-   Category: Systems, Languages & Embedded
-   Tech: Rust
-   License: MIT
-   Description: Cross-platform Rust rewrite of the GNU coreutils.
-   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
-   Source: https://github.com/uutils/coreutils
-
-23. wasmtime
-   GitHub: https://github.com/bytecodealliance/wasmtime
-   Stars: 19,033 | Contributors: 898 (GitHub lifetime count)
-   Category: Systems, Languages & Embedded
-   Tech: Rust
-   License: Apache-2.0
-   Description: A lightweight WebAssembly runtime that is fast, secure, and standards-compliant.
-   Assessment: Established open-source project added to broaden the directory beyond small teams; confirm current activity and contribution guidance before contributing.
-   Source: https://github.com/bytecodealliance/wasmtime
+   Description: TypeScript and React toolkit for designing electronic circuits and printed circuit boards.
+   Assessment: Verified Algora reward history includes 20 completed bounties in this repository, with additional rewarded work across the project organization.
+   Source: https://github.com/tscircuit/tscircuit/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json
