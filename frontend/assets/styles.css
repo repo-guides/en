@@ -37,3 +37,6 @@ dialog[open]{animation:dialog-in .24s cubic-bezier(.2,.8,.2,1)}dialog[open]::bac
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 .reward-summary{font-size:12px;color:var(--muted);line-height:1.5;margin:0 0 9px;overflow-wrap:anywhere}.repo-title .badge{color:var(--accent);background:var(--accent-soft);border-color:transparent}.nav-item svg{flex-shrink:0}.filters{flex-wrap:wrap}.filters .search{min-width:min(220px,100%)}
 .hero .hero-visual{transform:none;box-shadow:0 12px 28px #153f2b20}.hero .visual-top{letter-spacing:1.2px;padding:15px 20px}.hero .visual-node{padding:14px;align-items:flex-start}.hero .visual-node>span{flex-shrink:0}.hero .visual-node b{font-size:14px}.hero .visual-node small{font-size:12px;line-height:1.5}.hero .visual-line{height:15px}.hero .visual-node.final{border-color:#7fc3ac;background:#285b4c}
+.catalog-filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr))}
+.catalog-filters .search{grid-column:1/-1}
+.catalog-filters select,.catalog-filters .button{width:100%;max-width:none;min-height:38px}

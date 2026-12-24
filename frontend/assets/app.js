@@ -9,7 +9,9 @@ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const num=n=>n.toLocaleString('en-US');
 const read=(key,fallback)=>{try{return localStorage.getItem(key)??fallback}catch{return fallback}};
 const put=(key,val)=>{try{localStorage.setItem(key,val)}catch{}};
-let route=getRoute(location.pathname,base.pathname),profile=null,projects=[],saved=new Set(),loaded=false,busy=false,authMessage='',destination='repositories',query='',scope='all',sort='stars',language='',ecosystem='',reward='',density='comfortable',menuOpen=false;
+let route=getRoute(location.pathname,base.pathname),profile=null,projects=[],saved=new Set(),loaded=false,busy=false,authMessage='',destination='repositories',query='',scope='all',sort='stars',density='comfortable',menuOpen=false;
+const emptyFacets = { category: '', language: '', ecosystem: '', reward: '', rewardStatus: '', benefit: '' };
+const facets = {...emptyFacets};
 const allowedDestination=r=>routeIds.includes(r)&&!['signin','privacy','about'].includes(r)?r:'repositories';
 const isProtected=r=>r==='repositories'||r==='saved'||categories.some(c=>c.id===r);
 const logo='<img src="'+esc(new URL('assets/logo.svg',base).href)+'" width="36" height="36" alt=""><span>Repo<span class="brand-accent">Guides</span></span>';
@@ -29,11 +31,29 @@ function privacy(){return '<section class="prose"><h1>Privacy information</h1><p
 const colors={Python:'python',TypeScript:'typescript',JavaScript:'javascript',Rust:'rust',Go:'go',Java:'java',Kotlin:'kotlin',C:'c','C++':'cpp','C#':'csharp',Dart:'dart',Ruby:'ruby'};
 function projectRow(p){const [owner,repo]=p.slug.split('/'),active=p.scope==='active',avatar=p.avatar?'<img src="'+esc(p.avatar)+'" alt="" loading="lazy">':'';return '<article class="repo-row"><div class="repo-icon">'+icon('repo')+avatar+'</div><div class="repo-main"><div class="repo-title"><a href="'+esc(p.github)+'" rel="noopener noreferrer" target="_blank"><span>'+esc(owner)+'/</span>'+esc(repo)+'</a><span class="badge">'+esc(p.rewardModel || 'Reward history')+'</span></div><p>'+esc(p.description)+'</p><div class="reward-summary">'+esc([p.ecosystem,p.rewardStatus].filter(Boolean).join(' · '))+'</div><div class="repo-tags">'+p.tech.map(t=>'<button class="tag" data-lang="'+esc(t)+'">'+esc(t)+'</button>').join('')+'</div><div class="repo-meta"><span><i class="language-dot '+(colors[p.tech[0]]||'')+'"></i>'+esc(p.tech[0])+'</span><span>'+icon('scale')+esc(p.license)+'</span><span>'+icon('star')+num(p.stars)+'</span><span title="'+esc(active?'Active during the previous 12 months':p.verification)+'">'+icon('users')+(p.contributors===null?'Count unavailable':p.contributors+(active?' active (12m)':' total'))+'</span></div></div><div class="row-actions"><button class="button guide-button" data-guide="'+esc(p.id)+'">Guide '+icon('arrow')+'</button><button class="icon-button save-button '+(saved.has(p.id)?'selected':'')+'" data-save="'+esc(p.id)+'" aria-label="'+(saved.has(p.id)?'Remove saved repository':'Save repository')+'" aria-pressed="'+saved.has(p.id)+'">'+icon('bookmark')+'</button></div></article>'}
 function pool(){return projects.filter(p=>(!category()||p.category===category().name)&&(route!=='saved'||saved.has(p.id)))}
-function filtered(){return selectProjects(pool(),{query,scope,sort,language,ecosystem,reward})}
-function catalog(){const c=category(),list=pool();return '<section class="catalog"><div class="crumb">'+link('','Discover')+'<span>/</span><span>'+esc(currentTitle())+'</span></div><div class="catalog-heading"><div><div class="category-icon '+(c?.color||'mint')+'">'+icon(c?.icon||(route==='saved'?'bookmark':'repo'))+'</div><h1>'+esc(currentTitle())+'</h1><p>'+esc(c?.description||(route==='saved'?'Your personal shortlist of open-source opportunities.':'Explore Web3 projects by technical discipline, ecosystem and reward mechanism.'))+'</p></div><span class="catalog-total">'+list.length+' repositories</span></div>'+notice(authMessage)+'<div class="filters"><label class="search">'+icon('search')+'<input type="search" id="search" placeholder="Search projects, ecosystems…" value="'+esc(query)+'" autocomplete="off" aria-label="Search repositories"></label><select id="scope" aria-label="Contributor scope"><option value="all">All contributor counts</option><option value="active" '+(scope==='active'?'selected':'')+'>Active (12 months)</option><option value="lifetime" '+(scope==='lifetime'?'selected':'')+'>Lifetime contributors</option></select><select id="language" aria-label="Technology"><option value="">All technologies</option>'+[...new Set(list.flatMap(p=>p.tech))].sort().map(t=>'<option '+(language===t?'selected':'')+'>'+esc(t)+'</option>').join('')+'</select><select id="ecosystem" aria-label="Ecosystem"><option value="">All ecosystems</option>'+[...new Set(list.map(p=>p.ecosystem).filter(Boolean))].sort().map(t=>'<option '+(ecosystem===t?'selected':'')+'>'+esc(t)+'</option>').join('')+'</select><select id="reward" aria-label="Reward model"><option value="">All reward models</option>'+[...new Set(list.map(p=>p.rewardModel).filter(Boolean))].sort().map(t=>'<option '+(reward===t?'selected':'')+'>'+esc(t)+'</option>').join('')+'</select></div><div class="repo-panel"><div class="panel-header"><strong id="result-count"></strong><div class="panel-actions"><label class="sort-label">Sort <select id="sort" aria-label="Sort repositories"><option value="stars">Most stars</option><option value="contributors" '+(sort==='contributors'?'selected':'')+'>Fewest contributors</option><option value="name" '+(sort==='name'?'selected':'')+'>Name</option></select></label><button class="icon-button density" data-action="density" title="Toggle compact rows" aria-pressed="'+(density==='compact')+'">'+icon('menu')+'</button></div></div><div id="results" class="'+(density==='compact'?'compact':'')+'"></div></div><p class="snapshot-note">Reward research snapshot · December 23, 2026 · Confirm eligibility and current availability with the program operator.</p></section>'}
+function filtered(){
+  return selectProjects(pool(), { ...facets, query, scope, sort });
+}
+function filterSelect(id, label, value, options){
+  return '<select id="'+id+'" aria-label="'+esc(label)+'"><option value="">All '+esc(label.toLowerCase())+'</option>'+options.map(option=>'<option value="'+esc(option)+'"'+(value===option?' selected':'')+'>'+esc(option)+'</option>').join('')+'</select>';
+}
+function catalogFilters(list){
+  const options = values => [...new Set(values.filter(Boolean))].sort();
+  const search = '<label class="search">'+icon('search')+'<input type="search" id="search" placeholder="Search names, technologies, ecosystems…" value="'+esc(query)+'" autocomplete="off" aria-label="Search repositories"></label>';
+  const discipline = category() ? '' : filterSelect('category','Categories',facets.category,categories.filter(c=>list.some(p=>p.category===c.name)).map(c=>c.name));
+  const scopeSelect = '<select id="scope" aria-label="Contributor scope"><option value="all">All contributor counts</option><option value="active" '+(scope==='active'?'selected':'')+'>Active (12 months)</option><option value="lifetime" '+(scope==='lifetime'?'selected':'')+'>Lifetime contributors</option></select>';
+  return '<div class="filters catalog-filters">'+search+discipline+
+    filterSelect('language','Technologies',facets.language,options(list.flatMap(p=>p.tech)))+
+    filterSelect('ecosystem','Ecosystems',facets.ecosystem,options(list.map(p=>p.ecosystem)))+
+    filterSelect('reward','Reward models',facets.reward,options(list.map(p=>p.rewardModel)))+
+    filterSelect('rewardStatus','Reward statuses',facets.rewardStatus,options(list.map(p=>p.rewardStatus)))+
+    filterSelect('benefit','Contribution returns',facets.benefit,options(list.flatMap(p=>p.returns)))+
+    scopeSelect+'<button type="button" class="button" data-action="reset">Clear filters</button></div>';
+}
+function catalog(){const c=category(),list=pool();return '<section class="catalog"><div class="crumb">'+link('','Discover')+'<span>/</span><span>'+esc(currentTitle())+'</span></div><div class="catalog-heading"><div><div class="category-icon '+(c?.color||'mint')+'">'+icon(c?.icon||(route==='saved'?'bookmark':'repo'))+'</div><h1>'+esc(currentTitle())+'</h1><p>'+esc(c?.description||(route==='saved'?'Your personal shortlist of open-source opportunities.':'Explore Web3 projects by technical discipline, ecosystem and reward mechanism.'))+'</p></div><span class="catalog-total">'+list.length+' repositories</span></div>'+notice(authMessage)+catalogFilters(list)+'<div class="repo-panel"><div class="panel-header"><strong id="result-count" role="status"></strong><div class="panel-actions"><label class="sort-label">Sort <select id="sort" aria-label="Sort repositories"><option value="stars">Most stars</option><option value="contributors" '+(sort==='contributors'?'selected':'')+'>Fewest contributors</option><option value="name" '+(sort==='name'?'selected':'')+'>Name</option></select></label><button class="icon-button density" data-action="density" title="Toggle compact rows" aria-pressed="'+(density==='compact')+'">'+icon('menu')+'</button></div></div><div id="results" class="'+(density==='compact'?'compact':'')+'"></div></div><p class="snapshot-note">Reward research snapshot · December 23, 2026 · Confirm eligibility and current availability with the program operator.</p></section>'}
 function updateResults(){const results=filtered(),out=document.querySelector('#results');if(!out)return;document.querySelector('#result-count').textContent=results.length+' '+(results.length===1?'repository':'repositories');out.innerHTML=results.length?results.map(projectRow).join(''):'<div class="empty">'+icon('search')+'<h3>No repositories found</h3><p>Try changing your search or filters.</p><button class="button" data-action="reset">Clear filters</button></div>'}
 function render(){document.title=currentTitle()+' · Repo Guides';const content=route===''?home():route==='signin'?signInPage():route==='about'?about():route==='privacy'?privacy():isProtected(route)?(!profile||!loaded?loading():catalog()):'<section class="prose"><h1>Page not found</h1>'+link('','Go to homepage','button primary')+'</section>';app.innerHTML=header()+'<div class="layout">'+sidebar()+'<main id="main" class="'+(route==='signin'?'signin-main':'')+'">'+content+footer()+'</main></div><dialog id="guide" aria-labelledby="guide-title"><div id="guide-content"></div></dialog>';updateResults()}
-function setRoute(r,replace=false){route=r;menuOpen=false;query='';scope='all';sort='stars';language='';ecosystem='';reward='';if(location.pathname!==new URL(href(r)).pathname||location.search||location.hash)history[replace?'replaceState':'pushState']({},'',href(r));render();window.scrollTo(0,0)}
+function setRoute(r,replace=false){resetFacets();route=r;menuOpen=false;query='';sort='stars';if(location.pathname!==new URL(href(r)).pathname||location.search||location.hash)history[replace?'replaceState':'pushState']({},'',href(r));render();window.scrollTo(0,0)}
 async function loadCatalog(){if(loaded)return;const [catalog,bookmarks]=await Promise.all([api('/api/catalog'),api('/api/saved')]);const parsed=parseProjects(catalog.text);if(parsed.errors.length)throw Error('The catalog contains invalid entries. Contact the operator.');const metadata=await import(new URL('assets/repository-metadata.js',base)).then(module=>module.repositoryMetadata).catch(()=>catalog.metadata||{});
   // Pages and the API can deploy at different times.
   const formerNames = new Map(categories.filter(c => c.formerName).map(c => [c.formerName, c.name]));
@@ -55,13 +75,25 @@ app.addEventListener('click',async e=>{const a=e.target.closest('a[data-route]')
  if(d.action==='signin'&&!busy){busy=true;authMessage='';render();try{await startAuth('signin',destination)}catch(e){authMessage=e.message;busy=false;render()}}
  if(d.action==='logout'&&!busy){busy=true;try{const ok=await signOut();if(ok){profile=null;projects=[];loaded=false;put('rg.sessionHint','0');authMessage='You have signed out.';setRoute('signin')}}catch(e){authMessage=e.message;render()}finally{busy=false}}
  if(d.action==='density'){density=density==='compact'?'comfortable':'compact';render()}
- if(d.action==='reset'){query='';scope='all';language='';ecosystem='';reward='';render()}
+ if(d.action==='reset'){query='';resetFacets();render();document.querySelector('#search')?.focus()}
  if(d.action==='close-guide')document.querySelector('#guide').close();
- if(d.lang){language=d.lang;render()}
+ if(d.lang){facets.language=d.lang;render()}
  if(d.guide){const p=projects.find(p=>p.id===d.guide);if(p)details(p)}
  if(d.save&&!b.disabled){b.disabled=true;try{const result=await api('/api/saved',{method:saved.has(d.save)?'DELETE':'PUT',body:JSON.stringify({repo:d.save})});saved=new Set(result.repos);updateResults()}catch(err){if(err.status===401){profile=null;loaded=false;await openRoute(route,true)}else{authMessage=err.message;render()}}finally{b.disabled=false}}
 });
-app.addEventListener('input',e=>{if(e.target.id==='search'){query=e.target.value;updateResults()}});app.addEventListener('change',e=>{if(e.target.id==='scope')scope=e.target.value;else if(e.target.id==='sort')sort=e.target.value;else if(e.target.id==='language')language=e.target.value;else if(e.target.id==='ecosystem')ecosystem=e.target.value;else if(e.target.id==='reward')reward=e.target.value;else return;updateResults()});
+function resetFacets(){
+  scope='all';
+  Object.assign(facets,emptyFacets);
+}
+app.addEventListener('input',e=>{if(e.target.id==='search'){query=e.target.value;updateResults()}});
+app.addEventListener('change',e=>{
+  const {id,value}=e.target;
+  if(id==='scope')scope=value;
+  else if(id==='sort')sort=value;
+  else if(Object.hasOwn(facets,id))facets[id]=value;
+  else return;
+  updateResults();
+});
 app.addEventListener('error',e=>{if(e.target.matches?.('.repo-icon img'))e.target.remove()},true);
 window.addEventListener('popstate',()=>openRoute(getRoute(location.pathname,base.pathname),true));
 document.addEventListener('keydown',e=>{if(e.key==='/'&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)&&!document.querySelector('dialog')?.open){const s=document.querySelector('#search');if(s){e.preventDefault();s.focus()}}});

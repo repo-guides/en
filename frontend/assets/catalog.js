@@ -107,15 +107,16 @@ export function parseProjects(text) {
   return { projects: entries, errors };
 }
 
-export function selectProjects(projects, { query = '', scope = 'all', category = '', sort = 'recommended', language = '', ecosystem = '', reward = '', benefit = '' } = {}) {
+export function selectProjects(projects, { query = '', scope = 'all', category = '', sort = 'recommended', language = '', ecosystem = '', reward = '', rewardStatus = '', benefit = '' } = {}) {
   const keywords = query.toLowerCase().trim().split(/\s+/).filter(Boolean);
   const visible = projects.filter(p => {
-    const text = [p.name, p.slug, p.category, p.tech.join(' '), p.license, p.description, p.ecosystem, p.rewardModel, p.rewardStatus, ...(p.returns || []), p.returnDetails].join(' ').toLowerCase();
+    const text = [p.name, p.slug, p.category, p.tech.join(' '), p.license, p.description, p.ecosystem, p.rewardModel, p.rewardStatus, ...(p.returns || []), p.returnDetails, p.assessment].join(' ').toLowerCase();
     return (scope === 'all' || (p.scope === scope && p.contributors !== null)) &&
       (!category || p.category === category) &&
       (!language || p.tech.includes(language)) &&
       (!ecosystem || p.ecosystem === ecosystem) &&
       (!reward || p.rewardModel === reward) &&
+      (!rewardStatus || p.rewardStatus === rewardStatus) &&
       (!benefit || p.returns?.includes(benefit)) &&
       keywords.every(word => text.includes(word));
   });
