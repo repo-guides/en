@@ -25,3 +25,45 @@
    Description: Smart contract programming language and compiler.
    Assessment: The Ethereum Foundation's public bug bounty explicitly includes this client or compiler. Rewards depend on eligible reproducible findings and validated impact. Review the published scope and use the official private disclosure form. General feature work is outside this reward pathway.
    Source: https://ethereum.org/bug-bounty/ ; https://github.com/vyperlang/vyper
+
+3. Cairo
+   GitHub: https://github.com/starkware-libs/cairo
+   Stars: 1,900 | Contributors: Not reported
+   Category: Smart Contracts
+   Tech: Rust, Cairo
+   License: Apache-2.0
+   Ecosystem: Starknet
+   Reward model: Grant
+   Reward status: Application required
+   Opportunity: https://www.starknet.io/grants/
+   Description: Compiler and tooling for Cairo programs and Starknet smart contracts.
+   Assessment: Pitch an eligible Cairo-based infrastructure or tooling project against a Starknet grant track and provide a prototype and milestones.
+   Source: https://www.starknet.io/grants/ ; https://github.com/starkware-libs/cairo
+
+4. OpenZeppelin Contracts for Cairo
+   GitHub: https://github.com/OpenZeppelin/cairo-contracts
+   Stars: 908 | Contributors: Not reported
+   Category: Smart Contracts
+   Tech: Cairo
+   License: MIT
+   Ecosystem: Starknet
+   Reward model: Grant
+   Reward status: Application required
+   Opportunity: https://www.starknet.io/grants/
+   Description: Reusable Cairo components for common Starknet contract patterns.
+   Assessment: Apply with a qualifying Starknet integration or new tooling built around the library. Confirm program requirements for the proposed work.
+   Source: https://www.starknet.io/grants/ ; https://github.com/OpenZeppelin/cairo-contracts
+
+5. OpenZeppelin Uniswap Hooks
+   GitHub: https://github.com/OpenZeppelin/uniswap-hooks
+   Stars: 129 | Contributors: Not reported
+   Category: Smart Contracts
+   Tech: Solidity
+   License: MIT
+   Ecosystem: Uniswap
+   Reward model: Grant
+   Reward status: Application required
+   Opportunity: https://www.uniswapfoundation.org/grants
+   Description: Reusable Solidity components for developing Uniswap v4 hooks.
+   Assessment: The Uniswap Foundation lists this library as a funded project. Apply with a scoped library extension or hook tooling proposal.
+   Source: https://www.uniswapfoundation.org/grants ; https://github.com/OpenZeppelin/uniswap-hooks

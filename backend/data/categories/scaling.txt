@@ -25,3 +25,45 @@
    Description: Open-source rollup stack and scaling infrastructure.
    Assessment: Optimism offers security rewards in USDC for eligible vulnerabilities affecting covered OP Stack deployments or components. Verify the exact asset, impact and submission rules; use the designated disclosure channel. This is a vulnerability research pathway.
    Source: https://immunefi.com/bug-bounty/optimism/scope/ ; https://immunefi.com/bug-bounty/optimism/information/ ; https://github.com/ethereum-optimism/optimism
+
+3. OP Stack Specifications
+   GitHub: https://github.com/ethereum-optimism/specs
+   Stars: 180 | Contributors: Not reported
+   Category: Layer 2 & Scaling
+   Tech: Markdown
+   License: CC0-1.0
+   Ecosystem: Optimism
+   Reward model: Grant
+   Reward status: Matching mission required
+   Opportunity: https://optimism.io/collective
+   Description: Protocol specifications for OP Stack rollups, including derivation and network behavior.
+   Assessment: Check current Optimism missions for eligible protocol standardization or documentation work.
+   Source: https://optimism.io/collective ; https://github.com/ethereum-optimism/specs
+
+4. ZKsync Era
+   GitHub: https://github.com/matter-labs/zksync-era
+   Stars: 3,200 | Contributors: Not reported
+   Category: Layer 2 & Scaling
+   Tech: Rust
+   License: MIT OR Apache-2.0
+   Ecosystem: ZKsync
+   Reward model: Security bounty
+   Reward status: Scoped assets
+   Opportunity: https://immunefi.com/bug-bounty/zksyncera/scope/
+   Description: Node software for an Ethereum validity rollup.
+   Assessment: Review the Blockchain/DLT scope for eligible assets and submit qualifying reports only through the program's private channel.
+   Source: https://immunefi.com/bug-bounty/zksyncera/scope/ ; https://github.com/matter-labs/zksync-era
+
+5. Juno
+   GitHub: https://github.com/NethermindEth/juno
+   Stars: 453 | Contributors: Not reported
+   Category: Layer 2 & Scaling
+   Tech: Go
+   License: Apache-2.0
+   Ecosystem: Starknet
+   Reward model: Grant
+   Reward status: Application required
+   Opportunity: https://www.starknet.io/grants/
+   Description: Starknet full node with synchronization and JSON-RPC support.
+   Assessment: Starknet lists infrastructure under its Innovation Grants. Confirm eligibility for a scoped Starknet integration or node tooling project before applying.
+   Source: https://www.starknet.io/grants/ ; https://github.com/NethermindEth/juno

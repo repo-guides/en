@@ -25,3 +25,45 @@
    Description: Oracle node and decentralized data infrastructure.
    Assessment: Chainlink's public program includes the core node and specified contracts. Eligible vulnerability reports are assessed for impact and may receive USDC payments. Focus on the open-source core and confirm exact in-scope assets and private disclosure rules.
    Source: https://immunefi.com/bug-bounty/chainlink/scope/ ; https://immunefi.com/bug-bounty/chainlink/information/ ; https://github.com/smartcontractkit/chainlink
+
+3. Pyth Crosschain
+   GitHub: https://github.com/pyth-network/pyth-crosschain
+   Stars: 253 | Contributors: Not reported
+   Category: Oracles & Analytics
+   Tech: Rust, Solidity, TypeScript
+   License: Apache-2.0 (see component licenses)
+   Ecosystem: Pyth
+   Reward model: Security bounty
+   Reward status: Scoped assets
+   Opportunity: https://immunefi.com/bug-bounty/pythnetwork/scope/
+   Description: Oracle contracts and SDKs that transport Pyth price feeds to multiple chains.
+   Assessment: The program lists deployed Pyth Crosschain assets. Check the applicable asset and reporting rules and use the private submission channel.
+   Source: https://immunefi.com/bug-bounty/pythnetwork/scope/ ; https://github.com/pyth-network/pyth-crosschain
+
+4. Esplora
+   GitHub: https://github.com/Blockstream/esplora
+   Stars: 1,300 | Contributors: Not reported
+   Category: Oracles & Analytics
+   Tech: JavaScript
+   License: MIT
+   Ecosystem: Bitcoin
+   Reward model: Grant
+   Reward status: Cyclical application
+   Opportunity: https://opensats.org/apply
+   Description: Self-hostable explorer for Bitcoin and Liquid transactions and blocks.
+   Assessment: Propose a public Bitcoin explorer improvement, such as accessibility or indexing documentation, to the OpenSats General Fund.
+   Source: https://opensats.org/apply ; https://github.com/Blockstream/esplora
+
+5. Mempool
+   GitHub: https://github.com/mempool/mempool
+   Stars: 2,900 | Contributors: Not reported
+   Category: Oracles & Analytics
+   Tech: TypeScript
+   License: AGPL-3.0
+   Ecosystem: Bitcoin
+   Reward model: Grant
+   Reward status: Cyclical application
+   Opportunity: https://opensats.org/apply
+   Description: Bitcoin block explorer and dashboard for fee markets and pending transactions.
+   Assessment: Propose a scoped improvement to open Bitcoin analytics, with a public roadmap and references, to the OpenSats General Fund.
+   Source: https://opensats.org/apply ; https://github.com/mempool/mempool

@@ -25,3 +25,45 @@
    Description: Zero-knowledge virtual machine for verifiable program execution.
    Assessment: SP1's public security program covers specified proof-system components and eligible soundness or completeness vulnerabilities. Review the exact code scope and proof requirements, and report privately through the program. Awards depend on validation and severity.
    Source: https://immunefi.com/bug-bounty/sp1/scope/ ; https://immunefi.com/bug-bounty/sp1/information/ ; https://github.com/succinctlabs/sp1
+
+3. Payjoin Dev Kit
+   GitHub: https://github.com/payjoin/rust-payjoin
+   Stars: 169 | Contributors: Not reported
+   Category: Privacy & Zero-Knowledge
+   Tech: Rust
+   License: MIT (see crate licenses)
+   Ecosystem: Bitcoin
+   Reward model: Grant
+   Reward status: Cyclical application
+   Opportunity: https://opensats.org/apply
+   Description: Libraries and tools for building Payjoin support into Bitcoin wallets.
+   Assessment: OpenSats names Payjoin Dev Kit among projects it has supported. Apply with public milestones for compatibility, documentation, or maintenance.
+   Source: https://opensats.org/apply ; https://github.com/OpenSats/website/blob/master/data/blog/call-for-applications-spring-2026.mdx ; https://github.com/payjoin/rust-payjoin
+
+4. JoinMarket NG
+   GitHub: https://github.com/joinmarket-ng/joinmarket-ng
+   Stars: 80 | Contributors: Not reported
+   Category: Privacy & Zero-Knowledge
+   Tech: Python
+   License: MIT
+   Ecosystem: Bitcoin
+   Reward model: Grant
+   Reward status: Cyclical application
+   Opportunity: https://opensats.org/apply
+   Description: Independent implementation of the JoinMarket protocol for Bitcoin transaction privacy.
+   Assessment: The maintainers document OpenSats and HRF grants. Apply for a scoped public contribution, such as independent implementation interoperability testing.
+   Source: https://opensats.org/apply ; https://github.com/joinmarket-ng/joinmarket-ng
+
+5. OpenSwap
+   GitHub: https://github.com/citadel-foss/openswap
+   Stars: 175 | Contributors: Not reported
+   Category: Privacy & Zero-Knowledge
+   Tech: Rust
+   License: MIT OR Apache-2.0
+   Ecosystem: Bitcoin
+   Reward model: Grant
+   Reward status: Cyclical application
+   Opportunity: https://opensats.org/apply
+   Description: Library and command-line tools for self-custodial Bitcoin swaps.
+   Assessment: OpenSats has funded the project under its prior Coinswap name. Apply with a public maintenance, documentation, or integration roadmap.
+   Source: https://opensats.org/apply ; https://github.com/OpenSats/website/blob/master/data/blog/8th-wave-of-bitcoin-grants.mdx ; https://github.com/citadel-foss/openswap

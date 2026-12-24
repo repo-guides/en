@@ -53,3 +53,17 @@
    Description: Starter toolkit for testing and deploying Rootstock smart contracts.
    Assessment: Rootstock Hacktivator explicitly showcases this repository as a technical contribution area. Propose or claim an idea and submit reviewed open-source work with tests and documentation. Published coding reward ranges are $50–$1,000, depending on approved complexity and impact.
    Source: https://dev.rootstock.io/resources/contribute/hacktivator/ ; https://github.com/rsksmart/rsk-scaffold
+
+5. Foundry
+   GitHub: https://github.com/foundry-rs/foundry
+   Stars: 10,800 | Contributors: Not reported
+   Category: Web3 Developer Tools
+   Tech: Rust, Solidity
+   License: MIT OR Apache-2.0
+   Ecosystem: Ethereum / Optimism
+   Reward model: Grant
+   Reward status: Matching mission required
+   Opportunity: https://optimism.io/collective
+   Description: Command-line toolkit for building, testing, and deploying EVM applications.
+   Assessment: Look for a current Optimism mission covering Superchain developer tooling. Propose a Foundry improvement with measurable benefit to OP Stack builders.
+   Source: https://optimism.io/collective ; https://github.com/foundry-rs/foundry

@@ -25,3 +25,45 @@
    Description: Model Context Protocol server for blockchain-aware AI tools.
    Assessment: Rootstock Hacktivator explicitly showcases this repository as a technical contribution area. Propose or claim an idea and submit reviewed open-source work with tests and documentation. Published coding reward ranges are $50–$1,000, depending on approved complexity and impact.
    Source: https://dev.rootstock.io/resources/contribute/hacktivator/ ; https://github.com/rsksmart/rsk-mcp-server
+
+3. Akash MCP
+   GitHub: https://github.com/akash-network/mcp
+   Stars: 13 | Contributors: Not reported
+   Category: AI & Web3
+   Tech: TypeScript
+   License: Apache-2.0
+   Ecosystem: Akash
+   Reward model: Development bounty
+   Reward status: Monthly application
+   Opportunity: https://akash.network/community/akash-insiders/
+   Description: Model Context Protocol server for managing deployments on the Akash compute marketplace.
+   Assessment: Ask the Akash Insiders team whether deployment documentation or tooling improvements match a current bounty.
+   Source: https://akash.network/community/akash-insiders/ ; https://github.com/akash-network/mcp
+
+4. AkashChat
+   GitHub: https://github.com/akash-network/akash-chat
+   Stars: 25 | Contributors: Not reported
+   Category: AI & Web3
+   Tech: TypeScript
+   License: Apache-2.0
+   Ecosystem: Akash
+   Reward model: Development bounty
+   Reward status: Monthly application
+   Opportunity: https://akash.network/community/akash-insiders/
+   Description: Chat and image-generation interface for models hosted on Akash.
+   Assessment: Check the monthly Insiders bounty list for AI app work and agree on scope before contributing.
+   Source: https://akash.network/community/akash-insiders/ ; https://github.com/akash-network/akash-chat
+
+5. Coinbase AgentKit
+   GitHub: https://github.com/coinbase/agentkit
+   Stars: 1,400 | Contributors: Not reported
+   Category: AI & Web3
+   Tech: TypeScript, Python
+   License: Apache-2.0
+   Ecosystem: Base
+   Reward model: Grant
+   Reward status: Cyclical application
+   Opportunity: https://www.base.org/builders
+   Description: Libraries for integrating wallets and on-chain actions into AI applications.
+   Assessment: Ship a qualifying Base application using AgentKit and apply when the Builder Grant round opens. The grant is for the application.
+   Source: https://www.base.org/builders ; https://github.com/coinbase/agentkit

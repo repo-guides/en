@@ -53,3 +53,17 @@
    Description: Lightweight independently implemented Bitcoin full node.
    Assessment: OpenSats announced funding for this work in its November 2026 grant round. Contributors may propose additional work via the next grant application cycle. Grants are denominated in USD and paid in BTC after approval; individual pull requests do not automatically qualify. Applications are closed in December.
    Source: https://opensats.org/apply ; https://opensats.org/blog/21-grants-supporting-bitcoin-software-hardware-and-education ; https://opensats.org/faq/application ; https://github.com/getfloresta/Floresta
+
+5. Braidpool
+   GitHub: https://github.com/braidpool/braidpool
+   Stars: 151 | Contributors: Not reported
+   Category: Bitcoin & Mining
+   Tech: Rust
+   License: AGPL-3.0
+   Ecosystem: Bitcoin
+   Reward model: Grant
+   Reward status: Cyclical application
+   Opportunity: https://opensats.org/apply
+   Description: Peer-to-peer mining pool software for Bitcoin.
+   Assessment: OpenSats has backed Braidpool development. Apply with a scoped public roadmap for maintenance or miner interoperability testing.
+   Source: https://opensats.org/apply ; https://opensats.org/blog/21-grants-supporting-bitcoin-software-hardware-and-education ; https://github.com/braidpool/braidpool

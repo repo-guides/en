@@ -25,3 +25,45 @@
    Description: Upgradeable variants of standard smart contract libraries.
    Assessment: OpenZeppelin explicitly lists this contract library in its public security program. Rewards apply to qualifying security reports under the specified version, contract and impact rules. Use the official reporting channel and confirm exclusions.
    Source: https://immunefi.com/bug-bounty/openzeppelin/scope/ ; https://immunefi.com/bug-bounty/openzeppelin/information/ ; https://github.com/OpenZeppelin/openzeppelin-contracts-upgradeable
+
+3. Slither
+   GitHub: https://github.com/crytic/slither
+   Stars: 6,400 | Contributors: Not reported
+   Category: Security & Auditing
+   Tech: Python
+   License: AGPL-3.0
+   Ecosystem: Ethereum / Optimism
+   Reward model: Grant
+   Reward status: Matching mission required
+   Opportunity: https://optimism.io/collective
+   Description: Static analysis framework for Solidity and Vyper contracts.
+   Assessment: Check current Superchain missions for defensive tooling work such as compiler compatibility and regression coverage. Apply with a defined benefit to OP Stack teams.
+   Source: https://optimism.io/collective ; https://github.com/crytic/slither
+
+4. Echidna
+   GitHub: https://github.com/crytic/echidna
+   Stars: 3,200 | Contributors: Not reported
+   Category: Security & Auditing
+   Tech: Haskell
+   License: AGPL-3.0
+   Ecosystem: Ethereum / Optimism
+   Reward model: Grant
+   Reward status: Matching mission required
+   Opportunity: https://optimism.io/collective
+   Description: Property-based testing tool for smart contract invariants.
+   Assessment: Check current Superchain missions for a grant covering defensive test infrastructure or documented invariant checks for OP Stack projects.
+   Source: https://optimism.io/collective ; https://github.com/crytic/echidna
+
+5. Halmos
+   GitHub: https://github.com/a16z/halmos
+   Stars: 1,100 | Contributors: Not reported
+   Category: Security & Auditing
+   Tech: Python
+   License: AGPL-3.0
+   Ecosystem: Ethereum / Optimism
+   Reward model: Grant
+   Reward status: Matching mission required
+   Opportunity: https://optimism.io/collective
+   Description: Symbolic testing tool for EVM smart contracts.
+   Assessment: Check current Superchain missions for defensive verification tooling. Propose compatibility or regression-test improvements that benefit OP Stack developers.
+   Source: https://optimism.io/collective ; https://github.com/a16z/halmos

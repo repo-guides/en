@@ -25,3 +25,45 @@
    Description: Cross-chain bridge using hash-time-locked contracts.
    Assessment: This repository appears on Stellar's approved Drips Wave project list. Eligible participants apply for designated issues during a Wave, earn points for accepted work and receive a share of the reward pool. Identity verification and current cycle/task availability apply; check the next Wave after December 23.
    Source: https://www.drips.network/wave/stellar ; https://www.drips.network/wave/stellar/repos ; https://docs.drips.network/wave/contributors/solving-issues-and-earning-rewards/ ; https://github.com/karagozemin/OverSync
+
+3. IBC Specifications
+   GitHub: https://github.com/lfdt-ibc/ibc
+   Stars: 1,000 | Contributors: Not reported
+   Category: Interoperability & Bridges
+   Tech: Markdown
+   License: Apache-2.0
+   Ecosystem: Cosmos
+   Reward model: Grant
+   Reward status: Matching call required
+   Opportunity: https://interchain.io/grants
+   Description: Specifications for transferring packets across independent ledgers.
+   Assessment: The Interchain Foundation documents funding for IBC development. Check its current calls for eligible specification or interoperability work.
+   Source: https://interchain.io/grants ; https://interchain.io/technology ; https://github.com/lfdt-ibc/ibc
+
+4. Cosmos Relayer
+   GitHub: https://github.com/cosmos/relayer
+   Stars: 412 | Contributors: Not reported
+   Category: Interoperability & Bridges
+   Tech: Go
+   License: Apache-2.0
+   Ecosystem: Cosmos
+   Reward model: Grant
+   Reward status: Matching call required
+   Opportunity: https://interchain.io/grants
+   Description: Command-line relayer for forwarding packets between IBC-enabled chains.
+   Assessment: Check Interchain Foundation funding calls for relayer reliability, interoperability, or operator tooling work.
+   Source: https://interchain.io/grants ; https://github.com/interchainio/funding ; https://github.com/cosmos/relayer
+
+5. Hyperlane
+   GitHub: https://github.com/hyperlane-xyz/hyperlane-monorepo
+   Stars: 76 | Contributors: Not reported
+   Category: Interoperability & Bridges
+   Tech: Solidity, TypeScript, Rust
+   License: Apache-2.0
+   Ecosystem: Hyperlane
+   Reward model: Security bounty
+   Reward status: Scoped assets
+   Opportunity: https://immunefi.com/bug-bounty/hyperlane/scope/
+   Description: Contracts and tooling for cross-chain messaging and application integration.
+   Assessment: The program lists deployed messaging contracts, including Mailbox deployments. Confirm the listed asset and use the program's private reporting channel.
+   Source: https://immunefi.com/bug-bounty/hyperlane/scope/ ; https://github.com/hyperlane-xyz/hyperlane-monorepo
