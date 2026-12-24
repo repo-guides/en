@@ -1,7 +1,7 @@
 1. Solidity
    GitHub: https://github.com/argotorg/solidity
    Stars: 25,776 | Contributors: 846 (GitHub snapshot)
-   Category: Smart Contracts
+   Category: Smart Contract Languages & Libraries
    Tech: C++
    License: GPL-3.0
    Ecosystem: Ethereum
@@ -15,7 +15,7 @@
 2. Vyper
    GitHub: https://github.com/vyperlang/vyper
    Stars: 5,188 | Contributors: 277 (GitHub snapshot)
-   Category: Smart Contracts
+   Category: Smart Contract Languages & Libraries
    Tech: Python
    License: Apache-2.0
    Ecosystem: Ethereum
@@ -29,7 +29,7 @@
 3. Cairo
    GitHub: https://github.com/starkware-libs/cairo
    Stars: 1,900 | Contributors: Not reported
-   Category: Smart Contracts
+   Category: Smart Contract Languages & Libraries
    Tech: Rust, Cairo
    License: Apache-2.0
    Ecosystem: Starknet
@@ -43,7 +43,7 @@
 4. OpenZeppelin Contracts for Cairo
    GitHub: https://github.com/OpenZeppelin/cairo-contracts
    Stars: 908 | Contributors: Not reported
-   Category: Smart Contracts
+   Category: Smart Contract Languages & Libraries
    Tech: Cairo
    License: MIT
    Ecosystem: Starknet
@@ -57,7 +57,7 @@
 5. OpenZeppelin Uniswap Hooks
    GitHub: https://github.com/OpenZeppelin/uniswap-hooks
    Stars: 129 | Contributors: Not reported
-   Category: Smart Contracts
+   Category: Smart Contract Languages & Libraries
    Tech: Solidity
    License: MIT
    Ecosystem: Uniswap

@@ -1,7 +1,7 @@
 1. Akash Node
    GitHub: https://github.com/akash-network/node
    Stars: 1,125 | Contributors: Not reported
-   Category: Decentralized Compute & Storage
+   Category: Decentralized Compute, Storage & DePIN
    Tech: Go
    License: Apache-2.0
    Ecosystem: Akash
@@ -15,7 +15,7 @@
 2. Akash Provider
    GitHub: https://github.com/akash-network/provider
    Stars: 185 | Contributors: Not reported
-   Category: Decentralized Compute & Storage
+   Category: Decentralized Compute, Storage & DePIN
    Tech: Go, Kubernetes
    License: Apache-2.0
    Ecosystem: Akash
@@ -29,7 +29,7 @@
 3. Akash Console
    GitHub: https://github.com/akash-network/console
    Stars: 276 | Contributors: 48 (GitHub snapshot)
-   Category: Decentralized Compute & Storage
+   Category: Decentralized Compute, Storage & DePIN
    Tech: TypeScript, React
    License: Apache-2.0
    Ecosystem: Akash
@@ -43,7 +43,7 @@
 4. Filecoin Boost
    GitHub: https://github.com/filecoin-project/boost
    Stars: 121 | Contributors: 41 (GitHub snapshot)
-   Category: Decentralized Compute & Storage
+   Category: Decentralized Compute, Storage & DePIN
    Tech: Go, TypeScript
    License: MIT OR Apache-2.0
    Ecosystem: Filecoin
@@ -57,7 +57,7 @@
 5. Lotus
    GitHub: https://github.com/filecoin-project/lotus
    Stars: 2,999 | Contributors: 409 (GitHub snapshot)
-   Category: Decentralized Compute & Storage
+   Category: Decentralized Compute, Storage & DePIN
    Tech: Go
    License: MIT OR Apache-2.0
    Ecosystem: Filecoin

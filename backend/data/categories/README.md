@@ -7,14 +7,14 @@ Each numbered text file corresponds to one technical category in frontend/assets
 | layer1.txt | Layer 1 & Protocols |
 | scaling.txt | Layer 2 & Scaling |
 | defi.txt | DeFi & Finance |
-| smart-contracts.txt | Smart Contracts |
+| smart-contracts.txt | Smart Contract Languages & Libraries |
 | wallets.txt | Wallets & Identity |
 | developer-tools.txt | Web3 Developer Tools |
 | interoperability.txt | Interoperability & Bridges |
 | data.txt | Oracles & Analytics |
 | security.txt | Security & Auditing |
 | privacy-crypto.txt | Privacy & Zero-Knowledge |
-| compute.txt | Decentralized Compute & Storage |
+| compute.txt | Decentralized Compute, Storage & DePIN |
 | governance.txt | Governance & DAOs |
 | bitcoin.txt | Bitcoin & Mining |
 | ai.txt | AI & Web3 |

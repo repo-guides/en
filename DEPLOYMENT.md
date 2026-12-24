@@ -42,14 +42,14 @@ These are real static directory routes, not server rewrites. A direct link or br
 | Layer 1 & Protocols | https://repo-guides.github.io/en/layer1/ |
 | Layer 2 & Scaling | https://repo-guides.github.io/en/scaling/ |
 | DeFi & Finance | https://repo-guides.github.io/en/defi/ |
-| Smart Contracts | https://repo-guides.github.io/en/smart-contracts/ |
+| Smart Contract Languages & Libraries | https://repo-guides.github.io/en/smart-contracts/ |
 | Wallets & Identity | https://repo-guides.github.io/en/wallets/ |
 | Web3 Developer Tools | https://repo-guides.github.io/en/developer-tools/ |
 | Interoperability & Bridges | https://repo-guides.github.io/en/interoperability/ |
 | Oracles & Analytics | https://repo-guides.github.io/en/data/ |
 | Security & Auditing | https://repo-guides.github.io/en/security/ |
 | Privacy & Zero-Knowledge | https://repo-guides.github.io/en/privacy-crypto/ |
-| Decentralized Compute & Storage | https://repo-guides.github.io/en/compute/ |
+| Decentralized Compute, Storage & DePIN | https://repo-guides.github.io/en/compute/ |
 | Governance & DAOs | https://repo-guides.github.io/en/governance/ |
 | Bitcoin & Mining | https://repo-guides.github.io/en/bitcoin/ |
 | AI & Web3 | https://repo-guides.github.io/en/ai/ |
@@ -179,14 +179,14 @@ Edit the corresponding .txt file in backend/data/categories/ using the existing 
 | Layer 1 & Protocols | layer1.txt |
 | Layer 2 & Scaling | scaling.txt |
 | DeFi & Finance | defi.txt |
-| Smart Contracts | smart-contracts.txt |
+| Smart Contract Languages & Libraries | smart-contracts.txt |
 | Wallets & Identity | wallets.txt |
 | Web3 Developer Tools | developer-tools.txt |
 | Interoperability & Bridges | interoperability.txt |
 | Oracles & Analytics | data.txt |
 | Security & Auditing | security.txt |
 | Privacy & Zero-Knowledge | privacy-crypto.txt |
-| Decentralized Compute & Storage | compute.txt |
+| Decentralized Compute, Storage & DePIN | compute.txt |
 | Governance & DAOs | governance.txt |
 | Bitcoin & Mining | bitcoin.txt |
 | AI & Web3 | ai.txt |
