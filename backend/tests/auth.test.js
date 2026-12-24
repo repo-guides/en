@@ -13,8 +13,8 @@ const mockGithub={
  authorize(state,verifier){return 'https://github.com/login/oauth/authorize?'+new URLSearchParams({state,code_challenge:challenge(verifier)})},
  async identity(code){return {id:code==='second'?2:1,login:code==='second'?'second':'first',name:'Example',avatar:'https://avatars.githubusercontent.com/u/1'}}
 };
-async function fixture(t){
- let time=Date.now();const store=createStore(':memory:');const server=createApp(config,{store,github:mockGithub,now:()=>time});server.listen(0,'127.0.0.1');await once(server,'listening');t.after(()=>new Promise(r=>server.close(r)));
+async function fixture(t, signInEnabled=true){
+ let time=Date.now();const store=createStore(':memory:');const server=createApp({...config,signInEnabled},{store,github:mockGithub,now:()=>time});server.listen(0,'127.0.0.1');await once(server,'listening');t.after(()=>new Promise(r=>server.close(r)));
  const base='http://127.0.0.1:'+server.address().port;
  const request=(path,{method='GET',body,cookie,token,origin=config.origin}={})=>fetch(base+path,{method,redirect:'manual',headers:{...(origin?{Origin:origin}:{}),...(body?{'Content-Type':'application/json'}:{}),...(cookie?{Cookie:cookie}:{}),...(token?{Authorization:'Bearer '+token}:{})},...(body?{body:JSON.stringify(body)}:{})});
  const start=async(mode,cookie)=>{const verifier=random(),flow=random();const response=await request('/auth/start?'+new URLSearchParams({mode,challenge:challenge(verifier),flow}),{cookie});return {response,verifier,flow}};
@@ -82,7 +82,17 @@ test('GitHub adapter uses PKCE, profile-only scope, fixed callback and never cal
  assert.equal(url.hostname,'github.com');assert.equal(url.searchParams.get('code_challenge_method'),'S256');assert.equal(url.searchParams.get('scope'),'read:user');assert.equal(url.searchParams.get('redirect_uri'),config.api+'/auth/callback');
  const profile=await github.identity('fake-code',verifier);assert.equal(profile.login,'tester');assert.equal(calls[0][1].body.get('code_verifier'),verifier);assert.equal(calls[1][0],'https://api.github.com/user');assert.equal(calls[1][1].headers.Authorization,'Bearer fake-token');
 });
-test('production configuration requires HTTPS and fails closed without credentials',()=>{
+test('production configuration requires HTTPS and fails closed without credentials when sign-in is enabled',()=>{
  assert.throws(()=>configFrom({GITHUB_CLIENT_ID:'a',GITHUB_CLIENT_SECRET:'b',PUBLIC_API_URL:'http://example.com'}),/HTTPS/);
- assert.throws(()=>configFrom({}),/GITHUB_CLIENT_ID/);
+ assert.throws(()=>configFrom({},true),/GITHUB_CLIENT_ID/);
+ assert.equal(configFrom({},false).signInEnabled,false);
+});
+test('guest mode serves the catalog without a token and disables account endpoints',async t=>{
+ const f=await fixture(t,false);
+ const response=await f.request('/api/catalog');
+ assert.equal(response.status,200);
+ assert.match((await response.json()).text,/AkashChat/);
+ for(const path of ['/auth/start','/auth/callback','/api/me','/api/saved'])assert.equal((await f.request(path)).status,404);
+ assert.equal((await f.request('/api/exchange',{method:'POST',body:{}})).status,404);
+ assert.equal((await f.request('/api/saved',{method:'PUT',body:{repo:'owner/repo'}})).status,404);
 });

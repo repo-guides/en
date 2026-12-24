@@ -36,6 +36,10 @@ export function createApp(config,{store=createStore(config.dbPath),github=github
    if(path==='/health'&&method==='GET')return json(res,200,{ok:true});
    if(method==='OPTIONS'){if(origin!==config.origin)throw new HttpError(403,'Origin not allowed.');res.writeHead(204);return res.end()}
    if(path.startsWith('/api/')&&origin!==config.origin)throw new HttpError(403,'Origin not allowed.');
+   if(config.signInEnabled===false){
+    if(path==='/api/catalog'&&method==='GET')return json(res,200,{text:await readCatalog(catalogDirectory),metadata:repositoryMetadata});
+    if(path.startsWith('/auth/')||path.startsWith('/api/'))throw new HttpError(404,'Not found.');
+   }
    if(path==='/auth/start'&&method==='GET'){
     const time=now();if(time-windowStart>=60000){windowStart=time;authCount=0}if(++authCount>1200)throw new HttpError(429,'Try again shortly.');
     const clientChallenge=url.searchParams.get('challenge'),flow=url.searchParams.get('flow'),mode=url.searchParams.get('mode');

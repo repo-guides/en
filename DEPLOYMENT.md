@@ -56,7 +56,9 @@ These are real static directory routes, not server rewrites. A direct link or br
 | Saved repositories | https://repo-guides.github.io/en/saved/ |
 | About / privacy | https://repo-guides.github.io/en/about/ and https://repo-guides.github.io/en/privacy/ |
 
-Only landing, about, privacy and sign-in screens are public. Repository data is returned by the authenticated API, not included in the deployed frontend artifact. The catalog is not confidential: if the source repository is public, the catalog file in that source repository remains publicly visible. If that matters, use a separate private backend repository and copy only the frontend and frontend deployment files to the public repo.
+Sign-in is currently disabled. Visitors can browse, search and filter the catalog without a GitHub account. The backend serves the catalog to the configured frontend origin but disables OAuth, sessions and saved-repository endpoints. The catalog is publicly visible in the source repository.
+
+To restore GitHub sign-in, set `SIGN_IN_ENABLED` to `true` in `backend/src/features.js`, run `npm run generate`, and redeploy both the API and GitHub Pages from the same commit. Keep the existing OAuth credentials and persistent storage configured to restore saved repositories.
 
 ## 3. Test locally
 
