@@ -1,19 +1,29 @@
-1. Coolify
-   GitHub: https://github.com/coollabsio/coolify
-   Stars: 68,615 | Contributors: 784 (GitHub snapshot)
-   Category: Cloud & DevOps
-   Tech: PHP, TypeScript, Vue
-   License: Apache-2.0
-   Description: Self-hosted platform for deploying applications, databases and services.
-   Assessment: Verified Algora reward history includes six completed bounties. Payment is attached to designated bounty issues rather than every accepted contribution.
-   Source: https://github.com/coollabsio/coolify/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json
-
-2. Gitea
+1. Gitea
    GitHub: https://github.com/go-gitea/gitea
    Stars: 59,808 | Contributors: 1,974 (GitHub snapshot)
    Category: Cloud & DevOps
    Tech: Go, JavaScript
    License: MIT
    Description: Self-hosted Git service with code review, packages and continuous integration.
-   Assessment: Verified Algora reward history includes four completed bounties. Confirm that a bounty remains open and unclaimed before beginning.
-   Source: https://github.com/go-gitea/gitea/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json
+   Assessment: Historical payout evidence: four completed Algora bounties recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
+   Source: https://github.com/go-gitea/gitea/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
+
+2. Keep
+   GitHub: https://github.com/keephq/keep
+   Stars: 12,655 | Contributors: 216 (GitHub snapshot)
+   Category: Cloud & DevOps
+   Tech: Python, TypeScript
+   License: MIT (core), enterprise-licensed components
+   Description: Alert management and operations automation platform.
+   Assessment: Historical payout evidence: 4 completed Algora bounties recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
+   Source: https://github.com/keephq/keep/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
+
+3. Trigger.dev
+   GitHub: https://github.com/triggerdotdev/trigger.dev
+   Stars: 17,009 | Contributors: 154 (GitHub snapshot)
+   Category: Cloud & DevOps
+   Tech: TypeScript
+   License: Apache-2.0
+   Description: Durable background jobs and workflow infrastructure for applications and agents.
+   Assessment: Historical payout evidence: 1 completed Algora bounty recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
+   Source: https://github.com/triggerdotdev/trigger.dev/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/

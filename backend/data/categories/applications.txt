@@ -5,8 +5,8 @@
    Tech: Rust, TypeScript, React
    License: AGPL-3.0 (most code), MIT (selected crates)
    Description: Self-hostable screen recording and sharing application.
-   Assessment: Verified Algora reward history includes six completed bounties. Only issues carrying an active bounty are paid contribution opportunities.
-   Source: https://github.com/CapSoftware/Cap/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json
+   Assessment: Historical payout evidence: six completed Algora bounties recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
+   Source: https://github.com/CapSoftware/Cap/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
 
 2. Mudlet
    GitHub: https://github.com/Mudlet/Mudlet
@@ -15,5 +15,65 @@
    Tech: C++, Lua
    License: GPL-3.0
    Description: Cross-platform MUD client with Lua scripting and a graphical interface.
-   Assessment: Verified Algora reward history includes seven completed bounties. Review the funded issue and claimant activity before doing work.
-   Source: https://github.com/Mudlet/Mudlet/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json
+   Assessment: Historical payout evidence: seven completed Algora bounties recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
+   Source: https://github.com/Mudlet/Mudlet/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
+
+3. Aqualink
+   GitHub: https://github.com/aqualinkorg/aqualink-app
+   Stars: 50 | Contributors: 25 (GitHub snapshot)
+   Category: Open-source Applications
+   Tech: TypeScript, React
+   License: MIT
+   Description: Ocean monitoring application for coral reef observatories.
+   Assessment: Historical payout evidence: 2 completed Algora bounties recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
+   Source: https://github.com/aqualinkorg/aqualink-app/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
+
+4. Cal.diy
+   GitHub: https://github.com/calcom/cal.diy
+   Stars: 51,060 | Contributors: 989 (GitHub snapshot)
+   Category: Open-source Applications
+   Tech: TypeScript, React
+   License: MIT
+   Description: Scheduling and calendar booking infrastructure.
+   Assessment: Historical payout evidence: 8 completed Algora bounties recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
+   Source: https://github.com/calcom/cal.diy/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
+
+5. Documenso
+   GitHub: https://github.com/documenso/documenso
+   Stars: 16,175 | Contributors: 197 (GitHub snapshot)
+   Category: Open-source Applications
+   Tech: TypeScript, React
+   License: AGPL-3.0
+   Description: Digital document signing and workflow application.
+   Assessment: Historical payout evidence: 2 completed Algora bounties recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
+   Source: https://github.com/documenso/documenso/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
+
+6. Polar
+   GitHub: https://github.com/polarsource/polar
+   Stars: 10,579 | Contributors: 139 (GitHub snapshot)
+   Category: Open-source Applications
+   Tech: Python, TypeScript
+   License: Apache-2.0
+   Description: Billing and payments platform for software businesses.
+   Assessment: Historical payout evidence: 10 completed Algora bounties recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
+   Source: https://github.com/polarsource/polar/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
+
+7. Twenty
+   GitHub: https://github.com/twentyhq/twenty
+   Stars: 62,644 | Contributors: 810 (GitHub snapshot)
+   Category: Open-source Applications
+   Tech: TypeScript, React
+   License: AGPL-3.0 / MIT, enterprise-licensed components
+   Description: Customer relationship management platform.
+   Assessment: Historical payout evidence: 1 completed Algora bounty recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
+   Source: https://github.com/twentyhq/twenty/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
+
+8. Expensify App
+   GitHub: https://github.com/Expensify/App
+   Stars: 5,158 | Contributors: 2,441 (GitHub snapshot)
+   Category: Open-source Applications
+   Tech: TypeScript, React Native
+   License: MIT
+   Description: Expense management and financial collaboration application.
+   Assessment: Current program confirmed: Documented paid contributor program via Upwork and Expensify. A September 2026 issue confirms contributor payment, and current issues offer paid work. Review proposal and assignment requirements.
+   Source: https://github.com/Expensify/App/issues/99567 ; https://github.com/Expensify/App/blob/main/contributingGuides/PAYMENT_VIA_EXPENSIFY.md

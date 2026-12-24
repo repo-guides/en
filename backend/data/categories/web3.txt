@@ -5,5 +5,5 @@
    Tech: Solidity, TypeScript
    License: Apache-2.0
    Description: Smart contracts and interface code for the Ubiquity Dollar protocol.
-   Assessment: Verified DevPool history includes 41 completed tasks, with open work paid through a crypto wallet. Review role restrictions, claim state and payment terms before starting.
-   Source: https://github.com/ubiquity/ubiquity-dollar/issues?q=is%3Aissue+bounty ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json
+   Assessment: Verified DevPool history includes 41 completed tasks. An older $2,400 priced task remains open as of the research snapshot. Confirm that funding is still available and review role restrictions, claim state and crypto payout terms before starting.
+   Source: https://github.com/ubiquity/ubiquity-dollar/issues/984 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json

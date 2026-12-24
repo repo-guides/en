@@ -5,8 +5,8 @@
    Tech: TypeScript, Python, Rust
    License: AGPL-3.0 default / enterprise-licensed components
    Description: Platform for governing, observing and orchestrating AI agents and MCP servers.
-   Assessment: Verified Algora reward history includes 44 completed bounties. Rewards apply only to explicitly funded issues; check the issue status and claim rules before starting.
-   Source: https://github.com/archestra-ai/archestra/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json
+   Assessment: Historical payout evidence: 44 completed Algora bounties recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
+   Source: https://github.com/archestra-ai/archestra/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
 
 2. Golem AI
    GitHub: https://github.com/golemcloud/golem-ai
@@ -15,5 +15,65 @@
    Tech: Rust
    License: Apache-2.0
    Description: Rust toolkit for building durable AI agents on Golem.
-   Assessment: Verified Algora reward history includes four completed bounties. Reward availability is issue-specific and may pause when no funded issue is open.
-   Source: https://github.com/golemcloud/golem-ai/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json
+   Assessment: Historical payout evidence: four completed Algora bounties recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
+   Source: https://github.com/golemcloud/golem-ai/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
+
+3. Browser Use
+   GitHub: https://github.com/browser-use/browser-use
+   Stars: 124,215 | Contributors: 385 (GitHub snapshot)
+   Category: AI & Machine Learning
+   Tech: Python
+   License: MIT
+   Description: Browser automation library for AI agents.
+   Assessment: Historical payout evidence: 1 completed Algora bounty recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
+   Source: https://github.com/browser-use/browser-use/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
+
+4. Opik
+   GitHub: https://github.com/comet-ml/opik
+   Stars: 23,703 | Contributors: 266 (GitHub snapshot)
+   Category: AI & Machine Learning
+   Tech: Python, Java, TypeScript
+   License: Apache-2.0
+   Description: Tracing, debugging and evaluation tools for language-model applications.
+   Assessment: Historical payout evidence: 2 completed Algora bounties recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
+   Source: https://github.com/comet-ml/opik/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
+
+5. Terminator
+   GitHub: https://github.com/mediar-ai/terminator
+   Stars: 1,683 | Contributors: 15 (GitHub snapshot)
+   Category: AI & Machine Learning
+   Tech: Rust, TypeScript
+   License: MIT
+   Description: Desktop UI automation toolkit for Windows.
+   Assessment: Historical payout evidence: 5 completed Algora bounties recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
+   Source: https://github.com/mediar-ai/terminator/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
+
+6. Onyx
+   GitHub: https://github.com/onyx-dot-app/onyx
+   Stars: 33,910 | Contributors: 212 (GitHub snapshot)
+   Category: AI & Machine Learning
+   Tech: Python, TypeScript
+   License: MIT (community edition), enterprise-licensed components
+   Description: AI chat and enterprise search platform.
+   Assessment: Historical payout evidence: 2 completed Algora bounties recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
+   Source: https://github.com/onyx-dot-app/onyx/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
+
+7. Supadata MCP
+   GitHub: https://github.com/supadata-ai/mcp
+   Stars: 68 | Contributors: 4 (GitHub snapshot)
+   Category: AI & Machine Learning
+   Tech: TypeScript
+   License: MIT
+   Description: Model Context Protocol server for retrieving web and video data.
+   Assessment: Historical payout evidence: 1 completed Algora bounty recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
+   Source: https://github.com/supadata-ai/mcp/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
+
+8. TT-Metal
+   GitHub: https://github.com/tenstorrent/tt-metal
+   Stars: 192 | Contributors: 750 (GitHub snapshot)
+   Category: AI & Machine Learning
+   Tech: C++, Python
+   License: Apache-2.0
+   Description: Low-level programming stack and neural-network libraries for Tenstorrent accelerators.
+   Assessment: Current program confirmed: Tenstorrent's official bounty program offers cash for approved tasks. A $2,000 model implementation bounty was marked paid in August 2026, and maintainers confirmed new assignments in December. Obtain assignment before working.
+   Source: https://github.com/tenstorrent/tt-metal/issues/30869 ; https://github.com/tenstorrent/tt-metal/issues/64732

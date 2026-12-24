@@ -5,8 +5,8 @@
    Tech: TypeScript, Angular
    License: MIT / commercial components
    Description: Extensible automation platform for workflows, integrations and AI agents.
-   Assessment: Verified Algora reward history includes 135 completed bounties, one of the strongest payout records in this snapshot. Only explicitly funded issues qualify.
-   Source: https://github.com/activepieces/activepieces/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json
+   Assessment: Historical payout evidence: 135 completed Algora bounties recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
+   Source: https://github.com/activepieces/activepieces/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
 
 2. Firecrawl
    GitHub: https://github.com/firecrawl/firecrawl
@@ -15,8 +15,8 @@
    Tech: TypeScript, Python
    License: AGPL-3.0
    Description: Web crawling and extraction infrastructure designed for AI applications.
-   Assessment: The project has a verified prior Algora payout and multiple open cash-labelled contribution tasks in the December 23 snapshot. Treat proposed bounties as unpaid until maintainers confirm them.
-   Source: https://github.com/firecrawl/firecrawl/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://github.com/firecrawl/firecrawl/issues?q=is%3Aissue+is%3Aopen+bounty
+   Assessment: Historical payout evidence: a prior Algora payment is recorded. Current funding is unconfirmed following Algora's recruiting pivot. Ask maintainers to confirm a new funded task and payout method.
+   Source: https://github.com/firecrawl/firecrawl/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://github.com/firecrawl/firecrawl/issues?q=is%3Aissue+is%3Aopen+bounty ; https://algora.io/
 
 3. Coder Registry
    GitHub: https://github.com/coder/registry
@@ -25,5 +25,25 @@
    Tech: HCL, Shell
    License: Apache-2.0
    Description: Community registry for reusable Coder workspace templates and modules.
-   Assessment: Verified Algora reward history includes 14 completed bounties. Confirm the funded issue is still available before claiming work.
-   Source: https://github.com/coder/registry/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json
+   Assessment: Historical payout evidence: 14 completed Algora bounties recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
+   Source: https://github.com/coder/registry/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
+
+4. D2
+   GitHub: https://github.com/d2lang/d2
+   Stars: 26,299 | Contributors: 89 (GitHub snapshot)
+   Category: Developer Tools
+   Tech: Go
+   License: MPL-2.0
+   Description: Text-based diagramming language and rendering tools.
+   Assessment: Historical payout evidence: 1 completed Algora bounty recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
+   Source: https://github.com/d2lang/d2/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
+
+5. ZIO CLI
+   GitHub: https://github.com/zio/zio-cli
+   Stars: 138 | Contributors: 57 (GitHub snapshot)
+   Category: Developer Tools
+   Tech: Scala
+   License: Apache-2.0
+   Description: Library for creating typed command-line interfaces.
+   Assessment: Historical payout evidence: 12 completed Algora bounties recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
+   Source: https://github.com/zio/zio-cli/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
