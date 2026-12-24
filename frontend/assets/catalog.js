@@ -1,6 +1,9 @@
 // This module is shared by the browser and the validation tests.
 const fields = ['GitHub', 'Stars', 'Category', 'Tech', 'License', 'Description', 'Assessment', 'Source'];
-const rewardFields = ['Ecosystem', 'Reward model', 'Reward status', 'Opportunity'];
+const rewardFields = ['Ecosystem', 'Reward model', 'Reward status', 'Opportunity', 'Returns', 'Return details'];
+export const returnTypes = ['Financial compensation', 'Recognition & reputation', 'Governance participation', 'Technical leadership', 'Learning & mentorship'];
+export const rewardModels = ['Development bounty', 'Security bounty', 'Grant', 'Contribution pool', 'Standards participation', 'Technical fellowship'];
+const financialModels = new Set(rewardModels.slice(0, 4));
 
 export function safeUrl(value) {
   try {
@@ -31,7 +34,7 @@ export function parseProjects(text) {
       records.push(current);
       continue;
     }
-    const field = line.match(/^\s*(GitHub|Stars|Category|Tech|License|Description|Assessment|Source|Ecosystem|Reward model|Reward status|Opportunity)\s*:\s*(.*)$/i);
+    const field = line.match(/^\s*(GitHub|Stars|Category|Tech|License|Description|Assessment|Source|Ecosystem|Reward model|Reward status|Opportunity|Returns|Return details)\s*:\s*(.*)$/i);
     if (field && current) {
       const key = [...fields, ...rewardFields].find(f => f.toLowerCase() === field[1].toLowerCase());
       if (current.fields[key]) errors.push(`${current.name}: duplicate ${key}.`);
@@ -77,6 +80,8 @@ export function parseProjects(text) {
     if (!sources.length) errors.push(`${record.name}: missing valid HTTPS source.`);
     const opportunity = f.Opportunity ? safeUrl(f.Opportunity) : null;
     if (f.Opportunity && !opportunity) errors.push(`${record.name}: invalid reward opportunity URL.`);
+    const returns = f.Returns ? [...new Set(f.Returns.split(';').map(value => value.trim()).filter(Boolean))] : financialModels.has(f['Reward model']) ? [returnTypes[0]] : [];
+    if (returns.some(value => !returnTypes.includes(value))) errors.push(`${record.name}: invalid contribution return type.`);
     entries.push({
       id: slug.toLowerCase(),
       name: record.name,
@@ -92,6 +97,8 @@ export function parseProjects(text) {
       ecosystem: f.Ecosystem || '',
       rewardModel: f['Reward model'] || '',
       rewardStatus: f['Reward status'] || '',
+      returns,
+      returnDetails: f['Return details'] || '',
       opportunity,
       sources,
     });
@@ -100,15 +107,16 @@ export function parseProjects(text) {
   return { projects: entries, errors };
 }
 
-export function selectProjects(projects, { query = '', scope = 'all', category = '', sort = 'recommended', language = '', ecosystem = '', reward = '' } = {}) {
+export function selectProjects(projects, { query = '', scope = 'all', category = '', sort = 'recommended', language = '', ecosystem = '', reward = '', benefit = '' } = {}) {
   const keywords = query.toLowerCase().trim().split(/\s+/).filter(Boolean);
   const visible = projects.filter(p => {
-    const text = [p.name, p.slug, p.category, p.tech.join(' '), p.license, p.description, p.ecosystem, p.rewardModel, p.rewardStatus].join(' ').toLowerCase();
+    const text = [p.name, p.slug, p.category, p.tech.join(' '), p.license, p.description, p.ecosystem, p.rewardModel, p.rewardStatus, ...(p.returns || []), p.returnDetails].join(' ').toLowerCase();
     return (scope === 'all' || (p.scope === scope && p.contributors !== null)) &&
       (!category || p.category === category) &&
       (!language || p.tech.includes(language)) &&
       (!ecosystem || p.ecosystem === ecosystem) &&
       (!reward || p.rewardModel === reward) &&
+      (!benefit || p.returns?.includes(benefit)) &&
       keywords.every(word => text.includes(word));
   });
   if (sort === 'stars') visible.sort((a, b) => b.stars - a.stars);

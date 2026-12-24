@@ -1,5 +1,5 @@
 import {readCatalogFiles,combineCatalog} from '../backend/src/catalog-files.js';
-import {parseProjects} from '../frontend/assets/catalog.js';
+import {parseProjects,rewardModels,returnTypes} from '../frontend/assets/catalog.js';
 import {categories} from '../frontend/assets/categories.js';
 
 export async function validateCatalog(directory) {
@@ -15,7 +15,9 @@ export async function validateCatalog(directory) {
   for(const p of projects){
    if(p.category!==c.name)throw Error(f.id+'.txt: '+p.name+' has incorrect Category: '+p.category);
    if(!p.ecosystem||!p.rewardModel||!p.rewardStatus||!p.opportunity)throw Error(f.id+'.txt: '+p.name+' is missing reward pathway information.');
-   if(!['Development bounty','Security bounty','Grant','Contribution pool'].includes(p.rewardModel))throw Error(f.id+'.txt: '+p.name+' has an unsupported reward model.');
+   if(!rewardModels.includes(p.rewardModel))throw Error(f.id+'.txt: '+p.name+' has an unsupported reward model.');
+   if(!p.returns.length)throw Error(f.id+'.txt: '+p.name+' is missing contribution return information.');
+   if(p.returns.some(type=>type!==returnTypes[0])&&!p.returnDetails)throw Error(f.id+'.txt: '+p.name+' is missing non-financial return evidence.');
   }
  }
  const text=combineCatalog(files);
