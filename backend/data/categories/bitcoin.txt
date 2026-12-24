@@ -1,0 +1,55 @@
+1. Bitcoin Core
+   GitHub: https://github.com/bitcoin/bitcoin
+   Stars: 92,527 | Contributors: 1,384 (prior GitHub snapshot)
+   Category: Bitcoin & Mining
+   Tech: C++, Python
+   License: MIT
+   Ecosystem: Bitcoin
+   Reward model: Grant
+   Reward status: Application cycle
+   Opportunity: https://opensats.org/apply
+   Description: Core protocol node, wallet and validation software.
+   Assessment: OpenSats funds Bitcoin Core contributions through competitive grants, including recent grants for release engineering, wallet and validation work. Grants are denominated in USD and paid in BTC. The December application window is closed; prepare a proposal and references for the next cycle. Funding requires approval.
+   Source: https://opensats.org/apply ; https://opensats.org/blog/supporting-the-foundations-of-bitcoin-development ; https://opensats.org/faq/application ; https://github.com/bitcoin/bitcoin
+
+2. Stratum V2
+   GitHub: https://github.com/stratum-mining/stratum
+   Stars: 357 | Contributors: Not reported
+   Category: Bitcoin & Mining
+   Tech: Rust
+   License: MIT OR Apache-2.0
+   Ecosystem: Bitcoin
+   Reward model: Grant
+   Reward status: Application cycle
+   Opportunity: https://opensats.org/apply
+   Description: Mining-pool protocol implementation and libraries.
+   Assessment: OpenSats announced funding for this work in its November 2026 grant round. Contributors may propose additional work via the next grant application cycle. Grants are denominated in USD and paid in BTC after approval; individual pull requests do not automatically qualify. Applications are closed in December.
+   Source: https://opensats.org/apply ; https://opensats.org/blog/21-grants-supporting-bitcoin-software-hardware-and-education ; https://opensats.org/faq/application ; https://github.com/stratum-mining/stratum
+
+3. Stratum V2 Apps
+   GitHub: https://github.com/stratum-mining/sv2-apps
+   Stars: 19 | Contributors: Not reported
+   Category: Bitcoin & Mining
+   Tech: Rust
+   License: MIT OR Apache-2.0
+   Ecosystem: Bitcoin
+   Reward model: Grant
+   Reward status: Application cycle
+   Opportunity: https://opensats.org/apply
+   Description: Reference mining and pool applications for Stratum V2.
+   Assessment: OpenSats announced funding for this work in its November 2026 grant round. Contributors may propose additional work via the next grant application cycle. Grants are denominated in USD and paid in BTC after approval; individual pull requests do not automatically qualify. Applications are closed in December.
+   Source: https://opensats.org/apply ; https://opensats.org/blog/21-grants-supporting-bitcoin-software-hardware-and-education ; https://opensats.org/faq/application ; https://github.com/stratum-mining/sv2-apps
+
+4. Floresta
+   GitHub: https://github.com/getfloresta/Floresta
+   Stars: 463 | Contributors: Not reported
+   Category: Bitcoin & Mining
+   Tech: Rust
+   License: MIT OR Apache-2.0
+   Ecosystem: Bitcoin
+   Reward model: Grant
+   Reward status: Application cycle
+   Opportunity: https://opensats.org/apply
+   Description: Lightweight independently implemented Bitcoin full node.
+   Assessment: OpenSats announced funding for this work in its November 2026 grant round. Contributors may propose additional work via the next grant application cycle. Grants are denominated in USD and paid in BTC after approval; individual pull requests do not automatically qualify. Applications are closed in December.
+   Source: https://opensats.org/apply ; https://opensats.org/blog/21-grants-supporting-bitcoin-software-hardware-and-education ; https://opensats.org/faq/application ; https://github.com/getfloresta/Floresta

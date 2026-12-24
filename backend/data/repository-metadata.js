@@ -1,253 +1,307 @@
 // Generated from GitHub public repository metadata.
-// GitHub repository snapshot refreshed 2026-12-23.
+// Web3 repository snapshot researched 2026-12-23.
 export const repositoryMetadata = {
-  "activepieces/activepieces": {
-    "avatar": "https://avatars.githubusercontent.com/u/99494700?v=4",
-    "owner": "activepieces",
-    "forks": 4734,
-    "issues": 1031,
+  "bitcoin/bitcoin": {
+    "avatar": "https://avatars.githubusercontent.com/u/528860?s=60&v=4",
+    "owner": "bitcoin",
+    "forks": 39625,
+    "issues": null,
+    "lastCommit": "2026-12-21",
+    "homepage": "https://bitcoincore.org/en/download",
+    "topics": [
+      "bitcoin",
+      "c-plus-plus",
+      "cryptocurrency",
+      "cryptography",
+      "p2p"
+    ],
+    "archived": false,
+    "source": "https://github.com/bitcoin/bitcoin"
+  },
+  "stratum-mining/stratum": {
+    "avatar": "https://avatars.githubusercontent.com/u/78796858?s=60&v=4",
+    "owner": "stratum-mining",
+    "forks": 219,
+    "issues": null,
+    "lastCommit": "2026-12-22",
+    "homepage": "https://stratumprotocol.org",
+    "topics": [],
+    "archived": false,
+    "source": "https://github.com/stratum-mining/stratum"
+  },
+  "stratum-mining/sv2-apps": {
+    "avatar": "https://avatars.githubusercontent.com/u/78796858?s=60&v=4",
+    "owner": "stratum-mining",
+    "forks": 56,
+    "issues": null,
     "lastCommit": "2026-12-23",
-    "homepage": "https://www.activepieces.com",
+    "homepage": "https://stratumprotocol.org",
+    "topics": [],
+    "archived": false,
+    "source": "https://github.com/stratum-mining/sv2-apps"
+  },
+  "getfloresta/floresta": {
+    "avatar": "https://avatars.githubusercontent.com/u/249173822?s=60&v=4",
+    "owner": "getfloresta",
+    "forks": 192,
+    "issues": null,
+    "lastCommit": "2026-11-23",
+    "homepage": "https://getfloresta.org",
     "topics": [
-      "ai-agent",
-      "ai-agent-tools",
-      "ai-agents",
-      "ai-agents-framework",
-      "mcp",
-      "mcp-server",
-      "mcp-tools",
-      "mcps"
+      "bitcoin",
+      "rust",
+      "wallet"
     ],
     "archived": false,
-    "source": "https://github.com/activepieces/activepieces"
+    "source": "https://github.com/getfloresta/Floresta"
   },
-  "archestra-ai/archestra": {
-    "avatar": "https://avatars.githubusercontent.com/u/216022683?v=4",
-    "owner": "archestra-ai",
-    "forks": 1226,
-    "issues": 79,
-    "lastCommit": "2026-12-24",
-    "homepage": "https://Archestra.AI",
-    "topics": [
-      "a2a",
-      "a2a-mcp",
-      "acp",
-      "agent",
-      "ai",
-      "chatgpt",
-      "chatgpt-api",
-      "claude"
-    ],
-    "archived": false,
-    "source": "https://github.com/archestra-ai/archestra"
-  },
-  "capsoftware/cap": {
-    "avatar": "https://avatars.githubusercontent.com/u/151241629?v=4",
-    "owner": "CapSoftware",
-    "forks": 2710,
-    "issues": 1205,
-    "lastCommit": "2026-12-23",
-    "homepage": "https://cap.so",
-    "topics": [
-      "app",
-      "cap",
-      "coss",
-      "loom",
-      "mac",
-      "nextjs",
-      "nextjs15",
-      "open-source"
-    ],
-    "archived": false,
-    "source": "https://github.com/CapSoftware/Cap"
-  },
-  "coder/registry": {
-    "avatar": "https://avatars.githubusercontent.com/u/95932066?v=4",
-    "owner": "coder",
-    "forks": 187,
-    "issues": 78,
-    "lastCommit": "2026-12-23",
-    "homepage": "https://registry.coder.com",
-    "topics": [
-      "ai",
-      "dev-tools",
-      "development-environment",
-      "ide",
-      "jetbrains",
-      "remote-development",
-      "terraform",
-      "vscode"
-    ],
-    "archived": false,
-    "source": "https://github.com/coder/registry"
-  },
-  "firecrawl/firecrawl": {
-    "avatar": "https://avatars.githubusercontent.com/u/135057108?v=4",
-    "owner": "firecrawl",
-    "forks": 11648,
-    "issues": 1081,
-    "lastCommit": "2026-12-23",
-    "homepage": "https://firecrawl.dev",
-    "topics": [
-      "ai",
-      "ai-agents",
-      "ai-crawler",
-      "ai-scraping",
-      "ai-search",
-      "crawler",
-      "data-extraction",
-      "html-to-markdown"
-    ],
-    "archived": false,
-    "source": "https://github.com/firecrawl/firecrawl"
-  },
-  "go-gitea/gitea": {
-    "avatar": "https://avatars.githubusercontent.com/u/12724356?v=4",
-    "owner": "go-gitea",
-    "forks": 7568,
-    "issues": 2147,
-    "lastCommit": "2026-12-23",
-    "homepage": "https://gitea.com",
-    "topics": [
-      "bitbucket",
-      "cicd",
-      "devops",
-      "docker-registry-v2",
-      "git",
-      "git-gui",
-      "git-lfs",
-      "git-server"
-    ],
-    "archived": false,
-    "source": "https://github.com/go-gitea/gitea"
-  },
-  "golemcloud/golem-ai": {
-    "avatar": "https://avatars.githubusercontent.com/u/133607167?v=4",
-    "owner": "golemcloud",
-    "forks": 79,
-    "issues": 3,
-    "lastCommit": "2026-10-22",
+  "rust-bitcoin/rust-bitcoin": {
+    "avatar": "https://avatars.githubusercontent.com/u/37084147?s=60&v=4",
+    "owner": "rust-bitcoin",
+    "forks": 1083,
+    "issues": null,
+    "lastCommit": "2026-12-22",
     "homepage": null,
     "topics": [],
     "archived": false,
-    "source": "https://github.com/golemcloud/golem-ai"
+    "source": "https://github.com/rust-bitcoin/rust-bitcoin"
   },
-  "golemcloud/golem": {
-    "avatar": "https://avatars.githubusercontent.com/u/133607167?v=4",
-    "owner": "golemcloud",
-    "forks": 216,
-    "issues": 82,
+  "bitcoindevkit/bdk-cli": {
+    "avatar": "https://avatars.githubusercontent.com/u/62867074?s=60&v=4",
+    "owner": "bitcoindevkit",
+    "forks": 115,
+    "issues": null,
+    "lastCommit": "2026-10-27",
+    "homepage": null,
+    "topics": [
+      "cli",
+      "repl",
+      "rust",
+      "wallet"
+    ],
+    "archived": false,
+    "source": "https://github.com/bitcoindevkit/bdk-cli"
+  },
+  "cashubtc/cashu-ts": {
+    "avatar": "https://avatars.githubusercontent.com/u/114246592?s=60&v=4",
+    "owner": "cashubtc",
+    "forks": 77,
+    "issues": null,
     "lastCommit": "2026-12-23",
-    "homepage": "https://golem.cloud/",
-    "topics": [
-      "actors",
-      "agentic-ai",
-      "agents",
-      "ai",
-      "ai-agents",
-      "cloud",
-      "component-model",
-      "distributed-systems"
-    ],
-    "archived": false,
-    "source": "https://github.com/golemcloud/golem"
-  },
-  "highlight/highlight": {
-    "avatar": "https://avatars.githubusercontent.com/u/75946842?v=4",
-    "owner": "highlight",
-    "forks": 717,
-    "issues": 584,
-    "lastCommit": "2026-12-10",
-    "homepage": "https://app.highlight.io",
-    "topics": [
-      "apm",
-      "full-stack",
-      "golang",
-      "metrics",
-      "monitoring",
-      "observability",
-      "open-source",
-      "self-hosted"
-    ],
-    "archived": false,
-    "source": "https://github.com/highlight/highlight"
-  },
-  "mudlet/mudlet": {
-    "avatar": "https://avatars.githubusercontent.com/u/6158612?v=4",
-    "owner": "Mudlet",
-    "forks": 401,
-    "issues": 436,
-    "lastCommit": "2026-12-23",
-    "homepage": "https://mudlet.org",
-    "topics": [
-      "c-plus-plus-17",
-      "cpp",
-      "cross-platform",
-      "game",
-      "hacktoberfest",
-      "linux",
-      "lua",
-      "lua-script"
-    ],
-    "archived": false,
-    "source": "https://github.com/Mudlet/Mudlet"
-  },
-  "prequel-dev/cre": {
-    "avatar": "https://avatars.githubusercontent.com/u/129894407?v=4",
-    "owner": "prequel-dev",
-    "forks": 50,
-    "issues": 18,
-    "lastCommit": "2026-05-22",
-    "homepage": "https://docs.prequel.dev/cres/introduction",
+    "homepage": "https://cashu-ts.dev",
     "topics": [],
     "archived": false,
-    "source": "https://github.com/prequel-dev/cre"
+    "source": "https://github.com/cashubtc/cashu-ts"
   },
-  "qdrant/qdrant": {
-    "avatar": "https://avatars.githubusercontent.com/u/73504361?v=4",
-    "owner": "qdrant",
-    "forks": 2958,
-    "issues": 954,
-    "lastCommit": "2026-12-24",
-    "homepage": "https://qdrant.tech",
+  "cashubtc/cashu.me": {
+    "avatar": "https://avatars.githubusercontent.com/u/114246592?s=60&v=4",
+    "owner": "cashubtc",
+    "forks": 116,
+    "issues": null,
+    "lastCommit": "2026-11-24",
+    "homepage": "https://cashu.me",
     "topics": [
-      "ai-search",
-      "ai-search-engine",
-      "embeddings-similarity",
-      "hnsw",
-      "hybrid-search",
-      "image-search",
-      "knn-algorithm",
-      "machine-learning"
+      "bitcoin",
+      "ecash",
+      "pwa",
+      "wallet"
     ],
     "archived": false,
-    "source": "https://github.com/qdrant/qdrant"
+    "source": "https://github.com/cashubtc/cashu.me"
   },
-  "tscircuit/tscircuit": {
-    "avatar": "https://avatars.githubusercontent.com/u/111661322?v=4",
-    "owner": "tscircuit",
-    "forks": 362,
-    "issues": 27,
+  "cygnet3/dana": {
+    "avatar": "https://avatars.githubusercontent.com/u/131168104?s=60&v=4",
+    "owner": "cygnet3",
+    "forks": 16,
+    "issues": null,
+    "lastCommit": "2026-12-16",
+    "homepage": null,
+    "topics": [],
+    "archived": false,
+    "source": "https://github.com/cygnet3/dana"
+  },
+  "orangecheck/oc-attest-protocol": {
+    "avatar": "https://avatars.githubusercontent.com/u/209241724?s=60&v=4",
+    "owner": "orangecheck",
+    "forks": 0,
+    "issues": null,
+    "lastCommit": "2026-12-02",
+    "homepage": "https://ochk.io/docs",
+    "topics": [
+      "anti-spam",
+      "attestation",
+      "bip322",
+      "bitcoin",
+      "nip-78",
+      "nostr",
+      "protocol-spec",
+      "sybil-resistance"
+    ],
+    "archived": false,
+    "source": "https://github.com/orangecheck/oc-attest-protocol"
+  },
+  "orangecheck/oc-packages": {
+    "avatar": "https://avatars.githubusercontent.com/u/209241724?s=60&v=4",
+    "owner": "orangecheck",
+    "forks": 1,
+    "issues": null,
     "lastCommit": "2026-12-23",
-    "homepage": "https://tscircuit.com",
+    "homepage": "https://ochk.io",
     "topics": [
-      "cad",
-      "eda",
-      "electronics",
-      "engineering",
-      "hacktoberfest",
-      "kicad",
-      "react",
-      "typescript"
+      "bip322",
+      "bitcoin",
+      "express",
+      "middleware",
+      "nextjs",
+      "nostr",
+      "python",
+      "sdk"
     ],
     "archived": false,
-    "source": "https://github.com/tscircuit/tscircuit"
+    "source": "https://github.com/orangecheck/oc-packages"
+  },
+  "selfcustody/krux": {
+    "avatar": "https://avatars.githubusercontent.com/u/102006151?s=60&v=4",
+    "owner": "selfcustody",
+    "forks": 101,
+    "issues": null,
+    "lastCommit": "2026-12-02",
+    "homepage": "https://selfcustody.github.io/krux/",
+    "topics": [
+      "bitcoin",
+      "python",
+      "wallet"
+    ],
+    "archived": false,
+    "source": "https://github.com/selfcustody/krux"
+  },
+  "selfcustody/krux-installer": {
+    "avatar": "https://avatars.githubusercontent.com/u/102006151?s=60&v=4",
+    "owner": "selfcustody",
+    "forks": 13,
+    "issues": null,
+    "lastCommit": "2026-12-13",
+    "homepage": null,
+    "topics": [
+      "electron",
+      "electron-builder",
+      "krux",
+      "nodejs",
+      "vue",
+      "vuetify"
+    ],
+    "archived": false,
+    "source": "https://github.com/selfcustody/krux-installer"
+  },
+  "tari-project/tari": {
+    "avatar": "https://avatars.githubusercontent.com/u/37560539?s=60&v=4",
+    "owner": "tari-project",
+    "forks": 303,
+    "issues": null,
+    "lastCommit": "2026-12-08",
+    "homepage": "https://tari.com",
+    "topics": [
+      "hacktoberfest",
+      "rust",
+      "tari"
+    ],
+    "archived": false,
+    "source": "https://github.com/tari-project/tari"
+  },
+  "tari-project/tari-ootle": {
+    "avatar": "https://avatars.githubusercontent.com/u/37560539?s=60&v=4",
+    "owner": "tari-project",
+    "forks": 85,
+    "issues": null,
+    "lastCommit": "2026-12-22",
+    "homepage": "https://tari.com",
+    "topics": [
+      "layer-2",
+      "rust",
+      "tari"
+    ],
+    "archived": false,
+    "source": "https://github.com/tari-project/tari-ootle"
+  },
+  "akash-network/node": {
+    "avatar": "https://avatars.githubusercontent.com/u/120607601?s=60&v=4",
+    "owner": "akash-network",
+    "forks": 285,
+    "issues": null,
+    "lastCommit": "2026-12-16",
+    "homepage": "https://akash.network",
+    "topics": [
+      "akash",
+      "blockchain",
+      "containers",
+      "exchange",
+      "golang",
+      "tendermint"
+    ],
+    "archived": false,
+    "source": "https://github.com/akash-network/node"
+  },
+  "akash-network/provider": {
+    "avatar": "https://avatars.githubusercontent.com/u/120607601?s=60&v=4",
+    "owner": "akash-network",
+    "forks": 73,
+    "issues": null,
+    "lastCommit": "2026-12-22",
+    "homepage": null,
+    "topics": [
+      "akash",
+      "kubernetes"
+    ],
+    "archived": false,
+    "source": "https://github.com/akash-network/provider"
+  },
+  "akash-network/console": {
+    "avatar": "https://avatars.githubusercontent.com/u/120607601?s=60&v=4",
+    "owner": "akash-network",
+    "forks": 94,
+    "issues": null,
+    "lastCommit": "2026-12-24",
+    "homepage": "https://console.akash.network",
+    "topics": [],
+    "archived": false,
+    "source": "https://github.com/akash-network/console"
+  },
+  "akash-network/community": {
+    "avatar": "https://avatars.githubusercontent.com/u/120607601?s=60&v=4",
+    "owner": "akash-network",
+    "forks": 45,
+    "issues": null,
+    "lastCommit": "2026-11-24",
+    "homepage": null,
+    "topics": [],
+    "archived": false,
+    "source": "https://github.com/akash-network/community"
+  },
+  "hummingbot/hummingbot": {
+    "avatar": "https://avatars.githubusercontent.com/u/88165212?s=60&v=4",
+    "owner": "hummingbot",
+    "forks": 5241,
+    "issues": null,
+    "lastCommit": "2026-12-23",
+    "homepage": "https://hummingbot.org",
+    "topics": [
+      "ai-agents",
+      "algotrading",
+      "arbitrage",
+      "backtesting",
+      "binance",
+      "bitcoin",
+      "crypto",
+      "cryptocurrency"
+    ],
+    "archived": false,
+    "source": "https://github.com/hummingbot/hummingbot"
   },
   "ubiquity/ubiquity-dollar": {
-    "avatar": "https://avatars.githubusercontent.com/u/76412717?v=4",
+    "avatar": "https://avatars.githubusercontent.com/u/76412717?s=60&v=4",
     "owner": "ubiquity",
     "forks": 114,
-    "issues": 21,
+    "issues": null,
     "lastCommit": "2026-11-29",
     "homepage": "https://uad.ubq.fi",
     "topics": [
@@ -262,660 +316,478 @@ export const repositoryMetadata = {
     "archived": false,
     "source": "https://github.com/ubiquity/ubiquity-dollar"
   },
-  "udecode/plate": {
-    "avatar": "https://avatars.githubusercontent.com/u/66228141?v=4",
-    "owner": "udecode",
-    "forks": 1003,
-    "issues": 20,
-    "lastCommit": "2026-12-24",
-    "homepage": "https://platejs.org",
-    "topics": [
-      "ai",
-      "mcp",
-      "react",
-      "shadcn-ui",
-      "slate",
-      "typescript",
-      "wysiwyg"
-    ],
-    "archived": false,
-    "source": "https://github.com/udecode/plate"
-  },
-  "zio/zio-http": {
-    "avatar": "https://avatars.githubusercontent.com/u/49655448?v=4",
-    "owner": "zio",
-    "forks": 500,
-    "issues": 94,
-    "lastCommit": "2026-12-23",
-    "homepage": "https://ziohttp.com",
-    "topics": [
-      "http",
-      "http-client",
-      "http-server",
-      "scala",
-      "websocket",
-      "zio"
-    ],
-    "archived": false,
-    "source": "https://github.com/zio/zio-http"
-  },
-  "zio/zio": {
-    "avatar": "https://avatars.githubusercontent.com/u/49655448?v=4",
-    "owner": "zio",
-    "forks": 1604,
-    "issues": 321,
-    "lastCommit": "2026-12-23",
-    "homepage": "https://zio.dev",
-    "topics": [
-      "asynchronicity",
-      "asynchronous",
-      "asynchronous-programming",
-      "concurrency",
-      "concurrent",
-      "concurrent-data-structure",
-      "concurrent-programming",
-      "effects"
-    ],
-    "archived": false,
-    "source": "https://github.com/zio/zio"
-  },
-  "browser-use/browser-use": {
-    "avatar": "https://avatars.githubusercontent.com/u/192012301?s=60&v=4",
-    "owner": "browser-use",
-    "forks": 13952,
+  "ethereum/go-ethereum": {
+    "avatar": "https://avatars.githubusercontent.com/u/6250754?s=60&v=4",
+    "owner": "ethereum",
+    "forks": 22094,
     "issues": null,
-    "lastCommit": "2026-12-21",
-    "homepage": "https://browser-use.com",
+    "lastCommit": "2026-12-23",
+    "homepage": "https://geth.ethereum.org",
     "topics": [
-      "ai-agents",
-      "ai-tools",
-      "browser-agent",
-      "browser-automation",
-      "browser-infrastructure",
-      "browser-use",
-      "cdp",
-      "cloud-browser"
+      "blockchain",
+      "ethereum",
+      "geth",
+      "go",
+      "p2p"
     ],
     "archived": false,
-    "source": "https://github.com/browser-use/browser-use"
+    "source": "https://github.com/ethereum/go-ethereum"
   },
-  "comet-ml/opik": {
-    "avatar": "https://avatars.githubusercontent.com/u/31487821?s=60&v=4",
-    "owner": "comet-ml",
-    "forks": 2082,
+  "erigontech/erigon": {
+    "avatar": "https://avatars.githubusercontent.com/u/66788158?s=60&v=4",
+    "owner": "erigontech",
+    "forks": 1605,
+    "issues": null,
+    "lastCommit": "2026-12-23",
+    "homepage": "https://docs.erigon.tech",
+    "topics": [
+      "blockchain",
+      "ethereum"
+    ],
+    "archived": false,
+    "source": "https://github.com/erigontech/erigon"
+  },
+  "nethermindeth/nethermind": {
+    "avatar": "https://avatars.githubusercontent.com/u/43478154?s=60&v=4",
+    "owner": "NethermindEth",
+    "forks": 793,
     "issues": null,
     "lastCommit": "2026-12-24",
-    "homepage": "https://www.comet.com/docs/opik/",
+    "homepage": "https://nethermind.io/nethermind-client",
     "topics": [
-      "evaluation",
-      "langchain",
-      "llama-index",
-      "llm",
-      "llm-evaluation",
-      "llm-observability",
-      "llmops",
-      "open-source"
+      "blockchain",
+      "eth",
+      "ethereum",
+      "ethereum-client",
+      "evm"
     ],
     "archived": false,
-    "source": "https://github.com/comet-ml/opik"
+    "source": "https://github.com/NethermindEth/nethermind"
   },
-  "mediar-ai/terminator": {
-    "avatar": "https://avatars.githubusercontent.com/u/179202840?s=60&v=4",
-    "owner": "mediar-ai",
-    "forks": 219,
+  "paradigmxyz/reth": {
+    "avatar": "https://avatars.githubusercontent.com/u/97369466?s=60&v=4",
+    "owner": "paradigmxyz",
+    "forks": 2650,
     "issues": null,
-    "lastCommit": "2026-04-05",
-    "homepage": "https://t8r.tech/",
+    "lastCommit": "2026-12-23",
+    "homepage": "https://reth.rs/",
     "topics": [
-      "agent",
-      "agents",
-      "ai",
-      "llm",
-      "ml",
-      "native",
-      "py",
+      "blockchain",
+      "contributor-friendly",
+      "distributed-systems",
+      "ethereum",
+      "execution-layer",
+      "modular",
+      "p2p",
       "rust"
     ],
     "archived": false,
-    "source": "https://github.com/mediar-ai/terminator"
+    "source": "https://github.com/paradigmxyz/reth"
   },
-  "onyx-dot-app/onyx": {
-    "avatar": "https://avatars.githubusercontent.com/u/131946000?s=60&v=4",
-    "owner": "onyx-dot-app",
-    "forks": 4846,
+  "sigp/lighthouse": {
+    "avatar": "https://avatars.githubusercontent.com/u/22672004?s=60&v=4",
+    "owner": "sigp",
+    "forks": 1121,
+    "issues": null,
+    "lastCommit": "2026-12-23",
+    "homepage": "https://lighthouse-book.sigmaprime.io/",
+    "topics": [
+      "eth2",
+      "ethereum",
+      "proof-of-stake"
+    ],
+    "archived": false,
+    "source": "https://github.com/sigp/lighthouse"
+  },
+  "chainsafe/lodestar": {
+    "avatar": "https://avatars.githubusercontent.com/u/27474093?s=60&v=4",
+    "owner": "ChainSafe",
+    "forks": 515,
+    "issues": null,
+    "lastCommit": "2026-12-23",
+    "homepage": "https://lodestar.chainsafe.io",
+    "topics": [
+      "beacon-chain",
+      "blockchain",
+      "consensus",
+      "eth2",
+      "ethereum",
+      "proof-of-stake",
+      "typescript",
+      "zig"
+    ],
+    "archived": false,
+    "source": "https://github.com/ChainSafe/lodestar"
+  },
+  "status-im/nimbus-eth2": {
+    "avatar": "https://avatars.githubusercontent.com/u/11767950?s=60&v=4",
+    "owner": "status-im",
+    "forks": 369,
     "issues": null,
     "lastCommit": "2026-12-24",
-    "homepage": "https://onyx.app",
+    "homepage": "https://nimbus.guide",
     "topics": [
-      "ai",
-      "ai-chat",
-      "chatgpt",
-      "chatui",
-      "enterprise-search",
-      "gen-ai",
-      "information-retrieval",
-      "llm"
+      "beacon-chain",
+      "consensus-layer",
+      "eth2",
+      "eth2-clients",
+      "ethereum",
+      "nim",
+      "nimbus",
+      "nimbus-eth2"
     ],
     "archived": false,
-    "source": "https://github.com/onyx-dot-app/onyx"
+    "source": "https://github.com/status-im/nimbus-eth2"
   },
-  "supadata-ai/mcp": {
-    "avatar": "https://avatars.githubusercontent.com/u/194430777?s=60&v=4",
-    "owner": "supadata-ai",
-    "forks": 11,
+  "offchainlabs/prysm": {
+    "avatar": "https://avatars.githubusercontent.com/u/43838009?s=60&v=4",
+    "owner": "OffchainLabs",
+    "forks": 1391,
     "issues": null,
-    "lastCommit": "2026-11-04",
-    "homepage": "https://supadata.ai",
+    "lastCommit": "2026-12-23",
+    "homepage": "https://www.offchainlabs.com",
     "topics": [
-      "ai",
-      "crawler",
-      "llm",
-      "mcp",
-      "scrape",
-      "tiktok",
-      "transcript",
-      "whisper"
+      "ethereum"
     ],
     "archived": false,
-    "source": "https://github.com/supadata-ai/mcp"
+    "source": "https://github.com/OffchainLabs/prysm"
   },
-  "tenstorrent/tt-metal": {
-    "avatar": "https://avatars.githubusercontent.com/u/64161552?s=60&v=4",
-    "owner": "tenstorrent",
-    "forks": 891,
+  "consensys-incorporated/teku": {
+    "avatar": "https://avatars.githubusercontent.com/u/319087160?s=60&v=4",
+    "owner": "Consensys-Incorporated",
+    "forks": 400,
     "issues": null,
-    "lastCommit": "2026-12-24",
-    "homepage": "https://docs.tenstorrent.com/tt-metal/latest/ttnn/",
+    "lastCommit": "2026-12-23",
+    "homepage": "https://consensys.com/teku",
     "topics": [
-      "accelerator",
-      "ai",
-      "appsec-open-source",
-      "cuda",
-      "deepseek",
-      "gpu",
-      "img-gen",
-      "kernels"
+      "beacon-chain",
+      "consensys",
+      "eth2",
+      "eth2-clients",
+      "ethereum",
+      "java",
+      "pqai",
+      "proof-of-stake"
     ],
     "archived": false,
-    "source": "https://github.com/tenstorrent/tt-metal"
+    "source": "https://github.com/Consensys-Incorporated/teku"
   },
-  "aqualinkorg/aqualink-app": {
-    "avatar": "https://avatars.githubusercontent.com/u/63257299?s=60&v=4",
-    "owner": "aqualinkorg",
-    "forks": 70,
-    "issues": null,
-    "lastCommit": "2026-12-21",
-    "homepage": null,
-    "topics": [
-      "climate-change",
-      "environment",
-      "nodejs",
-      "react",
-      "typescript"
-    ],
-    "archived": false,
-    "source": "https://github.com/aqualinkorg/aqualink-app"
-  },
-  "calcom/cal.diy": {
-    "avatar": "https://avatars.githubusercontent.com/u/79145102?s=60&v=4",
-    "owner": "calcom",
-    "forks": 16003,
-    "issues": null,
-    "lastCommit": "2026-11-11",
-    "homepage": "https://cal.diy",
-    "topics": [
-      "next-auth",
-      "nextjs",
-      "open-source",
-      "postgresql",
-      "prisma",
-      "t3-stack",
-      "tailwindcss",
-      "trpc"
-    ],
-    "archived": false,
-    "source": "https://github.com/calcom/cal.diy"
-  },
-  "documenso/documenso": {
-    "avatar": "https://avatars.githubusercontent.com/u/127681099?s=60&v=4",
-    "owner": "documenso",
-    "forks": 3646,
+  "besu-eth/besu": {
+    "avatar": "https://avatars.githubusercontent.com/u/180337300?s=60&v=4",
+    "owner": "besu-eth",
+    "forks": 1214,
     "issues": null,
     "lastCommit": "2026-12-22",
-    "homepage": "https://documenso.com",
+    "homepage": "https://www.lfdecentralizedtrust.org/projects/besu",
     "topics": [
-      "digital-signature",
-      "document-signing",
-      "docusign-alternative",
-      "e-signature",
-      "esign",
-      "esignature",
-      "next-auth",
-      "nextjs"
+      "besu",
+      "blockchain",
+      "ethereum",
+      "java",
+      "p2p"
     ],
     "archived": false,
-    "source": "https://github.com/documenso/documenso"
+    "source": "https://github.com/besu-eth/besu"
   },
-  "polarsource/polar": {
-    "avatar": "https://avatars.githubusercontent.com/u/105373340?s=60&v=4",
-    "owner": "polarsource",
-    "forks": 848,
+  "argotorg/solidity": {
+    "avatar": "https://avatars.githubusercontent.com/u/181838465?s=60&v=4",
+    "owner": "argotorg",
+    "forks": 6200,
     "issues": null,
     "lastCommit": "2026-12-23",
-    "homepage": "https://polar.sh",
+    "homepage": "https://soliditylang.org",
     "topics": [
-      "digital-products",
-      "fastapi",
-      "merchant-of-record",
-      "nextjs",
-      "payments",
-      "payments-platform",
-      "polar",
-      "python"
-    ],
-    "archived": false,
-    "source": "https://github.com/polarsource/polar"
-  },
-  "twentyhq/twenty": {
-    "avatar": "https://avatars.githubusercontent.com/u/119600397?s=60&v=4",
-    "owner": "twentyhq",
-    "forks": 10560,
-    "issues": null,
-    "lastCommit": "2026-12-23",
-    "homepage": "https://twenty.com",
-    "topics": [
-      "crm",
-      "crm-system",
-      "customer",
-      "good-first-issue",
-      "graphql",
+      "blockchain",
+      "cpp",
+      "ethereum",
       "hacktoberfest",
-      "javascript",
-      "marketing"
+      "language",
+      "programming-language",
+      "smartcontracts",
+      "solidity"
     ],
     "archived": false,
-    "source": "https://github.com/twentyhq/twenty"
+    "source": "https://github.com/argotorg/solidity"
   },
-  "expensify/app": {
-    "avatar": "https://avatars.githubusercontent.com/u/476779?s=60&v=4",
-    "owner": "Expensify",
-    "forks": 4208,
+  "vyperlang/vyper": {
+    "avatar": "https://avatars.githubusercontent.com/u/57152025?s=60&v=4",
+    "owner": "vyperlang",
+    "forks": 949,
     "issues": null,
-    "lastCommit": "2026-12-23",
-    "homepage": "https://new.expensify.com",
+    "lastCommit": "2026-12-07",
+    "homepage": "https://vyperlang.org",
+    "topics": [
+      "ethereum",
+      "ethereum-dapp",
+      "language",
+      "python",
+      "vyper"
+    ],
+    "archived": false,
+    "source": "https://github.com/vyperlang/vyper"
+  },
+  "ethereum-optimism/optimism": {
+    "avatar": "https://avatars.githubusercontent.com/u/58791460?s=60&v=4",
+    "owner": "ethereum-optimism",
+    "forks": 4093,
+    "issues": null,
+    "lastCommit": "2026-12-17",
+    "homepage": "https://optimism.io",
+    "topics": [
+      "ethereum",
+      "l2-scaling",
+      "optimism",
+      "ovm",
+      "rollup"
+    ],
+    "archived": false,
+    "source": "https://github.com/ethereum-optimism/optimism"
+  },
+  "wormhole-foundation/wormhole": {
+    "avatar": "https://avatars.githubusercontent.com/u/110117883?s=60&v=4",
+    "owner": "wormhole-foundation",
+    "forks": 876,
+    "issues": null,
+    "lastCommit": "2026-12-08",
+    "homepage": "https://wormhole.com",
+    "topics": [
+      "blockchain",
+      "golang",
+      "rust",
+      "solidity"
+    ],
+    "archived": false,
+    "source": "https://github.com/wormhole-foundation/wormhole"
+  },
+  "gmx-io/gmx-synthetics": {
+    "avatar": "https://avatars.githubusercontent.com/u/83447167?s=60&v=4",
+    "owner": "gmx-io",
+    "forks": 120,
+    "issues": null,
+    "lastCommit": "2026-10-26",
+    "homepage": null,
     "topics": [],
     "archived": false,
-    "source": "https://github.com/Expensify/App"
+    "source": "https://github.com/gmx-io/gmx-synthetics"
   },
-  "keephq/keep": {
-    "avatar": "https://avatars.githubusercontent.com/u/109032290?s=60&v=4",
-    "owner": "keephq",
-    "forks": 1589,
+  "kindfi-org/kindfi": {
+    "avatar": "https://avatars.githubusercontent.com/u/190475072?s=60&v=4",
+    "owner": "kindfi-org",
+    "forks": 175,
+    "issues": null,
+    "lastCommit": "2026-12-15",
+    "homepage": "https://kindfi.org/",
+    "topics": [],
+    "archived": false,
+    "source": "https://github.com/kindfi-org/kindfi"
+  },
+  "karagozemin/oversync": {
+    "avatar": "https://avatars.githubusercontent.com/u/136501001?s=60&v=4",
+    "owner": "karagozemin",
+    "forks": 136,
+    "issues": null,
+    "lastCommit": "2026-09-29",
+    "homepage": "https://oversync.vercel.app",
+    "topics": [],
+    "archived": false,
+    "source": "https://github.com/karagozemin/OverSync"
+  },
+  "karagozemin/sub-rosa": {
+    "avatar": "https://avatars.githubusercontent.com/u/136501001?s=60&v=4",
+    "owner": "karagozemin",
+    "forks": 3,
+    "issues": null,
+    "lastCommit": "2026-11-05",
+    "homepage": "http://sub-rosa.online",
+    "topics": [],
+    "archived": false,
+    "source": "https://github.com/karagozemin/Sub-Rosa"
+  },
+  "boundlessfi/builders": {
+    "avatar": "https://avatars.githubusercontent.com/u/208382203?s=60&v=4",
+    "owner": "boundlessfi",
+    "forks": 120,
+    "issues": null,
+    "lastCommit": "2026-12-04",
+    "homepage": "https://bounties-six.vercel.app",
+    "topics": [],
+    "archived": false,
+    "source": "https://github.com/boundlessfi/builders"
+  },
+  "winsznx/routedock": {
+    "avatar": "https://avatars.githubusercontent.com/u/68760559?s=60&v=4",
+    "owner": "winsznx",
+    "forks": 88,
     "issues": null,
     "lastCommit": "2026-12-21",
-    "homepage": "https://keephq.dev",
+    "homepage": "https://routedock.xyz",
     "topics": [
-      "aiops",
-      "alarm",
-      "alarms",
-      "alerting",
-      "alerts",
-      "monitoring",
-      "monitoring-tool",
-      "python"
+      "micropayments",
+      "mpp",
+      "payment-channels",
+      "sdk",
+      "soroban",
+      "stellar",
+      "typescript",
+      "x402"
     ],
     "archived": false,
-    "source": "https://github.com/keephq/keep"
+    "source": "https://github.com/winsznx/routedock"
   },
-  "triggerdotdev/trigger.dev": {
-    "avatar": "https://avatars.githubusercontent.com/u/95297378?s=60&v=4",
-    "owner": "triggerdotdev",
-    "forks": 1582,
+  "bitvieworg/bitview": {
+    "avatar": "https://avatars.githubusercontent.com/u/140429246?s=60&v=4",
+    "owner": "bitvieworg",
+    "forks": 37,
     "issues": null,
     "lastCommit": "2026-12-23",
-    "homepage": "https://trigger.dev/changelog",
+    "homepage": "https://bitview.space",
     "topics": [
-      "ai",
-      "ai-agent-framework",
       "ai-agents",
-      "automation",
-      "background-jobs",
+      "api",
+      "bitcoin",
+      "bitcoin-api",
+      "bitcoin-core",
+      "bitcoin-data",
+      "bitcoin-explorer",
+      "bitcoin-research-kit"
+    ],
+    "archived": false,
+    "source": "https://github.com/bitvieworg/bitview"
+  },
+  "smartcontractkit/chainlink": {
+    "avatar": "https://avatars.githubusercontent.com/u/25111032?s=60&v=4",
+    "owner": "smartcontractkit",
+    "forks": 1992,
+    "issues": null,
+    "lastCommit": "2026-12-23",
+    "homepage": "https://chain.link",
+    "topics": [
+      "blockchain",
+      "chainlink",
+      "ethereum",
+      "golang",
+      "oracle",
+      "solidity"
+    ],
+    "archived": false,
+    "source": "https://github.com/smartcontractkit/chainlink"
+  },
+  "succinctlabs/sp1": {
+    "avatar": "https://avatars.githubusercontent.com/u/112135134?s=60&v=4",
+    "owner": "succinctlabs",
+    "forks": 731,
+    "issues": null,
+    "lastCommit": "2026-12-22",
+    "homepage": "https://docs.succinct.xyz/docs/sp1/introduction",
+    "topics": [
+      "blockchain",
+      "contributor-friendly",
+      "ethereum",
+      "modular",
+      "rust",
+      "zero-knowledge"
+    ],
+    "archived": false,
+    "source": "https://github.com/succinctlabs/sp1"
+  },
+  "openzeppelin/openzeppelin-contracts": {
+    "avatar": "https://avatars.githubusercontent.com/u/20820676?s=60&v=4",
+    "owner": "OpenZeppelin",
+    "forks": 12441,
+    "issues": null,
+    "lastCommit": "2026-12-23",
+    "homepage": "https://openzeppelin.com/contracts",
+    "topics": [
+      "ethereum",
+      "evm",
+      "security",
+      "smart-contracts",
+      "solidity"
+    ],
+    "archived": false,
+    "source": "https://github.com/OpenZeppelin/openzeppelin-contracts"
+  },
+  "openzeppelin/openzeppelin-contracts-upgradeable": {
+    "avatar": "https://avatars.githubusercontent.com/u/20820676?s=60&v=4",
+    "owner": "OpenZeppelin",
+    "forks": 516,
+    "issues": null,
+    "lastCommit": "2026-12-07",
+    "homepage": "https://openzeppelin.com/contracts",
+    "topics": [],
+    "archived": false,
+    "source": "https://github.com/OpenZeppelin/openzeppelin-contracts-upgradeable"
+  },
+  "filecoin-project/boost": {
+    "avatar": "https://avatars.githubusercontent.com/u/22014611?s=60&v=4",
+    "owner": "filecoin-project",
+    "forks": 79,
+    "issues": null,
+    "lastCommit": "2026-12-17",
+    "homepage": null,
+    "topics": [
+      "filecoin",
+      "storage"
+    ],
+    "archived": false,
+    "source": "https://github.com/filecoin-project/boost"
+  },
+  "filecoin-project/lotus": {
+    "avatar": "https://avatars.githubusercontent.com/u/22014611?s=60&v=4",
+    "owner": "filecoin-project",
+    "forks": 1403,
+    "issues": null,
+    "lastCommit": "2026-12-19",
+    "homepage": "https://lotus.filecoin.io/",
+    "topics": [
+      "blockchain",
+      "filecoin",
+      "golang",
+      "ipfs"
+    ],
+    "archived": false,
+    "source": "https://github.com/filecoin-project/lotus"
+  },
+  "rsksmart/rsk-mcp-server": {
+    "avatar": "https://avatars.githubusercontent.com/u/28455056?s=60&v=4",
+    "owner": "rsksmart",
+    "forks": 1,
+    "issues": null,
+    "lastCommit": "2026-07-15",
+    "homepage": null,
+    "topics": [
+      "ai-agent",
+      "blockchain",
+      "claude",
+      "cursor",
       "mcp",
       "mcp-server",
-      "nextjs"
+      "model-context-protocol",
+      "rootstock"
     ],
     "archived": false,
-    "source": "https://github.com/triggerdotdev/trigger.dev"
+    "source": "https://github.com/rsksmart/rsk-mcp-server"
   },
-  "autobase-tech/autobase": {
-    "avatar": "https://avatars.githubusercontent.com/u/271059185?s=60&v=4",
-    "owner": "autobase-tech",
-    "forks": 617,
+  "rsksmart/rsk-scaffold": {
+    "avatar": "https://avatars.githubusercontent.com/u/28455056?s=60&v=4",
+    "owner": "rsksmart",
+    "forks": 4,
     "issues": null,
-    "lastCommit": "2026-12-21",
-    "homepage": "https://autobase.tech",
-    "topics": [
-      "ansible",
-      "auto-failover",
-      "autobase",
-      "automation",
-      "cluster",
-      "database",
-      "database-platform",
-      "dbaas"
-    ],
-    "archived": false,
-    "source": "https://github.com/autobase-tech/autobase"
-  },
-  "fluvio-community/fluvio": {
-    "avatar": "https://avatars.githubusercontent.com/u/163345959?s=60&v=4",
-    "owner": "fluvio-community",
-    "forks": 531,
-    "issues": null,
-    "lastCommit": "2026-12-21",
-    "homepage": "https://www.fluvio.io/",
-    "topics": [
-      "cloud-native",
-      "data-analytics",
-      "data-flow",
-      "data-integration",
-      "data-pipelines",
-      "distributed-systems",
-      "event-driven-architecture",
-      "real-time"
-    ],
-    "archived": false,
-    "source": "https://github.com/fluvio-community/fluvio"
-  },
-  "juliaearth/geoio.jl": {
-    "avatar": "https://avatars.githubusercontent.com/u/59541313?s=60&v=4",
-    "owner": "JuliaEarth",
-    "forks": 27,
-    "issues": null,
-    "lastCommit": "2026-11-30",
-    "homepage": "https://github.com/JuliaEarth/GeoStats.jl",
-    "topics": [
-      "geo",
-      "geojson",
-      "geopackage",
-      "geoparquet",
-      "geospatial",
-      "geotiff",
-      "io",
-      "msh"
-    ],
-    "archived": false,
-    "source": "https://github.com/JuliaEarth/GeoIO.jl"
-  },
-  "outerbase/starbasedb": {
-    "avatar": "https://avatars.githubusercontent.com/u/108690798?s=60&v=4",
-    "owner": "outerbase",
-    "forks": 205,
-    "issues": null,
-    "lastCommit": "2026-06-22",
-    "homepage": "https://starbasedb.com",
-    "topics": [
-      "cloudflare",
-      "database",
-      "durableobjects",
-      "sqlite"
-    ],
-    "archived": false,
-    "source": "https://github.com/outerbase/starbasedb"
-  },
-  "zio/zio-schema": {
-    "avatar": "https://avatars.githubusercontent.com/u/49655448?s=60&v=4",
-    "owner": "zio",
-    "forks": 227,
-    "issues": null,
-    "lastCommit": "2026-12-23",
-    "homepage": "https://zio.dev/zio-schema",
-    "topics": [
-      "avro",
-      "bson",
-      "json",
-      "msg-pack",
-      "protobuf",
-      "scala",
-      "thrift",
-      "zio"
-    ],
-    "archived": false,
-    "source": "https://github.com/zio/zio-schema"
-  },
-  "zio/zio-json": {
-    "avatar": "https://avatars.githubusercontent.com/u/49655448?s=60&v=4",
-    "owner": "zio",
-    "forks": 164,
-    "issues": null,
-    "lastCommit": "2026-12-22",
-    "homepage": "https://zio.dev/zio-json",
-    "topics": [
-      "json",
-      "performance",
-      "scala",
-      "security",
-      "zio"
-    ],
-    "archived": false,
-    "source": "https://github.com/zio/zio-json"
-  },
-  "d2lang/d2": {
-    "avatar": "https://avatars.githubusercontent.com/u/242104691?s=60&v=4",
-    "owner": "d2lang",
-    "forks": 828,
-    "issues": null,
-    "lastCommit": "2026-12-22",
-    "homepage": "https://d2lang.com",
-    "topics": [
-      "developer-tools",
-      "diagramming",
-      "diagrams",
-      "go",
-      "golang",
-      "software-architecture",
-      "text-to-diagram"
-    ],
-    "archived": false,
-    "source": "https://github.com/d2lang/d2"
-  },
-  "zio/zio-cli": {
-    "avatar": "https://avatars.githubusercontent.com/u/49655448?s=60&v=4",
-    "owner": "zio",
-    "forks": 92,
-    "issues": null,
-    "lastCommit": "2026-12-21",
-    "homepage": "https://zio.dev/zio-cli",
-    "topics": [
-      "cli",
-      "command-line",
-      "scala",
-      "zio"
-    ],
-    "archived": false,
-    "source": "https://github.com/zio/zio-cli"
-  },
-  "permify/permify": {
-    "avatar": "https://avatars.githubusercontent.com/u/87805264?s=60&v=4",
-    "owner": "Permify",
-    "forks": 337,
-    "issues": null,
-    "lastCommit": "2026-12-22",
-    "homepage": "https://permify.co/",
-    "topics": [
-      "abac",
-      "access-control",
-      "acl",
-      "authorization",
-      "ciam",
-      "cloud-native",
-      "distributed",
-      "fga"
-    ],
-    "archived": false,
-    "source": "https://github.com/Permify/permify"
-  },
-  "permitio/permit-cli": {
-    "avatar": "https://avatars.githubusercontent.com/u/71775833?s=60&v=4",
-    "owner": "permitio",
-    "forks": 61,
-    "issues": null,
-    "lastCommit": "2026-12-22",
-    "homepage": "https://docs.permit.io/how-to/permit-cli/",
-    "topics": [
-      "cli",
-      "example"
-    ],
-    "archived": false,
-    "source": "https://github.com/permitio/permit-cli"
-  },
-  "elliottneilclark/rs-poker": {
-    "avatar": "https://avatars.githubusercontent.com/u/169547?s=60&v=4",
-    "owner": "elliottneilclark",
-    "forks": 46,
-    "issues": null,
-    "lastCommit": "2026-08-13",
+    "lastCommit": "2025-10-30",
     "homepage": null,
-    "topics": [
-      "arena",
-      "bot",
-      "cards",
-      "cfr",
-      "crates",
-      "holdem",
-      "poker",
-      "poker-cards"
-    ],
-    "archived": false,
-    "source": "https://github.com/elliottneilclark/rs-poker"
-  },
-  "getkyo/kyo": {
-    "avatar": "https://avatars.githubusercontent.com/u/128566993?s=60&v=4",
-    "owner": "getkyo",
-    "forks": 131,
-    "issues": null,
-    "lastCommit": "2026-12-06",
-    "homepage": "https://getkyo.io",
     "topics": [],
     "archived": false,
-    "source": "https://github.com/getkyo/kyo"
+    "source": "https://github.com/rsksmart/rsk-scaffold"
   },
-  "tscircuit/core": {
-    "avatar": "https://avatars.githubusercontent.com/u/111661322?s=60&v=4",
-    "owner": "tscircuit",
-    "forks": 310,
+  "rsksmart/rootstock-scoreboard": {
+    "avatar": "https://avatars.githubusercontent.com/u/28455056?s=60&v=4",
+    "owner": "rsksmart",
+    "forks": 10,
     "issues": null,
-    "lastCommit": "2026-12-23",
-    "homepage": "https://tscircuit.com",
-    "topics": [
-      "electronics",
-      "electronics-as-code",
-      "electronics-engineering",
-      "hacktoberfest",
-      "kicad",
-      "kicad-pcb"
-    ],
-    "archived": false,
-    "source": "https://github.com/tscircuit/core"
-  },
-  "tscircuit/pcb-viewer": {
-    "avatar": "https://avatars.githubusercontent.com/u/111661322?s=60&v=4",
-    "owner": "tscircuit",
-    "forks": 170,
-    "issues": null,
-    "lastCommit": "2026-12-12",
-    "homepage": "https://pcb-viewer.vercel.app",
+    "lastCommit": "2026-05-18",
+    "homepage": null,
     "topics": [],
     "archived": false,
-    "source": "https://github.com/tscircuit/pcb-viewer"
-  },
-  "tscircuit/3d-viewer": {
-    "avatar": "https://avatars.githubusercontent.com/u/111661322?s=60&v=4",
-    "owner": "tscircuit",
-    "forks": 146,
-    "issues": null,
-    "lastCommit": "2026-12-12",
-    "homepage": "https://tscircuit-3d-viewer.vercel.app/",
-    "topics": [
-      "hacktoberfest"
-    ],
-    "archived": false,
-    "source": "https://github.com/tscircuit/3d-viewer"
-  },
-  "zio/zio-blocks": {
-    "avatar": "https://avatars.githubusercontent.com/u/49655448?s=60&v=4",
-    "owner": "zio",
-    "forks": 170,
-    "issues": null,
-    "lastCommit": "2026-12-23",
-    "homepage": "https://zioblocks.com",
-    "topics": [
-      "avro",
-      "bson",
-      "cvs",
-      "json",
-      "json-schema",
-      "message-pack",
-      "openapi",
-      "performance"
-    ],
-    "archived": false,
-    "source": "https://github.com/zio/zio-blocks"
-  },
-  "cap-go/capgo.app": {
-    "avatar": "https://avatars.githubusercontent.com/u/97002524?s=60&v=4",
-    "owner": "Cap-go",
-    "forks": 134,
-    "issues": null,
-    "lastCommit": "2026-12-23",
-    "homepage": "https://capgo.app",
-    "topics": [
-      "android",
-      "capacitor",
-      "cordova",
-      "ios"
-    ],
-    "archived": false,
-    "source": "https://github.com/Cap-go/capgo.app"
-  },
-  "meteor/meteor": {
-    "avatar": "https://avatars.githubusercontent.com/u/789528?s=60&v=4",
-    "owner": "meteor",
-    "forks": 5288,
-    "issues": null,
-    "lastCommit": "2026-12-22",
-    "homepage": "https://meteor.com",
-    "topics": [
-      "build-system",
-      "framework",
-      "hacktoberfest",
-      "javascript",
-      "meteor",
-      "mongodb",
-      "nodejs",
-      "npm"
-    ],
-    "archived": false,
-    "source": "https://github.com/meteor/meteor"
-  },
-  "softwaremill/tapir": {
-    "avatar": "https://avatars.githubusercontent.com/u/322765?s=60&v=4",
-    "owner": "softwaremill",
-    "forks": 479,
-    "issues": null,
-    "lastCommit": "2026-12-23",
-    "homepage": "https://tapir.softwaremill.com",
-    "topics": [
-      "akka",
-      "akka-http",
-      "declarative",
-      "documentation",
-      "functional-programming",
-      "http",
-      "http-client",
-      "http-requests"
-    ],
-    "archived": false,
-    "source": "https://github.com/softwaremill/tapir"
+    "source": "https://github.com/rsksmart/rootstock-scoreboard"
   }
 };

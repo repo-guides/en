@@ -1,79 +1,27 @@
-1. Archestra
-   GitHub: https://github.com/archestra-ai/archestra
-   Stars: 4,506 | Contributors: 91 (GitHub snapshot)
-   Category: AI & Machine Learning
-   Tech: TypeScript, Python, Rust
-   License: AGPL-3.0 default / enterprise-licensed components
-   Description: Platform for governing, observing and orchestrating AI agents and MCP servers.
-   Assessment: Historical payout evidence: 44 completed Algora bounties recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
-   Source: https://github.com/archestra-ai/archestra/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
-
-2. Golem AI
-   GitHub: https://github.com/golemcloud/golem-ai
-   Stars: 47 | Contributors: 15 (GitHub snapshot)
-   Category: AI & Machine Learning
-   Tech: Rust
-   License: Apache-2.0
-   Description: Rust toolkit for building durable AI agents on Golem.
-   Assessment: Historical payout evidence: four completed Algora bounties recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
-   Source: https://github.com/golemcloud/golem-ai/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
-
-3. Browser Use
-   GitHub: https://github.com/browser-use/browser-use
-   Stars: 124,215 | Contributors: 385 (GitHub snapshot)
-   Category: AI & Machine Learning
-   Tech: Python
+1. RouteDock
+   GitHub: https://github.com/winsznx/routedock
+   Stars: 14 | Contributors: 64 (GitHub snapshot)
+   Category: AI & Web3
+   Tech: TypeScript, Rust
    License: MIT
-   Description: Browser automation library for AI agents.
-   Assessment: Historical payout evidence: 1 completed Algora bounty recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
-   Source: https://github.com/browser-use/browser-use/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
+   Ecosystem: Stellar
+   Reward model: Contribution pool
+   Reward status: Recurring reward cycle
+   Opportunity: https://www.drips.network/wave/stellar
+   Description: Payment execution layer supporting x402 and machine-payment protocols.
+   Assessment: This repository appears on Stellar's approved Drips Wave project list. Eligible participants apply for designated issues during a Wave, earn points for accepted work and receive a share of the reward pool. Identity verification and current cycle/task availability apply; check the next Wave after December 23.
+   Source: https://www.drips.network/wave/stellar ; https://www.drips.network/wave/stellar/repos ; https://docs.drips.network/wave/contributors/solving-issues-and-earning-rewards/ ; https://github.com/winsznx/routedock
 
-4. Opik
-   GitHub: https://github.com/comet-ml/opik
-   Stars: 23,703 | Contributors: 266 (GitHub snapshot)
-   Category: AI & Machine Learning
-   Tech: Python, Java, TypeScript
-   License: Apache-2.0
-   Description: Tracing, debugging and evaluation tools for language-model applications.
-   Assessment: Historical payout evidence: 2 completed Algora bounties recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
-   Source: https://github.com/comet-ml/opik/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
-
-5. Terminator
-   GitHub: https://github.com/mediar-ai/terminator
-   Stars: 1,683 | Contributors: 15 (GitHub snapshot)
-   Category: AI & Machine Learning
-   Tech: Rust, TypeScript
-   License: MIT
-   Description: Desktop UI automation toolkit for Windows.
-   Assessment: Historical payout evidence: 5 completed Algora bounties recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
-   Source: https://github.com/mediar-ai/terminator/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
-
-6. Onyx
-   GitHub: https://github.com/onyx-dot-app/onyx
-   Stars: 33,910 | Contributors: 212 (GitHub snapshot)
-   Category: AI & Machine Learning
-   Tech: Python, TypeScript
-   License: MIT (community edition), enterprise-licensed components
-   Description: AI chat and enterprise search platform.
-   Assessment: Historical payout evidence: 2 completed Algora bounties recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
-   Source: https://github.com/onyx-dot-app/onyx/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
-
-7. Supadata MCP
-   GitHub: https://github.com/supadata-ai/mcp
-   Stars: 68 | Contributors: 4 (GitHub snapshot)
-   Category: AI & Machine Learning
+2. Rootstock MCP Server
+   GitHub: https://github.com/rsksmart/rsk-mcp-server
+   Stars: 3 | Contributors: Not reported
+   Category: AI & Web3
    Tech: TypeScript
    License: MIT
-   Description: Model Context Protocol server for retrieving web and video data.
-   Assessment: Historical payout evidence: 1 completed Algora bounty recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
-   Source: https://github.com/supadata-ai/mcp/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
-
-8. TT-Metal
-   GitHub: https://github.com/tenstorrent/tt-metal
-   Stars: 192 | Contributors: 750 (GitHub snapshot)
-   Category: AI & Machine Learning
-   Tech: C++, Python
-   License: Apache-2.0
-   Description: Low-level programming stack and neural-network libraries for Tenstorrent accelerators.
-   Assessment: Current program confirmed: Tenstorrent's official bounty program offers cash for approved tasks. A $2,000 model implementation bounty was marked paid in August 2026, and maintainers confirmed new assignments in December. Obtain assignment before working.
-   Source: https://github.com/tenstorrent/tt-metal/issues/30869 ; https://github.com/tenstorrent/tt-metal/issues/64732
+   Ecosystem: Rootstock
+   Reward model: Development bounty
+   Reward status: Proposal or claim required
+   Opportunity: https://dev.rootstock.io/resources/contribute/hacktivator/
+   Description: Model Context Protocol server for blockchain-aware AI tools.
+   Assessment: Rootstock Hacktivator explicitly showcases this repository as a technical contribution area. Propose or claim an idea and submit reviewed open-source work with tests and documentation. Published coding reward ranges are $50–$1,000, depending on approved complexity and impact.
+   Source: https://dev.rootstock.io/resources/contribute/hacktivator/ ; https://github.com/rsksmart/rsk-mcp-server

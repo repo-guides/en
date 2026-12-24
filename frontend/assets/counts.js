@@ -1,3 +1,3 @@
 // Public aggregate counts; no repository records.
-export const counts = {"ai":8,"developer-tools":5,"web-development":6,"cloud-devops":3,"data":8,"security":2,"applications":8,"systems":9,"web3":1};
-export const total = 50;
+export const counts = {"layer1":11,"scaling":2,"defi":4,"smart-contracts":2,"wallets":6,"developer-tools":4,"interoperability":2,"data":2,"security":2,"privacy-crypto":2,"compute":5,"governance":3,"bitcoin":4,"ai":2};
+export const total = 51;

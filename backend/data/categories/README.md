@@ -1,19 +1,24 @@
-# Repository catalog
+# Web3 repository catalog
 
-Each file contains repositories for exactly one category. A category may be empty when no qualifying reward program was verified. Add new entries to the matching file and continue that file's numbering. The file names match category routes and IDs in frontend/assets/categories.js.
+Each numbered text file corresponds to one technical category in frontend/assets/categories.js. Add entries to the matching file and continue its numbering. Run `npm run generate` and `npm test` before publishing.
 
-Run `npm run generate` and `npm test` from the project root before publishing. The generator validates all category labels and rejects duplicate GitHub repository URLs across files. The API combines the files server-side without exposing a separate data-file endpoint. The frontend public aggregate counts are generated automatically.
-
-| File | Category |
+| File | Technical category |
 |---|---|
-| ai.txt | AI & Machine Learning |
-| developer-tools.txt | Developer Tools |
-| web-development.txt | Web & App Development |
-| cloud-devops.txt | Cloud & DevOps |
-| data.txt | Databases & Data Engineering |
-| security.txt | Security & Privacy |
-| applications.txt | Open-source Applications |
-| systems.txt | Systems, Languages & Embedded |
-| web3.txt | Web3 & Blockchain |
+| layer1.txt | Layer 1 & Protocols |
+| scaling.txt | Layer 2 & Scaling |
+| defi.txt | DeFi & Finance |
+| smart-contracts.txt | Smart Contracts |
+| wallets.txt | Wallets & Identity |
+| developer-tools.txt | Web3 Developer Tools |
+| interoperability.txt | Interoperability & Bridges |
+| data.txt | Oracles & Analytics |
+| security.txt | Security & Auditing |
+| privacy-crypto.txt | Privacy & Zero-Knowledge |
+| compute.txt | Decentralized Compute & Storage |
+| governance.txt | Governance & DAOs |
+| bitcoin.txt | Bitcoin & Mining |
+| ai.txt | AI & Web3 |
 
-Only projects with public evidence of completed contributor rewards qualify. Sponsorship buttons, ordinary unpaid contribution paths, security programs unrelated to the listed repository, and unconfirmed bounty proposals do not qualify. Exclude programs known to have ended. Label current programs when recent evidence confirms them and describe other rewarded repositories as historical payout records requiring confirmation of new funding. Algora now markets recruiting, so its past reward labels alone cannot establish that a new bounty is payable. Confirm the current bounty amount, eligibility, claim state and payout method before starting. All research data is a snapshot.
+Listings require an open-source Web3 repository (or clearly identified open-core components), a documented project-relevant reward pathway and primary-source evidence. Eligible reward models are Development bounty, Security bounty, Grant and Contribution pool. The reward status states whether a program is scoped, cyclical, requires approval or needs funding confirmation. For grants, document application requirements and funded precedent where available. Security bounties require a scoped asset and designated private disclosure channel.
+
+Use `Contributors: Not reported` when a count cannot be verified. Link the official reward program in Opportunity and include the evidence URLs in Source. All metrics and program availability are dated snapshots. Exclude archived repositories, programs known to have ended, unconfirmed bounty proposals and repositories without a verifiable open-source license.

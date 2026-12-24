@@ -1,8 +1,8 @@
 # Repo Guides
 
-Repo Guides helps software engineers and technical professionals discover meaningful open-source contribution opportunities. Its curated catalog brings together technically relevant projects, practical contribution guidance and documented contributor rewards, helping experts assess where to invest their time and skills.
+Repo Guides is a research-driven discovery platform for Web3 technical professionals. Its curated catalog connects engineers and researchers with open-source blockchain projects, technical specialties and documented contributor reward pathways, helping them assess where to invest their expertise.
 
-The platform includes a static GitHub Pages frontend with 15 route pages, a Node.js 24 API, SQLite persistence and GitHub OAuth. Repositories span nine categories, with search, contributor and technology filters, saved repositories, and detailed project guides.
+The platform includes a static GitHub Pages frontend, a Node.js 24 API, SQLite persistence and GitHub OAuth. Repositories span Web3 technical categories, with search, ecosystem, reward model and technology filters, saved repositories, and detailed project guides.
 
 ## Start here
 
@@ -19,5 +19,5 @@ The backend stores Repo Guides identity and hashed session credentials, not GitH
 
 ## Catalog
 
-Edit the corresponding file in backend/data/categories/ (for example web3.txt or ai.txt). Each nonempty category file has independent numbering. Run npm run generate and npm test after catalog changes. Listings require public evidence of completed contributor payouts, not merely a donation link or an unverified bounty proposal. All data is a December 23, 2026 research snapshot; confirm that a funded issue is still open and unclaimed before starting work.
+Edit the corresponding file in backend/data/categories/ (for example layer1.txt or defi.txt). Each nonempty category file has independent numbering. Run npm run generate and npm test after catalog changes. Listings require a documented Web3 contribution reward pathway with a primary source, reward model, status and eligibility guidance. The catalog distinguishes development bounties, grants, recurring contribution pools and security bounties. All data is a December 23, 2026 research snapshot. Confirm current availability and acceptance criteria with the program operator before starting work.
 

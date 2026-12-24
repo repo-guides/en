@@ -1,19 +1,27 @@
-1. Permify
-   GitHub: https://github.com/Permify/permify
-   Stars: 5,978 | Contributors: 83 (GitHub snapshot)
-   Category: Security & Privacy
-   Tech: Go
-   License: AGPL-3.0
-   Description: Authorization service inspired by Google's Zanzibar access-control model.
-   Assessment: Historical payout evidence: 1 completed Algora bounty recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
-   Source: https://github.com/Permify/permify/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
+1. OpenZeppelin Contracts
+   GitHub: https://github.com/OpenZeppelin/openzeppelin-contracts
+   Stars: 27,400 | Contributors: 512 (GitHub snapshot)
+   Category: Security & Auditing
+   Tech: Solidity
+   License: MIT
+   Ecosystem: Ethereum
+   Reward model: Security bounty
+   Reward status: Scoped security program
+   Opportunity: https://immunefi.com/bug-bounty/openzeppelin/scope/
+   Description: Reusable smart contract security and access-control libraries.
+   Assessment: OpenZeppelin explicitly lists this contract library in its public security program. Rewards apply to qualifying security reports under the specified version, contract and impact rules. Use the official reporting channel and confirm exclusions.
+   Source: https://immunefi.com/bug-bounty/openzeppelin/scope/ ; https://immunefi.com/bug-bounty/openzeppelin/information/ ; https://github.com/OpenZeppelin/openzeppelin-contracts
 
-2. Permit CLI
-   GitHub: https://github.com/permitio/permit-cli
-   Stars: 128 | Contributors: 17 (GitHub snapshot)
-   Category: Security & Privacy
-   Tech: TypeScript
-   License: Apache-2.0
-   Description: Command-line tools for managing authorization policies and testing permissions.
-   Assessment: Historical payout evidence: 1 completed Algora bounty recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
-   Source: https://github.com/permitio/permit-cli/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
+2. OpenZeppelin Upgradeable Contracts
+   GitHub: https://github.com/OpenZeppelin/openzeppelin-contracts-upgradeable
+   Stars: 1,175 | Contributors: 4 (GitHub snapshot)
+   Category: Security & Auditing
+   Tech: Solidity
+   License: MIT
+   Ecosystem: Ethereum
+   Reward model: Security bounty
+   Reward status: Scoped security program
+   Opportunity: https://immunefi.com/bug-bounty/openzeppelin/scope/
+   Description: Upgradeable variants of standard smart contract libraries.
+   Assessment: OpenZeppelin explicitly lists this contract library in its public security program. Rewards apply to qualifying security reports under the specified version, contract and impact rules. Use the official reporting channel and confirm exclusions.
+   Source: https://immunefi.com/bug-bounty/openzeppelin/scope/ ; https://immunefi.com/bug-bounty/openzeppelin/information/ ; https://github.com/OpenZeppelin/openzeppelin-contracts-upgradeable

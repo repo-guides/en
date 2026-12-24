@@ -1,0 +1,83 @@
+1. Cashu.me
+   GitHub: https://github.com/cashubtc/cashu.me
+   Stars: 225 | Contributors: Not reported
+   Category: Wallets & Identity
+   Tech: TypeScript
+   License: MIT
+   Ecosystem: Bitcoin
+   Reward model: Grant
+   Reward status: Application cycle
+   Opportunity: https://opensats.org/apply
+   Description: Web wallet for Cashu ecash.
+   Assessment: OpenSats announced funding for this work in its November 2026 grant round. Contributors may propose additional work via the next grant application cycle. Grants are denominated in USD and paid in BTC after approval; individual pull requests do not automatically qualify. Applications are closed in December.
+   Source: https://opensats.org/apply ; https://opensats.org/blog/21-grants-supporting-bitcoin-software-hardware-and-education ; https://opensats.org/faq/application ; https://github.com/cashubtc/cashu.me
+
+2. Dana Wallet
+   GitHub: https://github.com/cygnet3/dana
+   Stars: 66 | Contributors: Not reported
+   Category: Wallets & Identity
+   Tech: Rust, Dart
+   License: MIT
+   Ecosystem: Bitcoin
+   Reward model: Grant
+   Reward status: Application cycle
+   Opportunity: https://opensats.org/apply
+   Description: Privacy-oriented Bitcoin wallet based on Silent Payments.
+   Assessment: OpenSats announced funding for this work in its November 2026 grant round. Contributors may propose additional work via the next grant application cycle. Grants are denominated in USD and paid in BTC after approval; individual pull requests do not automatically qualify. Applications are closed in December.
+   Source: https://opensats.org/apply ; https://opensats.org/blog/21-grants-supporting-bitcoin-software-hardware-and-education ; https://opensats.org/faq/application ; https://github.com/cygnet3/dana
+
+3. OrangeCheck Attest
+   GitHub: https://github.com/orangecheck/oc-attest-protocol
+   Stars: 0 | Contributors: Not reported
+   Category: Wallets & Identity
+   Tech: TypeScript
+   License: MIT
+   Ecosystem: Bitcoin
+   Reward model: Grant
+   Reward status: Application cycle
+   Opportunity: https://opensats.org/apply
+   Description: Bitcoin-linked identity attestations and verifiable claims.
+   Assessment: OpenSats announced funding for this work in its November 2026 grant round. Contributors may propose additional work via the next grant application cycle. Grants are denominated in USD and paid in BTC after approval; individual pull requests do not automatically qualify. Applications are closed in December.
+   Source: https://opensats.org/apply ; https://opensats.org/blog/21-grants-supporting-bitcoin-software-hardware-and-education ; https://opensats.org/faq/application ; https://github.com/orangecheck/oc-attest-protocol
+
+4. OrangeCheck SDKs
+   GitHub: https://github.com/orangecheck/oc-packages
+   Stars: 0 | Contributors: Not reported
+   Category: Wallets & Identity
+   Tech: TypeScript
+   License: MIT
+   Ecosystem: Bitcoin
+   Reward model: Grant
+   Reward status: Application cycle
+   Opportunity: https://opensats.org/apply
+   Description: Reference implementations and SDKs for Bitcoin-linked identity protocols.
+   Assessment: OpenSats announced funding for this work in its November 2026 grant round. Contributors may propose additional work via the next grant application cycle. Grants are denominated in USD and paid in BTC after approval; individual pull requests do not automatically qualify. Applications are closed in December.
+   Source: https://opensats.org/apply ; https://opensats.org/blog/21-grants-supporting-bitcoin-software-hardware-and-education ; https://opensats.org/faq/application ; https://github.com/orangecheck/oc-packages
+
+5. Krux
+   GitHub: https://github.com/selfcustody/krux
+   Stars: 394 | Contributors: Not reported
+   Category: Wallets & Identity
+   Tech: Python, C
+   License: MIT / Apache-2.0
+   Ecosystem: Bitcoin
+   Reward model: Grant
+   Reward status: Application cycle
+   Opportunity: https://opensats.org/apply
+   Description: Open-source firmware for Bitcoin signing devices.
+   Assessment: OpenSats announced funding for this work in its November 2026 grant round. Contributors may propose additional work via the next grant application cycle. Grants are denominated in USD and paid in BTC after approval; individual pull requests do not automatically qualify. Applications are closed in December.
+   Source: https://opensats.org/apply ; https://opensats.org/blog/21-grants-supporting-bitcoin-software-hardware-and-education ; https://opensats.org/faq/application ; https://github.com/selfcustody/krux
+
+6. Krux Installer
+   GitHub: https://github.com/selfcustody/krux-installer
+   Stars: 33 | Contributors: Not reported
+   Category: Wallets & Identity
+   Tech: Python
+   License: MIT
+   Ecosystem: Bitcoin
+   Reward model: Grant
+   Reward status: Application cycle
+   Opportunity: https://opensats.org/apply
+   Description: Desktop tool for installing and updating Krux firmware.
+   Assessment: OpenSats announced funding for this work in its November 2026 grant round. Contributors may propose additional work via the next grant application cycle. Grants are denominated in USD and paid in BTC after approval; individual pull requests do not automatically qualify. Applications are closed in December.
+   Source: https://opensats.org/apply ; https://opensats.org/blog/21-grants-supporting-bitcoin-software-hardware-and-education ; https://opensats.org/faq/application ; https://github.com/selfcustody/krux-installer

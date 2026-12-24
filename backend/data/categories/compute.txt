@@ -1,0 +1,69 @@
+1. Akash Node
+   GitHub: https://github.com/akash-network/node
+   Stars: 1,125 | Contributors: Not reported
+   Category: Decentralized Compute & Storage
+   Tech: Go
+   License: Apache-2.0
+   Ecosystem: Akash
+   Reward model: Development bounty
+   Reward status: Scope approval required
+   Opportunity: https://github.com/orgs/akash-network/discussions/1355
+   Description: Blockchain and marketplace infrastructure for decentralized cloud computing.
+   Assessment: Akash documents payments from its community budget for agreed work and community-pool funding for larger proposals. Contact the relevant working group or community manager, agree on scope and reward, and complete the accepted contribution. Confirm individual funding before starting.
+   Source: https://github.com/orgs/akash-network/discussions/1355 ; https://github.com/akash-network/community ; https://github.com/akash-network/node
+
+2. Akash Provider
+   GitHub: https://github.com/akash-network/provider
+   Stars: 185 | Contributors: Not reported
+   Category: Decentralized Compute & Storage
+   Tech: Go, Kubernetes
+   License: Apache-2.0
+   Ecosystem: Akash
+   Reward model: Development bounty
+   Reward status: Scope approval required
+   Opportunity: https://github.com/orgs/akash-network/discussions/1355
+   Description: Infrastructure for operating Akash compute providers.
+   Assessment: Akash documents payments from its community budget for agreed work and community-pool funding for larger proposals. Contact the relevant working group or community manager, agree on scope and reward, and complete the accepted contribution. Confirm individual funding before starting.
+   Source: https://github.com/orgs/akash-network/discussions/1355 ; https://github.com/akash-network/community ; https://github.com/akash-network/provider
+
+3. Akash Console
+   GitHub: https://github.com/akash-network/console
+   Stars: 276 | Contributors: 48 (GitHub snapshot)
+   Category: Decentralized Compute & Storage
+   Tech: TypeScript, React
+   License: Apache-2.0
+   Ecosystem: Akash
+   Reward model: Development bounty
+   Reward status: Scope approval required
+   Opportunity: https://github.com/orgs/akash-network/discussions/1355
+   Description: Web interface for deploying and managing Akash workloads.
+   Assessment: Akash documents payments from its community budget for agreed work and community-pool funding for larger proposals. Contact the relevant working group or community manager, agree on scope and reward, and complete the accepted contribution. Confirm individual funding before starting.
+   Source: https://github.com/orgs/akash-network/discussions/1355 ; https://github.com/akash-network/community ; https://github.com/akash-network/console
+
+4. Filecoin Boost
+   GitHub: https://github.com/filecoin-project/boost
+   Stars: 121 | Contributors: 41 (GitHub snapshot)
+   Category: Decentralized Compute & Storage
+   Tech: Go, TypeScript
+   License: MIT OR Apache-2.0
+   Ecosystem: Filecoin
+   Reward model: Security bounty
+   Reward status: Scoped security program
+   Opportunity: https://immunefi.com/bug-bounty/filecoin/scope/
+   Description: Storage provider software for managing Filecoin data deals and retrieval.
+   Assessment: Filecoin's public security program identifies Lotus and Boost as in-scope assets. Eligible reports require reproducible evidence on the authorized local devnet and must satisfy scope and eligibility rules. Follow the program's private reporting process.
+   Source: https://immunefi.com/bug-bounty/filecoin/scope/ ; https://immunefi.com/bug-bounty/filecoin/information/ ; https://github.com/filecoin-project/boost
+
+5. Lotus
+   GitHub: https://github.com/filecoin-project/lotus
+   Stars: 2,999 | Contributors: 409 (GitHub snapshot)
+   Category: Decentralized Compute & Storage
+   Tech: Go
+   License: MIT OR Apache-2.0
+   Ecosystem: Filecoin
+   Reward model: Security bounty
+   Reward status: Scoped security program
+   Opportunity: https://immunefi.com/bug-bounty/filecoin/scope/
+   Description: Filecoin node and storage provider implementation.
+   Assessment: Filecoin's public security program identifies Lotus and Boost as in-scope assets. Eligible reports require reproducible evidence on the authorized local devnet and must satisfy scope and eligibility rules. Follow the program's private reporting process.
+   Source: https://immunefi.com/bug-bounty/filecoin/scope/ ; https://immunefi.com/bug-bounty/filecoin/information/ ; https://github.com/filecoin-project/lotus

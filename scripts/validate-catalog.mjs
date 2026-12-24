@@ -12,7 +12,11 @@ export async function validateCatalog(directory) {
   if(!f.text.trim())continue;
   const {projects,errors}=parseProjects(f.text);
   if(errors.length)throw Error(f.id+'.txt: '+errors.join('\n'));
-  for(const p of projects)if(p.category!==c.name)throw Error(f.id+'.txt: '+p.name+' has incorrect Category: '+p.category);
+  for(const p of projects){
+   if(p.category!==c.name)throw Error(f.id+'.txt: '+p.name+' has incorrect Category: '+p.category);
+   if(!p.ecosystem||!p.rewardModel||!p.rewardStatus||!p.opportunity)throw Error(f.id+'.txt: '+p.name+' is missing reward pathway information.');
+   if(!['Development bounty','Security bounty','Grant','Contribution pool'].includes(p.rewardModel))throw Error(f.id+'.txt: '+p.name+' has an unsupported reward model.');
+  }
  }
  const text=combineCatalog(files);
  const {projects,errors}=parseProjects(text);

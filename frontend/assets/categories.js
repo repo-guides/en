@@ -1,13 +1,19 @@
 export const categories = [
- {id:'ai',name:'AI & Machine Learning',icon:'spark',color:'violet',description:'Intelligent agents, model tooling, inference and ML infrastructure.'},
- {id:'developer-tools',name:'Developer Tools',icon:'terminal',color:'blue',description:'Editors, testing, command-line tools and developer productivity.'},
- {id:'web-development',name:'Web & App Development',icon:'code',color:'mint',description:'Frameworks, UI libraries, mobile tooling and application APIs.'},
- {id:'cloud-devops',name:'Cloud & DevOps',icon:'cloud',color:'blue',description:'Containers, deployment, observability and infrastructure.'},
- {id:'data',name:'Databases & Data Engineering',icon:'database',color:'amber',description:'Storage engines, query systems and data pipelines.'},
- {id:'security',name:'Security & Privacy',icon:'shield',color:'mint',description:'Defensive tooling, identity, privacy and secure software.'},
- {id:'applications',name:'Open-source Applications',icon:'grid',color:'pink',description:'Useful desktop, mobile and self-hosted software.'},
- {id:'systems',name:'Systems, Languages & Embedded',icon:'chip',color:'amber',description:'Compilers, low-level libraries, firmware and runtimes.'},
- {id:'web3',name:'Web3 & Blockchain',icon:'cube',color:'violet',description:'Blockchain infrastructure, developer SDKs and decentralized apps.'},
+ {id:'layer1',name:'Layer 1 & Protocols',icon:'cube',color:'violet',description:'Consensus, execution clients, validators and network infrastructure.'},
+ {id:'scaling',name:'Layer 2 & Scaling',icon:'chip',color:'blue',description:'Rollups, execution layers, settlement and scaling protocols.'},
+ {id:'defi',name:'DeFi & Finance',icon:'database',color:'mint',description:'Lending, trading, liquidity, payments and financial instruments.'},
+ {id:'smart-contracts',name:'Smart Contracts',icon:'code',color:'amber',description:'Contract languages, compilers, libraries and on-chain applications.'},
+ {id:'wallets',name:'Wallets & Identity',icon:'lock',color:'pink',description:'Signing, custody, account systems and verifiable digital identity.'},
+ {id:'developer-tools',name:'Web3 Developer Tools',icon:'terminal',color:'blue',description:'SDKs, protocol libraries, testing and developer infrastructure.'},
+ {id:'interoperability',name:'Interoperability & Bridges',icon:'grid',color:'violet',description:'Cross-chain messaging, asset transfer and multi-chain integration.'},
+ {id:'data',name:'Oracles & Analytics',icon:'database',color:'amber',description:'Blockchain indexing, data feeds, analytics and oracle infrastructure.'},
+ {id:'security',name:'Security & Auditing',icon:'shield',color:'mint',description:'Secure contract libraries, vulnerability research and defensive tooling.'},
+ {id:'privacy-crypto',name:'Privacy & Zero-Knowledge',icon:'lock',color:'violet',description:'Cryptographic proofs, confidential transactions and private computation.'},
+ {id:'compute',name:'Decentralized Compute & Storage',icon:'cloud',color:'blue',description:'Distributed computing, cloud marketplaces and decentralized storage.'},
+ {id:'governance',name:'Governance & DAOs',icon:'users',color:'pink',description:'Protocol governance, ecosystem coordination and decentralized organizations.'},
+ {id:'bitcoin',name:'Bitcoin & Mining',icon:'chip',color:'amber',description:'Bitcoin infrastructure, mining protocols and mining applications.'},
+ {id:'ai',name:'AI & Web3',icon:'spark',color:'violet',description:'On-chain agent infrastructure, machine payments and decentralized AI.'},
 ];
 export const routeIds=['','signin','repositories','saved','about','privacy',...categories.map(c=>c.id)];
-export function getRoute(path,basePath){const relative=path.startsWith(basePath)?path.slice(basePath.length):'not-found';return relative.replace(/(?:^|\/)index\.html$/,'').replace(/^\/+|\/+$/g,'');}
+export const legacyRoutes={web3:'repositories','web-development':'developer-tools','cloud-devops':'compute',applications:'repositories',systems:'layer1'};
+export function getRoute(path,basePath){const relative=path.startsWith(basePath)?path.slice(basePath.length):'not-found';const route=relative.replace(/(?:^|\/)index\.html$/,'').replace(/^\/+|\/+$/g,'');return Object.hasOwn(legacyRoutes,route)?legacyRoutes[route]:route;}

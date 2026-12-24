@@ -11,16 +11,16 @@ repo-guides/
     signin/index.html               # Sign-in / OAuth handoff UI
     repositories/index.html         # All categories
     ai/index.html                   # Category pages (each has its own physical folder)
-    web3/index.html
+    layer1/index.html
     saved/index.html
     about/index.html
     privacy/index.html
     assets/                         # Shared frontend code and original brand mark
   backend/
     src/                            # API, OAuth, SQLite and session logic
-    data/categories/                # Nine independently maintained .txt catalogs
+    data/categories/                # Independently maintained Web3 catalogs
       ai.txt
-      web3.txt
+      layer1.txt
       ...
     .env.example                    # Local environment template
     Dockerfile                      # Optional containerized hosting
@@ -32,22 +32,27 @@ repo-guides/
 
 ## 2. Routes
 
-These are real static directory routes, not server rewrites. A direct link or browser refresh works on GitHub Pages. GitHub Pages may redirect a URL lacking its final slash to the equivalent URL with a slash.
+These are real static directory routes, not server rewrites. A direct link or browser refresh works on GitHub Pages. GitHub Pages may redirect a URL lacking its final slash to the equivalent URL with a slash. Previous general-purpose category URLs continue to resolve to relevant Web3 listings.
 
 | Page | URL |
 |---|---|
 | Landing | https://repo-guides.github.io/en/ |
 | Sign in | https://repo-guides.github.io/en/signin/ |
 | All repositories | https://repo-guides.github.io/en/repositories/ |
-| AI & Machine Learning | https://repo-guides.github.io/en/ai/ |
-| Developer Tools | https://repo-guides.github.io/en/developer-tools/ |
-| Web & App Development | https://repo-guides.github.io/en/web-development/ |
-| Cloud & DevOps | https://repo-guides.github.io/en/cloud-devops/ |
-| Databases & Data Engineering | https://repo-guides.github.io/en/data/ |
-| Security & Privacy | https://repo-guides.github.io/en/security/ |
-| Open-source Applications | https://repo-guides.github.io/en/applications/ |
-| Systems, Languages & Embedded | https://repo-guides.github.io/en/systems/ |
-| Web3 & Blockchain | https://repo-guides.github.io/en/web3/ |
+| Layer 1 & Protocols | https://repo-guides.github.io/en/layer1/ |
+| Layer 2 & Scaling | https://repo-guides.github.io/en/scaling/ |
+| DeFi & Finance | https://repo-guides.github.io/en/defi/ |
+| Smart Contracts | https://repo-guides.github.io/en/smart-contracts/ |
+| Wallets & Identity | https://repo-guides.github.io/en/wallets/ |
+| Web3 Developer Tools | https://repo-guides.github.io/en/developer-tools/ |
+| Interoperability & Bridges | https://repo-guides.github.io/en/interoperability/ |
+| Oracles & Analytics | https://repo-guides.github.io/en/data/ |
+| Security & Auditing | https://repo-guides.github.io/en/security/ |
+| Privacy & Zero-Knowledge | https://repo-guides.github.io/en/privacy-crypto/ |
+| Decentralized Compute & Storage | https://repo-guides.github.io/en/compute/ |
+| Governance & DAOs | https://repo-guides.github.io/en/governance/ |
+| Bitcoin & Mining | https://repo-guides.github.io/en/bitcoin/ |
+| AI & Web3 | https://repo-guides.github.io/en/ai/ |
 | Saved repositories | https://repo-guides.github.io/en/saved/ |
 | About / privacy | https://repo-guides.github.io/en/about/ and https://repo-guides.github.io/en/privacy/ |
 
@@ -171,31 +176,40 @@ Edit the corresponding .txt file in backend/data/categories/ using the existing 
 
 | Category | Data file |
 |---|---|
-| AI & Machine Learning | ai.txt |
-| Developer Tools | developer-tools.txt |
-| Web & App Development | web-development.txt |
-| Cloud & DevOps | cloud-devops.txt |
-| Databases & Data Engineering | data.txt |
-| Security & Privacy | security.txt |
-| Open-source Applications | applications.txt |
-| Systems, Languages & Embedded | systems.txt |
-| Web3 & Blockchain | web3.txt |
+| Layer 1 & Protocols | layer1.txt |
+| Layer 2 & Scaling | scaling.txt |
+| DeFi & Finance | defi.txt |
+| Smart Contracts | smart-contracts.txt |
+| Wallets & Identity | wallets.txt |
+| Web3 Developer Tools | developer-tools.txt |
+| Interoperability & Bridges | interoperability.txt |
+| Oracles & Analytics | data.txt |
+| Security & Auditing | security.txt |
+| Privacy & Zero-Knowledge | privacy-crypto.txt |
+| Decentralized Compute & Storage | compute.txt |
+| Governance & DAOs | governance.txt |
+| Bitcoin & Mining | bitcoin.txt |
+| AI & Web3 | ai.txt |
 
-For example, append the next entry to backend/data/categories/web3.txt:
+For example, append the next entry to backend/data/categories/defi.txt:
 
 ```text
 16. Example Project
    GitHub: https://github.com/owner/repository
    Stars: 1,250 | Active contributors (12 months): 6
-   Category: Web3 & Blockchain
+   Category: DeFi & Finance
    Tech: TypeScript
    License: MIT
+   Ecosystem: Ethereum
+   Reward model: Development bounty
+   Reward status: Scope approval required
+   Opportunity: https://example.com/contributor-program
    Description: A short factual description.
-   Assessment: Evidence of activity; confirm maintainer interest.
-   Source: https://github.com/owner/repository
+   Assessment: Document approved work, eligibility and payment terms using primary sources.
+   Source: https://github.com/owner/repository ; https://example.com/contributor-program
 ```
 
-This example is fictional; do not publish it. Use an actual verified repository and one of the nine exact category names in frontend/assets/categories.js. Add new categories by updating frontend/assets/categories.js and creating a matching text file in backend/data/categories/ (filename equals the category route ID). The validator rejects missing or unknown category files, mismatched category labels and duplicate repository URLs across categories. Run `npm run generate` after any catalog or category changes to regenerate physical routes and public aggregate counts (no repository details). Re-run `npm test` before deployment. Commit and push to redeploy the backend (and frontend if categories/counts change). Counts are snapshots and no recruitment status has been independently confirmed.
+This example is fictional; do not publish it. Use an actual verified repository and one of the exact category names in frontend/assets/categories.js. Add new categories by updating frontend/assets/categories.js and creating a matching text file in backend/data/categories/ (filename equals the category route ID). The validator rejects missing or unknown category files, mismatched category labels and duplicate repository URLs across categories. Run `npm run generate` after any catalog or category changes to regenerate physical routes and public aggregate counts (no repository details). Re-run `npm test` before deployment. Commit and push to redeploy the backend (and frontend if categories/counts change). Counts and program availability are research snapshots. Confirm the current reward terms with the program operator.
 
 ### Backup and deletion
 

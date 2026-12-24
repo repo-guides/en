@@ -1,0 +1,27 @@
+1. Solidity
+   GitHub: https://github.com/argotorg/solidity
+   Stars: 25,776 | Contributors: 846 (GitHub snapshot)
+   Category: Smart Contracts
+   Tech: C++
+   License: GPL-3.0
+   Ecosystem: Ethereum
+   Reward model: Security bounty
+   Reward status: Scoped security program
+   Opportunity: https://ethereum.org/bug-bounty/
+   Description: Compiler for the Solidity smart contract language.
+   Assessment: The Ethereum Foundation's public bug bounty explicitly includes this client or compiler. Rewards depend on eligible reproducible findings and validated impact. Review the published scope and use the official private disclosure form. General feature work is outside this reward pathway.
+   Source: https://ethereum.org/bug-bounty/ ; https://github.com/argotorg/solidity
+
+2. Vyper
+   GitHub: https://github.com/vyperlang/vyper
+   Stars: 5,188 | Contributors: 277 (GitHub snapshot)
+   Category: Smart Contracts
+   Tech: Python
+   License: Apache-2.0
+   Ecosystem: Ethereum
+   Reward model: Security bounty
+   Reward status: Scoped security program
+   Opportunity: https://ethereum.org/bug-bounty/
+   Description: Smart contract programming language and compiler.
+   Assessment: The Ethereum Foundation's public bug bounty explicitly includes this client or compiler. Rewards depend on eligible reproducible findings and validated impact. Review the published scope and use the official private disclosure form. General feature work is outside this reward pathway.
+   Source: https://ethereum.org/bug-bounty/ ; https://github.com/vyperlang/vyper

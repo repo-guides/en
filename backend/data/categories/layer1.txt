@@ -1,0 +1,153 @@
+1. Tari Base Layer
+   GitHub: https://github.com/tari-project/tari
+   Stars: 499 | Contributors: Not reported
+   Category: Layer 1 & Protocols
+   Tech: Rust
+   License: BSD-3-Clause
+   Ecosystem: Tari
+   Reward model: Development bounty
+   Reward status: Published bounty board
+   Opportunity: https://github.com/tari-project/bounties
+   Description: Blockchain node, consensus and mining implementation.
+   Assessment: Tari maintains a bounty board with XTM rewards for scoped work. Select an eligible open task for this repository, follow its acceptance criteria and submit a linked pull request. Competition and maintainer review determine the award. Retroactive awards on the board are already allocated.
+   Source: https://github.com/tari-project/bounties ; https://github.com/tari-project/bounties/blob/main/GUIDELINES.md ; https://github.com/tari-project/tari
+
+2. Geth
+   GitHub: https://github.com/ethereum/go-ethereum
+   Stars: 51,511 | Contributors: 1,324 (GitHub snapshot)
+   Category: Layer 1 & Protocols
+   Tech: Go
+   License: LGPL-3.0 / GPL-3.0
+   Ecosystem: Ethereum
+   Reward model: Security bounty
+   Reward status: Scoped security program
+   Opportunity: https://ethereum.org/bug-bounty/
+   Description: Ethereum execution client and developer utilities.
+   Assessment: The Ethereum Foundation's public bug bounty explicitly includes this client or compiler. Rewards depend on eligible reproducible findings and validated impact. Review the published scope and use the official private disclosure form. General feature work is outside this reward pathway.
+   Source: https://ethereum.org/bug-bounty/ ; https://github.com/ethereum/go-ethereum
+
+3. Erigon
+   GitHub: https://github.com/erigontech/erigon
+   Stars: 3,628 | Contributors: 1,182 (GitHub snapshot)
+   Category: Layer 1 & Protocols
+   Tech: Go
+   License: LGPL-3.0
+   Ecosystem: Ethereum
+   Reward model: Security bounty
+   Reward status: Scoped security program
+   Opportunity: https://ethereum.org/bug-bounty/
+   Description: Ethereum execution client with optimized synchronization and indexing.
+   Assessment: The Ethereum Foundation's public bug bounty explicitly includes this client or compiler. Rewards depend on eligible reproducible findings and validated impact. Review the published scope and use the official private disclosure form. General feature work is outside this reward pathway.
+   Source: https://ethereum.org/bug-bounty/ ; https://github.com/erigontech/erigon
+
+4. Nethermind
+   GitHub: https://github.com/NethermindEth/nethermind
+   Stars: 1,636 | Contributors: 322 (GitHub snapshot)
+   Category: Layer 1 & Protocols
+   Tech: C#
+   License: GPL-3.0 / LGPL-3.0
+   Ecosystem: Ethereum
+   Reward model: Security bounty
+   Reward status: Scoped security program
+   Opportunity: https://ethereum.org/bug-bounty/
+   Description: Ethereum execution client and infrastructure.
+   Assessment: The Ethereum Foundation's public bug bounty explicitly includes this client or compiler. Rewards depend on eligible reproducible findings and validated impact. Review the published scope and use the official private disclosure form. General feature work is outside this reward pathway.
+   Source: https://ethereum.org/bug-bounty/ ; https://github.com/NethermindEth/nethermind
+
+5. Reth
+   GitHub: https://github.com/paradigmxyz/reth
+   Stars: 5,886 | Contributors: 858 (GitHub snapshot)
+   Category: Layer 1 & Protocols
+   Tech: Rust
+   License: MIT OR Apache-2.0
+   Ecosystem: Ethereum
+   Reward model: Security bounty
+   Reward status: Scoped security program
+   Opportunity: https://ethereum.org/bug-bounty/
+   Description: Modular Ethereum execution client.
+   Assessment: The Ethereum Foundation's public bug bounty explicitly includes this client or compiler. Rewards depend on eligible reproducible findings and validated impact. Review the published scope and use the official private disclosure form. General feature work is outside this reward pathway.
+   Source: https://ethereum.org/bug-bounty/ ; https://github.com/paradigmxyz/reth
+
+6. Lighthouse
+   GitHub: https://github.com/sigp/lighthouse
+   Stars: 3,504 | Contributors: 268 (GitHub snapshot)
+   Category: Layer 1 & Protocols
+   Tech: Rust
+   License: Apache-2.0
+   Ecosystem: Ethereum
+   Reward model: Security bounty
+   Reward status: Scoped security program
+   Opportunity: https://ethereum.org/bug-bounty/
+   Description: Ethereum consensus client and validator software.
+   Assessment: The Ethereum Foundation's public bug bounty explicitly includes this client or compiler. Rewards depend on eligible reproducible findings and validated impact. Review the published scope and use the official private disclosure form. General feature work is outside this reward pathway.
+   Source: https://ethereum.org/bug-bounty/ ; https://github.com/sigp/lighthouse
+
+7. Lodestar
+   GitHub: https://github.com/ChainSafe/lodestar
+   Stars: 1,440 | Contributors: 172 (GitHub snapshot)
+   Category: Layer 1 & Protocols
+   Tech: TypeScript
+   License: Apache-2.0
+   Ecosystem: Ethereum
+   Reward model: Security bounty
+   Reward status: Scoped security program
+   Opportunity: https://ethereum.org/bug-bounty/
+   Description: Ethereum consensus client and supporting libraries.
+   Assessment: The Ethereum Foundation's public bug bounty explicitly includes this client or compiler. Rewards depend on eligible reproducible findings and validated impact. Review the published scope and use the official private disclosure form. General feature work is outside this reward pathway.
+   Source: https://ethereum.org/bug-bounty/ ; https://github.com/ChainSafe/lodestar
+
+8. Nimbus
+   GitHub: https://github.com/status-im/nimbus-eth2
+   Stars: 669 | Contributors: 144 (GitHub snapshot)
+   Category: Layer 1 & Protocols
+   Tech: Nim
+   License: MIT / Apache-2.0
+   Ecosystem: Ethereum
+   Reward model: Security bounty
+   Reward status: Scoped security program
+   Opportunity: https://ethereum.org/bug-bounty/
+   Description: Ethereum consensus client designed for resource-efficient deployment.
+   Assessment: The Ethereum Foundation's public bug bounty explicitly includes this client or compiler. Rewards depend on eligible reproducible findings and validated impact. Review the published scope and use the official private disclosure form. General feature work is outside this reward pathway.
+   Source: https://ethereum.org/bug-bounty/ ; https://github.com/status-im/nimbus-eth2
+
+9. Prysm
+   GitHub: https://github.com/OffchainLabs/prysm
+   Stars: 3,790 | Contributors: 341 (GitHub snapshot)
+   Category: Layer 1 & Protocols
+   Tech: Go
+   License: GPL-3.0
+   Ecosystem: Ethereum
+   Reward model: Security bounty
+   Reward status: Scoped security program
+   Opportunity: https://ethereum.org/bug-bounty/
+   Description: Ethereum proof-of-stake consensus client.
+   Assessment: The Ethereum Foundation's public bug bounty explicitly includes this client or compiler. Rewards depend on eligible reproducible findings and validated impact. Review the published scope and use the official private disclosure form. General feature work is outside this reward pathway.
+   Source: https://ethereum.org/bug-bounty/ ; https://github.com/OffchainLabs/prysm
+
+10. Teku
+   GitHub: https://github.com/Consensys-Incorporated/teku
+   Stars: 784 | Contributors: 136 (GitHub snapshot)
+   Category: Layer 1 & Protocols
+   Tech: Java
+   License: Apache-2.0
+   Ecosystem: Ethereum
+   Reward model: Security bounty
+   Reward status: Scoped security program
+   Opportunity: https://ethereum.org/bug-bounty/
+   Description: Ethereum consensus client and validator implementation.
+   Assessment: The Ethereum Foundation's public bug bounty explicitly includes this client or compiler. Rewards depend on eligible reproducible findings and validated impact. Review the published scope and use the official private disclosure form. General feature work is outside this reward pathway.
+   Source: https://ethereum.org/bug-bounty/ ; https://github.com/Consensys-Incorporated/teku
+
+11. Besu
+   GitHub: https://github.com/besu-eth/besu
+   Stars: 1,884 | Contributors: 354 (GitHub snapshot)
+   Category: Layer 1 & Protocols
+   Tech: Java
+   License: Apache-2.0
+   Ecosystem: Ethereum
+   Reward model: Security bounty
+   Reward status: Scoped security program
+   Opportunity: https://ethereum.org/bug-bounty/
+   Description: Ethereum execution client implementation.
+   Assessment: The Ethereum Foundation's public bug bounty explicitly includes this client or compiler. Rewards depend on eligible reproducible findings and validated impact. Review the published scope and use the official private disclosure form. General feature work is outside this reward pathway.
+   Source: https://ethereum.org/bug-bounty/ ; https://github.com/besu-eth/besu

@@ -37,7 +37,7 @@ async function fixture(t){
 test('GitHub OAuth sign-in stores identity, hashed credentials and protected catalog',async t=>{
  const f=await fixture(t);assert.equal((await f.request('/api/catalog')).status,401);
  const s=await f.signIn();const me=await f.request('/api/me',{token:s.token});assert.equal((await me.json()).login,'first');
- const data=await f.request('/api/catalog',{token:s.token});assert.match((await data.json()).text,/Archestra/);
+ const data=await f.request('/api/catalog',{token:s.token});assert.match((await data.json()).text,/Bitcoin Core/);
  const rawCookie=s.sessionCookie.split('=')[1];assert.equal(f.store.db.prepare('SELECT token_hash FROM sessions').get().token_hash,hash(rawCookie));
  assert.equal(f.store.db.prepare('SELECT token_hash FROM api_tokens').get().token_hash,hash(s.token));
  assert.equal(f.store.db.prepare('SELECT count(*) AS n FROM oauth_attempts').get().n,0);

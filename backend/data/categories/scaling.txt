@@ -1,0 +1,27 @@
+1. Tari Ootle
+   GitHub: https://github.com/tari-project/tari-ootle
+   Stars: 32 | Contributors: Not reported
+   Category: Layer 2 & Scaling
+   Tech: Rust
+   License: BSD-3-Clause
+   Ecosystem: Tari
+   Reward model: Development bounty
+   Reward status: Published bounty board
+   Opportunity: https://github.com/tari-project/bounties
+   Description: Sharded smart contract execution and consensus infrastructure.
+   Assessment: Tari maintains a bounty board with XTM rewards for scoped work. Select an eligible open task for this repository, follow its acceptance criteria and submit a linked pull request. Competition and maintainer review determine the award. Retroactive awards on the board are already allocated.
+   Source: https://github.com/tari-project/bounties ; https://github.com/tari-project/bounties/blob/main/GUIDELINES.md ; https://github.com/tari-project/tari-ootle
+
+2. OP Stack
+   GitHub: https://github.com/ethereum-optimism/optimism
+   Stars: 6,497 | Contributors: 801 (GitHub snapshot)
+   Category: Layer 2 & Scaling
+   Tech: Go, Solidity, Rust
+   License: MIT
+   Ecosystem: Optimism
+   Reward model: Security bounty
+   Reward status: Scoped security program
+   Opportunity: https://immunefi.com/bug-bounty/optimism/scope/
+   Description: Open-source rollup stack and scaling infrastructure.
+   Assessment: Optimism offers security rewards in USDC for eligible vulnerabilities affecting covered OP Stack deployments or components. Verify the exact asset, impact and submission rules; use the designated disclosure channel. This is a vulnerability research pathway.
+   Source: https://immunefi.com/bug-bounty/optimism/scope/ ; https://immunefi.com/bug-bounty/optimism/information/ ; https://github.com/ethereum-optimism/optimism

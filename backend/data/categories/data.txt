@@ -1,79 +1,27 @@
-1. Qdrant
-   GitHub: https://github.com/qdrant/qdrant
-   Stars: 36,161 | Contributors: 245 (GitHub snapshot)
-   Category: Databases & Data Engineering
-   Tech: Rust, Python
-   License: Apache-2.0
-   Description: Vector database and similarity search engine for AI applications.
-   Assessment: Historical payout evidence: nine completed Algora bounties recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
-   Source: https://github.com/qdrant/qdrant/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
-
-2. Common Reliability Enumerations
-   GitHub: https://github.com/prequel-dev/cre
-   Stars: 247 | Contributors: 28 (GitHub snapshot)
-   Category: Databases & Data Engineering
-   Tech: Go, Markdown
-   License: Apache-2.0
-   Description: Community catalog and tooling for common data reliability failure modes.
-   Assessment: Historical payout evidence: eight completed Algora bounties recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
-   Source: https://github.com/prequel-dev/cre/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
-
-3. Autobase
-   GitHub: https://github.com/autobase-tech/autobase
-   Stars: 4,461 | Contributors: 91 (GitHub snapshot)
-   Category: Databases & Data Engineering
-   Tech: Python, Ansible, PostgreSQL
+1. Bitcoin Research Kit
+   GitHub: https://github.com/bitvieworg/bitview
+   Stars: 189 | Contributors: 10 (GitHub snapshot)
+   Category: Oracles & Analytics
+   Tech: Rust, TypeScript
    License: MIT
-   Description: Automates deployment and management of PostgreSQL database clusters.
-   Assessment: Historical payout evidence: 1 completed Algora bounty recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
-   Source: https://github.com/autobase-tech/autobase/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
+   Ecosystem: Bitcoin
+   Reward model: Grant
+   Reward status: Application cycle
+   Opportunity: https://opensats.org/apply
+   Description: Bitcoin data indexing, reusable analytics libraries and block explorer.
+   Assessment: OpenSats announced funding for this work in its November 2026 grant round. Contributors may propose additional work via the next grant application cycle. Grants are denominated in USD and paid in BTC after approval; individual pull requests do not automatically qualify. Applications are closed in December.
+   Source: https://opensats.org/apply ; https://opensats.org/blog/21-grants-supporting-bitcoin-software-hardware-and-education ; https://opensats.org/faq/application ; https://github.com/bitvieworg/bitview
 
-4. Fluvio
-   GitHub: https://github.com/fluvio-community/fluvio
-   Stars: 5,276 | Contributors: 83 (GitHub snapshot)
-   Category: Databases & Data Engineering
-   Tech: Rust
-   License: Apache-2.0
-   Description: Stream processing platform for real-time data applications.
-   Assessment: Historical payout evidence: 1 completed Algora bounty recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
-   Source: https://github.com/fluvio-community/fluvio/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
-
-5. GeoIO.jl
-   GitHub: https://github.com/JuliaEarth/GeoIO.jl
-   Stars: 38 | Contributors: 14 (GitHub snapshot)
-   Category: Databases & Data Engineering
-   Tech: Julia
-   License: MIT
-   Description: Geospatial data input and output for Julia's GeoStats ecosystem.
-   Assessment: Historical payout evidence: 1 completed Algora bounty recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
-   Source: https://github.com/JuliaEarth/GeoIO.jl/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
-
-6. StarbaseDB
-   GitHub: https://github.com/outerbase/starbasedb
-   Stars: 1,172 | Contributors: 7 (GitHub snapshot)
-   Category: Databases & Data Engineering
-   Tech: TypeScript
-   License: AGPL-3.0
-   Description: SQLite-based database service using edge infrastructure.
-   Assessment: Historical payout evidence: 1 completed Algora bounty recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
-   Source: https://github.com/outerbase/starbasedb/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
-
-7. ZIO Schema
-   GitHub: https://github.com/zio/zio-schema
-   Stars: 169 | Contributors: 87 (GitHub snapshot)
-   Category: Databases & Data Engineering
-   Tech: Scala
-   License: Apache-2.0
-   Description: Schema representation and data transformation library for Scala.
-   Assessment: Historical payout evidence: 43 completed Algora bounties recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
-   Source: https://github.com/zio/zio-schema/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
-
-8. ZIO JSON
-   GitHub: https://github.com/zio/zio-json
-   Stars: 430 | Contributors: 78 (GitHub snapshot)
-   Category: Databases & Data Engineering
-   Tech: Scala
-   License: Apache-2.0
-   Description: JSON serialization and deserialization library.
-   Assessment: Historical payout evidence: 7 completed Algora bounties recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
-   Source: https://github.com/zio/zio-json/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
+2. Chainlink
+   GitHub: https://github.com/smartcontractkit/chainlink
+   Stars: 8,247 | Contributors: 336 (GitHub snapshot)
+   Category: Oracles & Analytics
+   Tech: Go, Solidity
+   License: MIT core / BSL components
+   Ecosystem: Multi-chain
+   Reward model: Security bounty
+   Reward status: Scoped security program
+   Opportunity: https://immunefi.com/bug-bounty/chainlink/scope/
+   Description: Oracle node and decentralized data infrastructure.
+   Assessment: Chainlink's public program includes the core node and specified contracts. Eligible vulnerability reports are assessed for impact and may receive USDC payments. Focus on the open-source core and confirm exact in-scope assets and private disclosure rules.
+   Source: https://immunefi.com/bug-bounty/chainlink/scope/ ; https://immunefi.com/bug-bounty/chainlink/information/ ; https://github.com/smartcontractkit/chainlink

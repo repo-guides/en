@@ -1,49 +1,55 @@
-1. Activepieces
-   GitHub: https://github.com/activepieces/activepieces
-   Stars: 26,270 | Contributors: 504 (GitHub snapshot)
-   Category: Developer Tools
-   Tech: TypeScript, Angular
-   License: MIT / commercial components
-   Description: Extensible automation platform for workflows, integrations and AI agents.
-   Assessment: Historical payout evidence: 135 completed Algora bounties recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
-   Source: https://github.com/activepieces/activepieces/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
+1. Rust Bitcoin
+   GitHub: https://github.com/rust-bitcoin/rust-bitcoin
+   Stars: 2,703 | Contributors: Not reported
+   Category: Web3 Developer Tools
+   Tech: Rust
+   License: CC0-1.0
+   Ecosystem: Bitcoin
+   Reward model: Grant
+   Reward status: Application cycle
+   Opportunity: https://opensats.org/apply
+   Description: Low-level Bitcoin protocol and transaction library.
+   Assessment: OpenSats announced funding for this work in its November 2026 grant round. Contributors may propose additional work via the next grant application cycle. Grants are denominated in USD and paid in BTC after approval; individual pull requests do not automatically qualify. Applications are closed in December.
+   Source: https://opensats.org/apply ; https://opensats.org/blog/21-grants-supporting-bitcoin-software-hardware-and-education ; https://opensats.org/faq/application ; https://github.com/rust-bitcoin/rust-bitcoin
 
-2. Firecrawl
-   GitHub: https://github.com/firecrawl/firecrawl
-   Stars: 223,473 | Contributors: 183 (GitHub snapshot)
-   Category: Developer Tools
-   Tech: TypeScript, Python
-   License: AGPL-3.0
-   Description: Web crawling and extraction infrastructure designed for AI applications.
-   Assessment: Historical payout evidence: a prior Algora payment is recorded. Current funding is unconfirmed following Algora's recruiting pivot. Ask maintainers to confirm a new funded task and payout method.
-   Source: https://github.com/firecrawl/firecrawl/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://github.com/firecrawl/firecrawl/issues?q=is%3Aissue+is%3Aopen+bounty ; https://algora.io/
+2. BDK CLI
+   GitHub: https://github.com/bitcoindevkit/bdk-cli
+   Stars: 143 | Contributors: Not reported
+   Category: Web3 Developer Tools
+   Tech: Rust
+   License: MIT OR Apache-2.0
+   Ecosystem: Bitcoin
+   Reward model: Grant
+   Reward status: Application cycle
+   Opportunity: https://opensats.org/apply
+   Description: Command-line tools for experimenting with Bitcoin wallets.
+   Assessment: OpenSats announced funding for this work in its November 2026 grant round. Contributors may propose additional work via the next grant application cycle. Grants are denominated in USD and paid in BTC after approval; individual pull requests do not automatically qualify. Applications are closed in December.
+   Source: https://opensats.org/apply ; https://opensats.org/blog/21-grants-supporting-bitcoin-software-hardware-and-education ; https://opensats.org/faq/application ; https://github.com/bitcoindevkit/bdk-cli
 
-3. Coder Registry
-   GitHub: https://github.com/coder/registry
-   Stars: 85 | Contributors: 122 (GitHub snapshot)
-   Category: Developer Tools
-   Tech: HCL, Shell
-   License: Apache-2.0
-   Description: Community registry for reusable Coder workspace templates and modules.
-   Assessment: Historical payout evidence: 14 completed Algora bounties recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
-   Source: https://github.com/coder/registry/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
+3. Cashu TS
+   GitHub: https://github.com/cashubtc/cashu-ts
+   Stars: 114 | Contributors: Not reported
+   Category: Web3 Developer Tools
+   Tech: TypeScript
+   License: MIT OR Apache-2.0
+   Ecosystem: Bitcoin
+   Reward model: Grant
+   Reward status: Application cycle
+   Opportunity: https://opensats.org/apply
+   Description: Library for building Bitcoin-backed ecash applications.
+   Assessment: OpenSats announced funding for this work in its November 2026 grant round. Contributors may propose additional work via the next grant application cycle. Grants are denominated in USD and paid in BTC after approval; individual pull requests do not automatically qualify. Applications are closed in December.
+   Source: https://opensats.org/apply ; https://opensats.org/blog/21-grants-supporting-bitcoin-software-hardware-and-education ; https://opensats.org/faq/application ; https://github.com/cashubtc/cashu-ts
 
-4. D2
-   GitHub: https://github.com/d2lang/d2
-   Stars: 26,299 | Contributors: 89 (GitHub snapshot)
-   Category: Developer Tools
-   Tech: Go
-   License: MPL-2.0
-   Description: Text-based diagramming language and rendering tools.
-   Assessment: Historical payout evidence: 1 completed Algora bounty recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
-   Source: https://github.com/d2lang/d2/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
-
-5. ZIO CLI
-   GitHub: https://github.com/zio/zio-cli
-   Stars: 138 | Contributors: 57 (GitHub snapshot)
-   Category: Developer Tools
-   Tech: Scala
-   License: Apache-2.0
-   Description: Library for creating typed command-line interfaces.
-   Assessment: Historical payout evidence: 12 completed Algora bounties recorded. Current funding is unconfirmed following Algora's recruiting pivot. Contact maintainers to confirm a new funded task and payout method.
-   Source: https://github.com/zio/zio-cli/issues?q=label%3A%22%F0%9F%92%B0+Rewarded%22 ; https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/payers.json ; https://algora.io/
+4. Rootstock Scaffold
+   GitHub: https://github.com/rsksmart/rsk-scaffold
+   Stars: 1 | Contributors: Not reported
+   Category: Web3 Developer Tools
+   Tech: TypeScript, Solidity
+   License: MIT
+   Ecosystem: Rootstock
+   Reward model: Development bounty
+   Reward status: Proposal or claim required
+   Opportunity: https://dev.rootstock.io/resources/contribute/hacktivator/
+   Description: Starter toolkit for testing and deploying Rootstock smart contracts.
+   Assessment: Rootstock Hacktivator explicitly showcases this repository as a technical contribution area. Propose or claim an idea and submit reviewed open-source work with tests and documentation. Published coding reward ranges are $50–$1,000, depending on approved complexity and impact.
+   Source: https://dev.rootstock.io/resources/contribute/hacktivator/ ; https://github.com/rsksmart/rsk-scaffold
