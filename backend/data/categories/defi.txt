@@ -67,3 +67,17 @@
    Description: Core contracts for Uniswap v4 pools and swap accounting.
    Assessment: The Foundation funds ecosystem protocols and tooling, including prior hook projects. Propose a project using the MIT-licensed components and check file-level terms before reuse.
    Source: https://www.uniswapfoundation.org/grants ; https://github.com/Uniswap/v4-core
+
+6. BTCPay Server Docker
+   GitHub: https://github.com/btcpayserver/btcpayserver-docker
+   Stars: 767 | Contributors: Not reported
+   Category: DeFi & Finance
+   Tech: Docker, Docker Compose, Shell
+   License: MIT
+   Ecosystem: Bitcoin
+   Reward model: Grant
+   Reward status: Cyclical application
+   Opportunity: https://opensats.org/apply
+   Description: Container deployment tooling for self-hosted BTCPay Server payment infrastructure.
+   Assessment: OpenSats has funded the broader BTCPay Server project. DevOps contributors can propose open-source work on upgrade checks, recovery documentation, or container deployment and apply with a public roadmap.
+   Source: https://opensats.org/apply ; https://opensats.org/projects/btcpayserver ; https://github.com/btcpayserver/btcpayserver-docker

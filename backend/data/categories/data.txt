@@ -67,3 +67,31 @@
    Description: Bitcoin block explorer and dashboard for fee markets and pending transactions.
    Assessment: Propose a scoped improvement to open Bitcoin analytics, with a public roadmap and references, to the OpenSats General Fund.
    Source: https://opensats.org/apply ; https://github.com/mempool/mempool
+
+6. Fork Observer
+   GitHub: https://github.com/0xB10C/fork-observer
+   Stars: 32 | Contributors: Not reported
+   Category: Oracles & Analytics
+   Tech: Rust, Docker
+   License: MIT
+   Ecosystem: Bitcoin
+   Reward model: Grant
+   Reward status: Cyclical application
+   Opportunity: https://opensats.org/apply
+   Description: Observability service that compares Bitcoin node chain tips and tracks reorganizations and lag.
+   Assessment: OpenSats named Fork Observer in its long-term support grant to 0xB10C. DevOps contributors can propose deployment automation or alerting improvements with a public roadmap and references.
+   Source: https://opensats.org/apply ; https://opensats.org/blog/0xB10C-receives-lts-grant ; https://github.com/0xB10C/fork-observer
+
+7. Peer Observer
+   GitHub: https://github.com/peer-observer/peer-observer
+   Stars: 63 | Contributors: Not reported
+   Category: Oracles & Analytics
+   Tech: Rust, eBPF, NATS, Prometheus
+   License: MIT
+   Ecosystem: Bitcoin
+   Reward model: Grant
+   Reward status: Cyclical application
+   Opportunity: https://opensats.org/apply
+   Description: Telemetry tooling for monitoring Bitcoin Core peer-to-peer behavior and exporting operational metrics.
+   Assessment: OpenSats documents Peer Observer in its long-term support grant to 0xB10C. DevOps contributors can propose improvements to metrics pipelines, reproducible deployments, or operator documentation through the General Fund.
+   Source: https://opensats.org/apply ; https://opensats.org/blog/0xB10C-receives-lts-grant ; https://github.com/peer-observer/peer-observer

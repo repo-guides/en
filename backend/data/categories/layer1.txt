@@ -151,3 +151,17 @@
    Description: Ethereum execution client implementation.
    Assessment: The Ethereum Foundation's public bug bounty explicitly includes this client or compiler. Rewards depend on eligible reproducible findings and validated impact. Review the published scope and use the official private disclosure form. General feature work is outside this reward pathway.
    Source: https://ethereum.org/bug-bounty/ ; https://github.com/besu-eth/besu
+
+12. Forest
+   GitHub: https://github.com/ChainSafe/forest
+   Stars: 700 | Contributors: Not reported
+   Category: Layer 1 & Protocols
+   Tech: Rust, Docker
+   License: MIT OR Apache-2.0
+   Ecosystem: Filecoin
+   Reward model: Grant
+   Reward status: Matching round required
+   Opportunity: https://fil.org/grants
+   Description: Filecoin full node with chain synchronization, JSON-RPC, and snapshot export.
+   Assessment: Filecoin ProPGF Batch 3 funded Forest. DevOps contributors can propose reproducible node deployments, snapshot validation, or RPC health checks when a matching round accepts applications.
+   Source: https://fil.org/grants ; https://filecoin.io/blog/Filecoin-ProPGF-Batch-3-14M-committed ; https://github.com/ChainSafe/forest

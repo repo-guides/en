@@ -1151,5 +1151,85 @@ export const repositoryMetadata = {
     ],
     "archived": false,
     "source": "https://github.com/selfcustody/krux-installer"
+  },
+  "akash-network/helm-charts": {
+    "avatar": "https://avatars.githubusercontent.com/u/120607601?s=96&v=4",
+    "owner": "akash-network",
+    "forks": 23,
+    "issues": 3,
+    "lastCommit": "2026-12-23",
+    "homepage": null,
+    "topics": [],
+    "archived": false,
+    "source": "https://github.com/akash-network/helm-charts"
+  },
+  "filecoin-project/curio": {
+    "avatar": "https://avatars.githubusercontent.com/u/22014611?s=96&v=4",
+    "owner": "filecoin-project",
+    "forks": 59,
+    "issues": 77,
+    "lastCommit": "2026-12-22",
+    "homepage": null,
+    "topics": [],
+    "archived": false,
+    "source": "https://github.com/filecoin-project/curio"
+  },
+  "0xb10c/fork-observer": {
+    "avatar": "https://avatars.githubusercontent.com/u/19157360?s=96&u=a20996a145f1be613c7b0a57e75d36508572e29d&v=4",
+    "owner": "0xB10C",
+    "forks": 17,
+    "issues": 14,
+    "lastCommit": "2026-12-14",
+    "homepage": "https://fork.observer",
+    "topics": [
+      "bitcoin",
+      "forks",
+      "reorg"
+    ],
+    "archived": false,
+    "source": "https://github.com/0xB10C/fork-observer"
+  },
+  "peer-observer/peer-observer": {
+    "avatar": "https://avatars.githubusercontent.com/u/235487820?s=96&v=4",
+    "owner": "peer-observer",
+    "forks": 37,
+    "issues": 34,
+    "lastCommit": "2026-12-22",
+    "homepage": "https://public.peer.observer",
+    "topics": [
+      "anomaly-detection",
+      "bitcoin",
+      "bitcoin-p2p",
+      "monitoring"
+    ],
+    "archived": false,
+    "source": "https://github.com/peer-observer/peer-observer"
+  },
+  "btcpayserver/btcpayserver-docker": {
+    "avatar": "https://avatars.githubusercontent.com/u/31132886?s=96&v=4",
+    "owner": "btcpayserver",
+    "forks": 442,
+    "issues": 116,
+    "lastCommit": "2026-12-23",
+    "homepage": null,
+    "topics": [],
+    "archived": false,
+    "source": "https://github.com/btcpayserver/btcpayserver-docker"
+  },
+  "chainsafe/forest": {
+    "avatar": "https://avatars.githubusercontent.com/u/27474093?s=96&v=4",
+    "owner": "ChainSafe",
+    "forks": 203,
+    "issues": 108,
+    "lastCommit": "2026-12-18",
+    "homepage": "https://forest.chainsafe.io",
+    "topics": [
+      "filecoin",
+      "rust",
+      "p2p",
+      "blockchain"
+    ],
+    "archived": false,
+    "source": "https://github.com/ChainSafe/forest"
   }
 };

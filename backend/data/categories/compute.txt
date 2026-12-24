@@ -67,3 +67,31 @@
    Description: Filecoin node and storage provider implementation.
    Assessment: Filecoin's public security program identifies Lotus and Boost as in-scope assets. Eligible reports require reproducible evidence on the authorized local devnet and must satisfy scope and eligibility rules. Follow the program's private reporting process.
    Source: https://immunefi.com/bug-bounty/filecoin/scope/ ; https://immunefi.com/bug-bounty/filecoin/information/ ; https://github.com/filecoin-project/lotus
+
+6. Akash Helm Charts
+   GitHub: https://github.com/akash-network/helm-charts
+   Stars: 19 | Contributors: Not reported
+   Category: Decentralized Compute, Storage & DePIN
+   Tech: Helm, Kubernetes, Shell
+   License: Apache-2.0
+   Ecosystem: Akash
+   Reward model: Development bounty
+   Reward status: Scope approval required
+   Opportunity: https://github.com/orgs/akash-network/discussions/1355
+   Description: Kubernetes Helm charts for Akash nodes, cloud providers, and provider operators.
+   Assessment: DevOps contributors can propose chart upgrade tests, safer defaults, or provider installation improvements. Agree on the scope and reward with the relevant Akash working group before implementation.
+   Source: https://github.com/orgs/akash-network/discussions/1355 ; https://github.com/akash-network/helm-charts/releases ; https://github.com/akash-network/helm-charts
+
+7. Curio
+   GitHub: https://github.com/filecoin-project/curio
+   Stars: 50 | Contributors: Not reported
+   Category: Decentralized Compute, Storage & DePIN
+   Tech: Go, YugabyteDB
+   License: MIT OR Apache-2.0
+   Ecosystem: Filecoin
+   Reward model: Grant
+   Reward status: Matching round required
+   Opportunity: https://fil.org/grants
+   Description: Cluster software for Filecoin storage providers, with distributed job scheduling and worker failover.
+   Assessment: Filecoin ProPGF Batch 3 funded Curio. DevOps work could include cluster upgrade testing, runbooks, or worker health monitoring. Check the next funding round for eligibility and apply with scoped milestones.
+   Source: https://fil.org/grants ; https://filecoin.io/blog/Filecoin-ProPGF-Batch-3-14M-committed ; https://github.com/filecoin-project/curio
